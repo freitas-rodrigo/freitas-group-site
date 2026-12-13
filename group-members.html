@@ -30,11 +30,10 @@ permalink: /group-members/
 {% if list.size > 0 %}
 <h3>{{ kv[1] }}</h3>
 <table class="alumni">
-  <thead><tr><th scope="col">Name</th><th scope="col">In the group</th><th scope="col">Now</th></tr></thead>
   <tbody>{% for a in list %}
     <tr>
       <td>{% if a.profile %}<a href="{{ a.url | relative_url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}{% if a.thesis %}<small>Thesis: {{ a.thesis }}</small>{% endif %}</td>
-      <td>{{ a.years }}{% if a.note %}{% if a.years != "" %}, {% endif %}{{ a.note }}{% endif %}</td>
+      <td>{{ a.years }}{% if a.note and a.note != "UROP" %}{% if a.years != "" %}, {% endif %}{{ a.note }}{% endif %}</td>
       <td>{{ a.now }}</td>
     </tr>{% endfor %}
   </tbody>

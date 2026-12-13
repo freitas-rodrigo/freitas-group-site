@@ -10,6 +10,5 @@ layout: default
     {% for e in page.education %}<p class="edu">{{ e }}</p>{% endfor %}
     <p>{% if page.email %}<a href="mailto:{{ page.email }}">{{ page.email }}</a>{% endif %}{% if page.website %} · <a href="{{ page.website }}">{{ page.website | remove: "https://" | remove: "http://" }}</a>{% endif %}</p>
     {{ content }}
-    <p><a href="{{ '/group-members/' | relative_url }}">← All group members</a></p>
   </div>
 </div>

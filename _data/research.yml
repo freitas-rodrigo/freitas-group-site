@@ -19,61 +19,33 @@ overview:
     typically hold one or a few defects, while a real alloy holds millions. Our research removes both.
 themes:
   - id: chemistry
-    title: Atomic models that capture alloy chemistry
-    summary: Machine-learning potentials and a complete measure of chemical order, built on the local chemical motif.
+    title: Alloy chemistry
     image: /assets/img/research/cocrni-sro-tile.jpg
     image_alt: Chemical short-range order in CoCrNi
     text:
       - >-
-        Every atom in an alloy sits in a different chemical neighborhood. We defined the local chemical motif, an atom
-        together with its full first shell of neighbors, as the unit for describing it, and built a neural network that
-        tells millions of motifs apart. Counting motifs gives the first complete measure of chemical short-range order,
-        the subtle neighbor preferences that the pair statistics used since the 1950s cannot resolve.
-      - >-
-        The same count showed why machine-learning potentials had failed for alloys: in randomly generated training
-        data, the rare motifs that carry the chemistry almost never appear. Sampling the training set by motif gave a
-        single potential accurate across all compositions of CrCoNi, where foundation models trained on far larger
-        datasets miss by several times more. With these potentials we computed alloy phase diagrams from atoms alone,
-        with nothing fitted, and they land on decades of measurements. We also check our potentials against experiment,
-        for example by measuring and computing the ordering enthalpy of CoCrNi with Francisco Coury's group.
-  - id: processing
-    title: Processing at the scale of real microstructure
-    summary: Simulations with hundreds of millions of atoms show that how an alloy is made sets its chemistry.
+        Every atom in an alloy sits in a different chemical neighborhood. We describe it by the local chemical motif,
+        an atom with its full first shell of neighbors, and use an equivariant neural network to count motifs, giving
+        the first complete measure of chemical short-range order. Sampling training data by motif yields
+        machine-learning potentials accurate across compositions, which we use to compute alloy phase diagrams from
+        atoms alone.
+  - id: microstructure
+    title: Microstructural evolution
     image: /assets/img/research/dislocations-twins.jpg
     image_alt: Dislocations and twin boundaries in a large-scale simulation
     text:
       - >-
-        Using two INCITE allocations on the Frontier supercomputer, we simulate processing with hundreds of millions of
-        atoms and realistic defect networks, large enough to follow how an alloy's chemistry evolves while it is being
-        made.
-      - >-
-        Processing models assume that an alloy's chemistry is set by its temperature history. Our simulations show
-        otherwise. Deformation mixes atoms, but defect motion is also chemically biased and creates order at a fixed
-        rate, so a deformed alloy settles into a chemical state that no heat treatment reproduces. During
-        solidification, from casting speeds to the ultrafast growth of laser 3D printing, the solid inherits chemical
-        order from the liquid. How an alloy was made is part of its chemistry, which matters for anything that is
-        forged, rolled, or printed. Experimental groups at Penn State and the Federal University of São Carlos are now
-        testing these predictions.
-  - id: next
-    title: What comes next
-    summary: Testing solidification theory and strengthening models from the atoms up.
-    image: /assets/img/research/precipitates.png
-    image_alt: Dislocation network moving through a field of precipitates
-    text:
-      - >-
-        Phase diagrams were the first framework we tested. Solidification theory and strengthening models are next: we
-        are extending phase-diagram calculations to full composition spaces, simulating solidification at the growth
-        rates of additive manufacturing to test how solute is trapped at moving interfaces, and following dislocation
-        networks through precipitate fields to test the strengthening models used in alloy development. The long-term
-        goal is to make atomistic simulation a practical partner to experiment: a way to test mechanisms, reduce
-        uncertainty, and guide interpretation where data are limited.
-  - id: crystallization
-    title: Earlier work on crystal growth and interfaces
+        On the Frontier supercomputer we simulate processing with hundreds of millions of atoms and realistic defect
+        networks. Defect motion is chemically biased, so a deformed alloy settles into a chemical state that no heat
+        treatment reproduces: how an alloy was made is part of its chemistry. We also follow dislocation networks
+        through precipitate fields to test the strengthening models used in alloy development.
+  - id: solidification
+    title: Solidification
     image: /assets/img/research/crystallization.png
-    image_alt: Initial stages of silicon growth from the melt
+    image_alt: Initial stages of crystal growth from the melt
     text:
       - >-
-        Before MIT, Rodrigo's work focused on solidification and solid-liquid interfaces: free energies of surface steps
-        and grain-boundary phases, capillary fluctuations, quantum effects on dislocation motion, and machine-learning
-        characterization of crystal growth. He also implemented the nonequilibrium free-energy methods in LAMMPS that
-        made rigorous solid-phase free energies a routine calculation.
+        From casting to the ultrafast growth of laser 3D printing, the solid inherits chemical order from the liquid.
+        We build stable machine-learning potentials for liquid metals and simulate growth at additive-manufacturing
+        rates to test how solute is trapped at moving interfaces. This builds on earlier work on crystal growth,
+        solid–liquid interfaces and surface steps.

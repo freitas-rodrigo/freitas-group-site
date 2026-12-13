@@ -7,7 +7,7 @@
 #   doi | url                      link (doi without https://doi.org/)
 #   role: lead | collab            lead = Rodrigo Freitas is first or last author; otherwise collab
 #   featured: true                 shown under "Selected papers" (home + publications)
-#   topics: [...]                  research theme ids: chemistry, processing, next, crystallization
+#   topics: [...]                  research theme ids: chemistry, microstructure, solidification (lead papers show as key papers)
 #   summary                        one-line takeaway, shown on featured cards
 #   image, image_alt               figure for featured cards
 #   pre_mit: true                  work from before MIT (own "Before MIT" filter)
@@ -22,9 +22,7 @@
   year: preprint
   url: https://arxiv.org/pdf/2606.14890
   role: lead
-  topics:
-  - processing
-  - next
+  topics: [microstructure]
   featured: true
   image: "/assets/img/research/precipitates-paper.png"
 
@@ -61,8 +59,7 @@
   year: 2026
   doi: 10.1126/sciadv.aea9951
   role: lead
-  topics:
-  - chemistry
+  topics: [chemistry]
   press:
   - name: MIT News
     url: https://news.mit.edu/2026/better-way-to-model-metal-alloys-behavior-0619
@@ -77,8 +74,6 @@
   year: 2026
   doi: 10.1038/s41467-026-75622-4
   role: collab
-  topics:
-  - processing
 
 - title: Detecting the Onset and Progression of Spinodal Decomposition using Transient Grating Spectroscopy
   authors: Maxwell Rae, Merrill Chiang, Mahmudul Islam, Angus Wylie, Avery Nguyen, Myles Stapelberg, Saleem A. Al Dajani, Kristýna Repček, Tomáš Grabec, Abby Kaplan, Rodrigo Freitas, Michael P. Short
@@ -102,8 +97,7 @@
   year: 2026
   doi: 10.1016/j.molliq.2026.129753
   role: lead
-  topics:
-  - chemistry
+  topics: [solidification]
   featured: true
 
 - title: 'Spectral analysis of light interstitial segregation energies in Ni: The role of local Cr coordination for boron and carbon'
@@ -126,8 +120,7 @@
   year: 2026
   doi: 10.1016/j.actamat.2025.121838
   role: lead
-  topics:
-  - processing
+  topics: [microstructure]
   featured: true
   image: "/assets/img/research/acta-tmp-fig1.jpg"
   image_fit: contain
@@ -138,8 +131,7 @@
   year: 2025
   doi: 10.1038/s41467-025-64733-z
   role: lead
-  topics:
-  - processing
+  topics: [microstructure]
   press:
   - name: MIT News
     url: https://news.mit.edu/2025/uncovering-new-physics-metals-manufacturing-1008
@@ -163,8 +155,7 @@
   year: 2025
   doi: 10.1038/s41524-025-01722-2
   role: lead
-  topics:
-  - chemistry
+  topics: [chemistry]
   featured: true
   image: "/assets/img/research/npj-mlp-fig1.jpg"
   image_fit: contain
@@ -189,8 +180,7 @@
   year: 2025
   doi: 10.1088/1361-651X/ad9d63
   role: lead
-  topics:
-  - chemistry
+  topics: [chemistry]
 
 - title: Simultaneous discovery of reaction coordinates and committor functions using equivariant graph neural networks
   authors: Killian Sheriff, Rodrigo Freitas, Amalie Trewartha, Steven Torrisi
@@ -205,8 +195,7 @@
   year: 2024
   doi: 10.1038/s41524-024-01393-5
   role: lead
-  topics:
-  - chemistry
+  topics: [chemistry]
   note: Highlighted in the <a href="https://www.nature.com/collections/ehbjaifcgc">Nobel Prize in Physics 2024</a> collection.
   featured: true
   image: "/assets/img/research/npj-motif-fig1.jpg"
@@ -218,8 +207,6 @@
   year: 2024
   doi: 10.1038/s41467-024-52018-w
   role: collab
-  topics:
-  - chemistry
 
 - title: Quantifying chemical short-range order in metallic alloys
   authors: Killian Sheriff*, Yifan Cao*, Tess Smidt, Rodrigo Freitas
@@ -227,8 +214,7 @@
   year: 2024
   doi: 10.1073/pnas.2322962121
   role: lead
-  topics:
-  - chemistry
+  topics: [chemistry]
   press:
   - name: MIT News
     url: https://news.mit.edu/2024/machine-learning-unlocks-secrets-advanced-alloys-0718
@@ -262,8 +248,7 @@
   year: 2022
   doi: 10.1557/s43579-022-00221-5
   role: lead
-  topics:
-  - crystallization
+  topics: [microstructure]
   note: Selected for the journal’s <a href="https://link.springer.com/collections/acgajjjgef">Interest and Influence Collection</a> (most-read articles).
   featured: true
   image: "/assets/img/research/mrs-defects.jpg"
@@ -284,8 +269,6 @@
   pre_mit: true
   doi: 10.1103/PhysRevMaterials.6.043801
   role: collab
-  topics:
-  - crystallization
   note: Editors’ Suggestion
 
 - title: Spectrum of exfoliable 1D van der Waals molecular wires and their electronic properties
@@ -319,8 +302,7 @@
   pre_mit: true
   url: https://www.nature.com/articles/s41467-020-16892-4
   role: lead
-  topics:
-  - crystallization
+  topics: [solidification]
 
 - title: Transferable kinetic Monte Carlo models with thousands of reactions learned from molecular dynamics simulations
   authors: Enze Chen, Qian Yang, Vincent Dufour-Décieux, Carlos A. Sing-Long, Rodrigo Freitas, and Evan J. Reed
@@ -337,8 +319,6 @@
   pre_mit: true
   url: https://www.nature.com/articles/s41524-018-0112-9
   role: lead
-  topics:
-  - crystallization
 
 - title: 'Free energy of grain boundary phases: Atomistic calculations for Σ5(310)[001] grain boundary in Cu'
   authors: Rodrigo Freitas, Robert E. Rudd, Mark Asta, and Timofey Frolov
@@ -363,8 +343,7 @@
   pre_mit: true
   url: https://journals.aps.org/pre/abstract/10.1103/PhysRevE.96.043308
   role: lead
-  topics:
-  - crystallization
+  topics: [solidification]
 
 - title: Free energy of steps at faceted (111) solid-liquid interfaces in the Si-Al system calculated using capillary fluctuation method
   authors: Peyman Saidi, Rodrigo Freitas, Timofey Frolov, Mark Asta, and Jeff Hoyt
@@ -373,8 +352,6 @@
   pre_mit: true
   url: https://www.sciencedirect.com/science/article/pii/S0927025617301659
   role: collab
-  topics:
-  - crystallization
 
 - title: 'Step free energies at faceted solid surfaces: Theory and atomistic calculations for steps on the Cu (111) surface'
   authors: Rodrigo Freitas, Timofey Frolov, and Mark Asta
@@ -383,8 +360,7 @@
   pre_mit: true
   url: https://journals.aps.org/prb/abstract/10.1103/PhysRevB.95.155444
   role: lead
-  topics:
-  - crystallization
+  topics: [solidification]
 
 - title: 'The Uhlenbeck-Ford model: Exact virial coefficients and application as a reference system in fluid-phase free-energy calculations'
   authors: Rodolfo Leite, Rodrigo Freitas, Rodolfo Azevedo, and Maurice de Koning

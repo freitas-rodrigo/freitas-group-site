@@ -6,7 +6,7 @@ order: 6
 photo: "/assets/img/people/aayushi-chauhan.jpg"
 email: "aayushic@mit.edu"
 profile: true
-note: "co-advised with Prof. Schuh"
+note: "co-advised with <a href='https://schuh.northwestern.edu/'>Prof. Schuh</a> (Northwestern)"
 education:
   - "B.Sc. in Materials Science and Engineering, Indian Institute of Technology Kanpur, India, 2022"
 ---
