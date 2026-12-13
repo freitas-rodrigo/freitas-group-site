@@ -1,24 +1,28 @@
 ---
 layout: default
 title: Research
+full: true
 permalink: /research/
 ---
 {% assign r = site.data.research %}
-<p class="lede">{{ r.intro }}</p>
-{% for para in r.overview %}<p>{{ para }}</p>{% endfor %}
-
+<div class="page-head"><div class="wrap"><h1>Research</h1><p>{{ r.intro }}</p></div></div>
+<section class="band">
+  <div class="wrap"><div class="measure">{% for para in r.overview %}<p>{{ para }}</p>{% endfor %}</div></div>
+</section>
 {% for t in r.themes %}
-<section class="theme" id="{{ t.id }}">
-  <h2>{{ t.title }}</h2>
-  <div class="theme-body">
-    {% if t.image %}<img src="{{ t.image | relative_url }}" alt="{{ t.image_alt }}" loading="lazy">{% endif %}
-    <div>{% for para in t.text %}<p>{{ para }}</p>{% endfor %}</div>
+<section class="band theme-row{% cycle '', ' band-soft flip' %}" id="{{ t.id }}">
+  <div class="wrap split">
+    <figure class="split-media">{% if t.image %}<img src="{{ t.image | relative_url }}" alt="{{ t.image_alt }}" loading="lazy">{% endif %}</figure>
+    <div class="split-text">
+      <h2>{{ t.title }}</h2>
+      {% for para in t.text %}<p>{{ para }}</p>{% endfor %}
+      {% assign tp = site.data.publications | where_exp: "p", "p.topics contains t.id" %}
+      {% if tp.size > 0 %}
+      <h3>Key papers</h3>
+      <ul class="pubs compact">{% for p in tp limit: 5 %}{% include pub.html p=p %}{% endfor %}</ul>
+      {% endif %}
+    </div>
   </div>
-  {% assign tp = site.data.publications | where_exp: "p", "p.topics contains t.id" %}
-  {% if tp.size > 0 %}
-  <h3>Key papers</h3>
-  <ul class="pubs compact">{% for p in tp limit: 6 %}{% include pub.html p=p %}{% endfor %}</ul>
-  {% endif %}
 </section>
 {% endfor %}
-<p>See the <a href="{{ '/gallery/' | relative_url }}">gallery</a> for more images and animations from our simulations.</p>
+<section class="band"><div class="wrap"><p>More images and animations from our simulations are in the <a href="{{ '/gallery/' | relative_url }}">gallery</a>.</p></div></section>

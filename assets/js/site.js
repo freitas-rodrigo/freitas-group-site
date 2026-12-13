@@ -13,3 +13,24 @@ document.querySelectorAll('.filters').forEach(function (bar) {
     });
   });
 });
+
+// Mobile menu
+var toggle = document.querySelector('.nav-toggle');
+if (toggle) toggle.addEventListener('click', function () {
+  var nav = document.getElementById('site-nav'); var open = nav.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', open);
+});
+
+// Gallery lightbox
+var gallery = document.querySelector('.gallery');
+if (gallery) {
+  var box = document.createElement('div'); box.className = 'lightbox'; box.hidden = true; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', 'Enlarged image');
+  document.body.appendChild(box);
+  gallery.addEventListener('click', function (e) {
+    var m = e.target.closest('img, video'); if (!m) return;
+    box.innerHTML = ''; var c = m.cloneNode(true); c.removeAttribute('loading'); if (c.tagName === 'VIDEO') { c.controls = true; c.play && c.play(); }
+    box.appendChild(c); box.hidden = false;
+  });
+  box.addEventListener('click', function () { box.hidden = true; box.innerHTML = ''; });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { box.hidden = true; box.innerHTML = ''; } });
+}

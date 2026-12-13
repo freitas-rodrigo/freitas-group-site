@@ -1,14 +1,43 @@
 ---
 layout: default
-home: true
+full: true
 ---
-<section class="intro">
-  <p class="lede">{{ site.data.research.intro }}</p>
-  <p><a class="button" href="{{ '/research/' | relative_url }}">Our research</a> <a class="button ghost" href="{{ '/join-us/' | relative_url }}">Join us</a></p>
+{% assign r = site.data.research %}
+<section class="hero">
+  <img class="hero-media" src="{{ '/assets/img/research/nonequilibrium-sro.jpg' | relative_url }}" alt="">
+  <div class="hero-shade"></div>
+  <div class="wrap hero-text">
+    <p class="eyebrow">MIT · Department of Materials Science and Engineering</p>
+    <h1>Atomistic foundations for physical metallurgy</h1>
+    <p>{{ r.intro }}</p>
+    <p class="hero-actions"><a class="button" href="{{ '/research/' | relative_url }}">Our research</a> <a class="button light" href="{{ '/join-us/' | relative_url }}">Join the group</a></p>
+  </div>
 </section>
 
-<section>
-  <h2>Selected papers</h2>
-  {% include featured.html %}
-  <p><a href="{{ '/publications/' | relative_url }}">All publications →</a></p>
+<section class="band">
+  <div class="wrap">
+    <div class="section-head"><h2>Research</h2><a href="{{ '/research/' | relative_url }}">All research →</a></div>
+    <div class="tiles">
+      {% for t in r.themes limit: 3 %}
+      <a class="tile" href="{{ '/research/' | relative_url }}#{{ t.id }}">
+        <img src="{{ t.image | relative_url }}" alt="" loading="lazy">
+        <span class="tile-body"><span class="tile-title">{{ t.title }}</span><span class="tile-text">{{ t.text[0] | truncatewords: 28 }}</span></span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band band-soft">
+  <div class="wrap">
+    <div class="section-head"><h2>Selected papers</h2><a href="{{ '/publications/' | relative_url }}">All publications →</a></div>
+    {% include featured.html %}
+  </div>
+</section>
+
+<section class="band band-red">
+  <div class="wrap cta">
+    <div><h2>Join us</h2><p>We are looking for graduate students admitted to DMSE or related departments, MIT UROPs, and summer researchers.</p></div>
+    <a class="button light" href="{{ '/join-us/' | relative_url }}">How to join</a>
+  </div>
 </section>
