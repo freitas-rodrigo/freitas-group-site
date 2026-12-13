@@ -24,7 +24,7 @@
   role: lead
   topics: [microstructure]
   featured: true
-  image: "/assets/img/research/precipitates-paper.png"
+  image: "/assets/img/research/card-precipitation.jpg"
 
 - title: Bond-informed search for ordered configurations in multi-principal element alloys
   authors: Gaurav Arora, Alex Tai, Rodrigo Freitas, and David Cereceda
@@ -66,7 +66,7 @@
   - name: SDSC
     url: https://www.sdsc.edu/news/2026/PR20260721-materials.html
   featured: true
-  image: "/assets/img/research/paper-sciadv-2026.png"
+  image: "/assets/img/research/card-sciadv-2026.jpg"
 
 - title: On the nature of chemical short-range order evolution
   authors: Guilherme C. Stumpf*, Yifan Cao*, Vinícius P. Bacurau, Daniel Miracle, Witor Wolf, Edgar D. Zanotto, Rodrigo Freitas, Francisco G. Coury
@@ -90,8 +90,7 @@
   role: collab
 
 - title: Stable machine learning potentials for liquid metals via dataset engineering
-  image: "/assets/img/research/jml-fig2.jpg"
-  image_fit: contain
+  image: "/assets/img/research/card-jml-2026.jpg"
   authors: Alex Tai, Jason Ogbebor, Rodrigo Freitas
   venue: Journal of Molecular Liquids
   year: 2026
@@ -122,8 +121,7 @@
   role: lead
   topics: [microstructure]
   featured: true
-  image: "/assets/img/research/acta-tmp-fig1.jpg"
-  image_fit: contain
+  image: "/assets/img/research/card-acta-2026.jpg"
 
 - title: Nonequilibrium chemical short-range order in metallic alloys
   authors: Mahmudul Islam*, Killian Sheriff*, Yifan Cao*, and Rodrigo Freitas
@@ -157,8 +155,7 @@
   role: lead
   topics: [chemistry]
   featured: true
-  image: "/assets/img/research/npj-mlp-fig1.jpg"
-  image_fit: contain
+  image: "/assets/img/research/card-npj-2025.jpg"
 
 - title: 'Segregation and ordering of light interstitials (B, C, H, and N) in Cr-Ni Alloys: Implications for grain boundary stability in superalloy design'
   authors: Tyler D. Doležal, Rodrigo Freitas, and Ju Li
@@ -197,8 +194,7 @@
   topics: [chemistry]
   note: Highlighted in the <a href="https://www.nature.com/collections/ehbjaifcgc">Nobel Prize in Physics 2024</a> collection.
   featured: true
-  image: "/assets/img/research/npj-motif-fig1.jpg"
-  image_fit: contain
+  image: "/assets/img/research/card-npj-2024.jpg"
 
 - title: Comprehensive analysis of ordering in CoCrNi and CrNi₂ alloys
   authors: Vinícius Bacurau, Pedro Moreira, Gustavo Bertoli, Angelo Andreoli, Eric Mazzer, Flavio Assis, Piter Gargarella, Guilherme Koga, Guilherme C. Stumpf, Santiago Figueroa, Michael Widom, Michael Kaufman, Andrea Fantin, Yifan Cao, Rodrigo Freitas, Daniel Miracle, Francisco Coury
@@ -224,7 +220,7 @@
   - name: Kudos
     url: https://www.growkudos.com/publications/10.1073%25252Fpnas.2322962121/reader
   featured: true
-  image: "/assets/img/research/paper-pnas-2024.png"
+  image: "/assets/img/research/card-pnas-2024.jpg"
 
 - title: 'Na vs Li metal anodes for batteries: unraveling thermodynamic and electronic origins of voids and developing descriptors for artificial surface coatings'
   authors: Victor Venturi, Rodrigo Freitas, Iwnetim I. Abate
@@ -251,7 +247,6 @@
   note: Selected for the journal’s <a href="https://link.springer.com/collections/acgajjjgef">Interest and Influence Collection</a> (most-read articles).
   featured: true
   image: "/assets/img/research/mrs-defects.jpg"
-  image_fit: contain
 
 - title: Dual phase patterning during a congruent grain boundary phase transition in elemental copper
   authors: Lena Langenohl*, Tobias Brink*, Rodrigo Freitas, Timofey Frolov, Gerhard Dehm, and Christian H. Liebscher

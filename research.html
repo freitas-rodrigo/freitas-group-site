@@ -12,7 +12,7 @@ permalink: /research/
 {% for t in r.themes %}
 <section class="band theme-row{% cycle '', ' band-soft flip' %}" id="{{ t.id }}">
   <div class="wrap split">
-    <figure class="split-media">{% if t.image %}<img src="{{ t.image | relative_url }}" alt="{{ t.image_alt }}" loading="lazy">{% endif %}</figure>
+    <figure class="split-media">{% if t.video %}<video src="{{ t.video | relative_url }}" poster="{{ t.image | relative_url }}" autoplay loop muted playsinline aria-label="{{ t.image_alt }}"></video>{% elsif t.image %}<img src="{{ t.image | relative_url }}" alt="{{ t.image_alt }}" loading="lazy">{% endif %}</figure>
     <div class="split-text">
       <h2>{{ t.title }}</h2>
       {% for para in t.text %}<p>{{ para }}</p>{% endfor %}

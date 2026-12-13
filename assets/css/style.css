@@ -67,7 +67,7 @@ h1 { font-size:clamp(2rem,4vw,2.9rem); margin:0; } h2 { font-size:clamp(1.45rem,
 /* research rows */
 .split { display:grid; grid-template-columns:5fr 7fr; gap:clamp(2rem,5vw,4.5rem); align-items:start; }
 .flip .split-media { order:2; }
-.split-media { margin:0; position:sticky; top:6rem; } .split-media img { border-radius:10px; width:100%; }
+.split-media { margin:0; position:sticky; top:6rem; } .split-media img, .split-media video { border-radius:10px; width:100%; display:block; }
 .split-text h2 { margin-top:0; } .split-text > p { max-width:var(--measure); }
 /* people */
 .pi, .profile { display:flex; gap:2.5rem; align-items:flex-start; flex-wrap:wrap; }
@@ -89,6 +89,11 @@ h1 { font-size:clamp(2rem,4vw,2.9rem); margin:0; } h2 { font-size:clamp(1.45rem,
 /* gallery */
 .masonry { columns:3 300px; column-gap:1.4rem; } .masonry figure { break-inside:avoid; margin:0 0 1.6rem; }
 .masonry img, .masonry video { width:100%; border-radius:8px; background:var(--soft); cursor:zoom-in; }
+.masonry.js-cols { columns:auto; display:flex; gap:1.4rem; align-items:flex-start; flex-wrap:wrap; }
+.masonry.js-cols > .wide { flex:0 0 100%; }
+.masonry.js-cols > .col { flex:1 1 0; min-width:0; }
+.masonry img, .masonry video { height:auto; }
+.masonry figure.wide { column-span:all; margin-bottom:2rem; }
 .gallery figcaption { font-size:.88rem; color:#444; margin-top:.55rem; }
 .lightbox { position:fixed; inset:0; background:rgba(10,10,12,.92); display:flex; align-items:center; justify-content:center; z-index:100; padding:2rem; cursor:zoom-out; }
 .lightbox img, .lightbox video { max-width:95vw; max-height:88vh; border-radius:6px; } .lightbox[hidden] { display:none; }

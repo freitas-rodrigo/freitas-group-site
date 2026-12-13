@@ -20,7 +20,8 @@ overview:
 themes:
   - id: chemistry
     title: Alloy chemistry
-    image: /assets/img/research/pnas-motif-map.png
+    image: /assets/img/research/motif-map.jpg
+    video: /assets/img/research/motif-map.mp4
     image_alt: Map of local chemical motifs in a three-component alloy
     text:
       - >-
@@ -41,7 +42,7 @@ themes:
         through precipitate fields to test the strengthening models used in alloy development.
   - id: solidification
     title: Solidification
-    image: /assets/img/research/crystallization.png
+    image: /assets/img/research/si-growth.png
     image_alt: Initial stages of crystal growth from the melt
     text:
       - >-

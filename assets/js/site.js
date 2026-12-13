@@ -36,3 +36,23 @@ if (gallery) {
   box.addEventListener('click', function () { box.hidden = true; box.innerHTML = ''; });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { box.hidden = true; box.innerHTML = ''; } });
 }
+
+// Gallery layout: keep the reading order left to right, placing each item in the shortest column
+var masonry = document.querySelector('.masonry');
+if (masonry) {
+  var items = Array.prototype.slice.call(masonry.querySelectorAll(':scope > figure'));
+  var layout = function () {
+    var w = masonry.clientWidth, n = w >= 900 ? 3 : (w >= 600 ? 2 : 1);
+    if (masonry.dataset.n == n) return; masonry.dataset.n = n;
+    masonry.innerHTML = ''; masonry.classList.add('js-cols');
+    var cols = [], hs = [];
+    items.forEach(function (f) { if (f.classList.contains('wide')) masonry.appendChild(f); });
+    for (var i = 0; i < n; i++) { var c = document.createElement('div'); c.className = 'col'; masonry.appendChild(c); cols.push(c); hs.push(0); }
+    items.forEach(function (f) {
+      if (f.classList.contains('wide')) return;
+      var m = f.querySelector('img, video'), r = m ? (m.getAttribute('height') / m.getAttribute('width')) || 1 : 1;
+      var k = hs.indexOf(Math.min.apply(null, hs)); cols[k].appendChild(f); hs[k] += r + 0.25;
+    });
+  };
+  layout(); window.addEventListener('resize', layout);
+}
