@@ -31,7 +31,7 @@ pi:
   links:
     - { name: CV, url: "https://www.dropbox.com/s/862xluabit6x3in/CV%20-%20Rodrigo%20Freitas.pdf?dl=0" }
     - { name: Google Scholar, url: "https://scholar.google.com/citations?user=6m8YLdcAAAAJ&hl" }
-    - { name: DMSE bio, url: "https://dmse.mit.edu/people/faculty/rodrigo-freitas/" }
+    - { name: DMSE profile, url: "https://dmse.mit.edu/people/faculty/rodrigo-freitas/" }
 
 # GoatCounter analytics: the code chosen at goatcounter.com ("" disables it)
 goatcounter: "freitas-mit"

@@ -15,7 +15,7 @@
   {% if site.banner.text != "" %}<div class="banner"><a href="{{ site.banner.url }}">{{ site.banner.text }}</a></div>{% endif %}
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/assets/img/brand/logo-full.png' | relative_url }}" alt="MIT · {{ site.title }}" width="379" height="42"></a>
+      <a class="brand" href="{{ '/' | relative_url }}"><img class="brand-mark" src="{{ '/assets/img/brand/mit-mark.png' | relative_url }}" alt="MIT" width="45" height="24"><span class="brand-name">{{ site.title }}</span></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav id="site-nav" aria-label="Main">
         {% for item in site.nav %}<a href="{{ item.url | relative_url }}"{% if page.url == item.url or page.url contains item.url and item.url != "/" %} aria-current="page"{% endif %}>{{ item.title }}</a>{% endfor %}
