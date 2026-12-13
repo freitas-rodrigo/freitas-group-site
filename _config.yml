@@ -28,12 +28,10 @@ pi:
   photo: /assets/img/people/rodrigo-freitas.jpg
   email: rodrigof@mit.edu
   office: 13-5049
-  honors:
-    - AFOSR Young Investigator Program Award (2025)
-    - DOE INCITE Award, Early Career Track (2023)
-    - Distinguished Alumni Award, University of Campinas (2026)
   links:
     - { name: CV, url: "https://www.dropbox.com/s/862xluabit6x3in/CV%20-%20Rodrigo%20Freitas.pdf?dl=0" }
     - { name: Google Scholar, url: "https://scholar.google.com/citations?user=6m8YLdcAAAAJ&hl" }
     - { name: DMSE bio, url: "https://dmse.mit.edu/people/faculty/rodrigo-freitas/" }
-    - { name: Contact information, url: "/contact/" }
+
+# GoatCounter analytics: the code chosen at goatcounter.com ("" disables it)
+goatcounter: "freitas-mit"

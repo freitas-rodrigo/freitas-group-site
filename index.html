@@ -7,7 +7,6 @@ full: true
   <img class="hero-media" src="{{ '/assets/img/research/nonequilibrium-sro.jpg' | relative_url }}" alt="">
   <div class="hero-shade"></div>
   <div class="wrap hero-text">
-    <p class="eyebrow">MIT · Department of Materials Science and Engineering</p>
     <h1>Atomistic foundations for physical metallurgy</h1>
     <p>{{ r.intro }}</p>
     <p class="hero-actions"><a class="button" href="{{ '/research/' | relative_url }}">Our research</a> <a class="button light" href="{{ '/join-us/' | relative_url }}">Join the group</a></p>
@@ -21,7 +20,7 @@ full: true
       {% for t in r.themes limit: 3 %}
       <a class="tile" href="{{ '/research/' | relative_url }}#{{ t.id }}">
         <img src="{{ t.image | relative_url }}" alt="" loading="lazy">
-        <span class="tile-body"><span class="tile-title">{{ t.title }}</span><span class="tile-text">{{ t.text[0] | truncatewords: 28 }}</span></span>
+        <span class="tile-body"><span class="tile-title">{{ t.title }}</span><span class="tile-text">{{ t.summary }}</span></span>
       </a>
       {% endfor %}
     </div>

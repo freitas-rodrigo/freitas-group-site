@@ -9,7 +9,6 @@ permalink: /group-members/
   <div>
     <h2>{{ pi.name }}</h2>
     <p>{{ pi.title }}<br>{{ pi.dept }}</p>
-    {% if pi.honors %}<p class="honors">{{ pi.honors | join: " · " }}</p>{% endif %}
     <p class="links">{% for l in pi.links %}<a href="{{ l.url | relative_url }}">{{ l.name }}</a>{% endfor %}</p>
   </div>
 </section>

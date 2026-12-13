@@ -20,8 +20,9 @@ overview:
 themes:
   - id: chemistry
     title: Atomic models that capture alloy chemistry
-    image: /assets/img/research/motif-cube.png
-    image_alt: Local chemical motifs in a three-element alloy
+    summary: Machine-learning potentials and a complete measure of chemical order, built on the local chemical motif.
+    image: /assets/img/research/cocrni-sro-tile.jpg
+    image_alt: Chemical short-range order in CoCrNi
     text:
       - >-
         Every atom in an alloy sits in a different chemical neighborhood. We defined the local chemical motif, an atom
@@ -37,8 +38,9 @@ themes:
         for example by measuring and computing the ordering enthalpy of CoCrNi with Francisco Coury's group.
   - id: processing
     title: Processing at the scale of real microstructure
-    image: /assets/img/research/nonequilibrium-sro.jpg
-    image_alt: Dislocations moving through an alloy with chemical short-range order
+    summary: Simulations with hundreds of millions of atoms show that how an alloy is made sets its chemistry.
+    image: /assets/img/research/dislocations-twins.jpg
+    image_alt: Dislocations and twin boundaries in a large-scale simulation
     text:
       - >-
         Using two INCITE allocations on the Frontier supercomputer, we simulate processing with hundreds of millions of
@@ -54,6 +56,7 @@ themes:
         testing these predictions.
   - id: next
     title: What comes next
+    summary: Testing solidification theory and strengthening models from the atoms up.
     image: /assets/img/research/precipitates.png
     image_alt: Dislocation network moving through a field of precipitates
     text:

@@ -25,7 +25,7 @@
   - processing
   - next
   featured: true
-  image: "/assets/img/research/precipitates.png"
+  image: "/assets/img/research/precipitates-paper.png"
 
 - title: Bond-informed search for ordered configurations in multi-principal element alloys
   authors: Gaurav Arora, Alex Tai, Rodrigo Freitas, and David Cereceda
@@ -94,6 +94,8 @@
   role: lead
 
 - title: Stable machine learning potentials for liquid metals via dataset engineering
+  image: /assets/img/research/jml-density.png
+  image_fit: contain
   authors: Alex Tai, Jason Ogbebor, Rodrigo Freitas
   venue: Journal of Molecular Liquids
   year: 2026
@@ -203,7 +205,8 @@
   - chemistry
   note: Highlighted in the <a href="https://www.nature.com/collections/ehbjaifcgc">Nobel Prize in Physics 2024</a> collection.
   featured: true
-  image: "/assets/img/research/motif-cube.png"
+  image: "/assets/img/research/npj-motif-triangles.png"
+  image_fit: contain
 
 - title: Comprehensive analysis of ordering in CoCrNi and CrNi₂ alloys
   authors: Vinícius Bacurau, Pedro Moreira, Gustavo Bertoli, Angelo Andreoli, Eric Mazzer, Flavio Assis, Piter Gargarella, Guilherme Koga, Guilherme C. Stumpf, Santiago Figueroa, Michael Widom, Michael Kaufman, Andrea Fantin, Yifan Cao, Rodrigo Freitas, Daniel Miracle, Francisco Coury
