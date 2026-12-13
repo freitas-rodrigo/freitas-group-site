@@ -20,8 +20,8 @@ overview:
 themes:
   - id: chemistry
     title: Alloy chemistry
-    image: /assets/img/research/cocrni-sro-tile.jpg
-    image_alt: Chemical short-range order in CoCrNi
+    image: /assets/img/research/pnas-motif-map.png
+    image_alt: Map of local chemical motifs in a three-component alloy
     text:
       - >-
         Every atom in an alloy sits in a different chemical neighborhood. We describe it by the local chemical motif,
@@ -31,8 +31,8 @@ themes:
         atoms alone.
   - id: microstructure
     title: Microstructural evolution
-    image: /assets/img/research/dislocations-twins.jpg
-    image_alt: Dislocations and twin boundaries in a large-scale simulation
+    image: /assets/img/research/precipitates.png
+    image_alt: Dislocation network moving through a field of precipitates
     text:
       - >-
         On the Frontier supercomputer we simulate processing with hundreds of millions of atoms and realistic defect
