@@ -1,0 +1,23 @@
+# Freitas Research Group website (freitas.mit.edu)
+
+Jekyll site published by GitHub Pages straight from the `main` branch (no build step, no plugins
+beyond what GitHub Pages supports). Rodrigo maintains it by asking Claude; keep changes small and
+content-driven.
+
+## Where content lives
+- `_data/publications.yml`: every paper, newest first. `role: lead|collab`, `featured: true` puts it
+  in "Selected papers" (home + publications). `topics` link papers to research themes.
+- `_people/<slug>.md`: one file per person. `group: grad|undergrad|alumni`, `order` sets position.
+  Alumni also have `role: phd|postdoc|ms|visiting|undergrad`, `years`, `now`. `profile: true` gives
+  them a linked page (body = bio). When someone graduates, change `group` to `alumni` and fill in
+  `role`, `years`, `now`; don't delete the file.
+- `_data/research.yml`: research intro and themes. `_data/gallery.yml`: simulation images.
+- `_data/documents.yml`: Documents page. `_config.yml`: nav, top banner (`banner.text: ""` hides it),
+  PI info.
+- Images: `assets/img/people/` (resize to <=600px), `assets/img/research/`. Convert GIFs to MP4.
+
+## Rules
+- Never invent author lists, years or DOIs: copy them from the paper or ask.
+- Run `jekyll build` and check for errors before pushing.
+- Work on a branch and open a PR unless Rodrigo says to publish directly.
+- Site must stay accessible (alt text, headings in order) per MIT policy.

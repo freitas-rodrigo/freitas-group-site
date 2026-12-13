@@ -4,5 +4,5 @@ title: Documents
 permalink: /documents/
 ---
 <ul class="docs">
-{% for d in site.data.documents %}<li><a href="{{ d.url }}">{{ d.title }}</a><br><span>{{ d.description }}</span></li>{% endfor %}
+{% for d in site.data.documents %}<li><a href="{{ d.url }}">{{ d.title }}</a><p>{{ d.description }}</p></li>{% endfor %}
 </ul>

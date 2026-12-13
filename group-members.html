@@ -3,36 +3,41 @@ layout: default
 title: Group members
 permalink: /group-members/
 ---
-{% assign ppl = site.data.people %}
-<section>
-  {% for p in ppl.pi %}
-  <div class="pi">
-    {% if p.photo != "" %}<img src="{{ p.photo | relative_url }}" alt="{{ p.name }}">{% endif %}
-    <div><h2>{{ p.name }}</h2><p>{{ p.title }}</p>
-    <p>{% for l in p.links %}{% if l.url != "" %}<a href="{{ l.url }}">{{ l.name }}</a>{% unless forloop.last %} · {% endunless %}{% endif %}{% endfor %}</p></div>
+{% assign pi = site.pi %}
+<section class="pi">
+  <img src="{{ pi.photo | relative_url }}" alt="Portrait of {{ pi.name }}">
+  <div>
+    <h2>{{ pi.name }}</h2>
+    <p>{{ pi.title }}<br>{{ pi.dept }}</p>
+    <p class="links">{% for l in pi.links %}<a href="{{ l.url | relative_url }}">{{ l.name }}</a>{% endfor %}</p>
   </div>
-  {% endfor %}
 </section>
-{% assign sections = "grad:Graduate students,undergrad:Undergraduate students" | split: "," %}
-{% for s in sections %}{% assign kv = s | split: ":" %}{% assign list = ppl[kv[0]] %}
-  {% if list.size > 0 %}
-  <h2>{{ kv[1] }}</h2>
-  <div class="people">{% for m in list %}
-    <figure class="person">
-      {% if m.photo %}<img src="{{ m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy">{% endif %}
-      <figcaption>{% if m.url %}<a href="{{ m.url }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}{% if m.note %}<small>{{ m.note }}</small>{% endif %}</figcaption>
-    </figure>{% endfor %}
-  </div>
-  {% endif %}
-{% endfor %}
+
+{% assign grad = site.people | where: "group", "grad" | sort: "order" %}
+<h2>Graduate students</h2>
+<div class="people">{% for m in grad %}{% include person-card.html m=m %}{% endfor %}</div>
+
+{% assign ug = site.people | where: "group", "undergrad" | sort: "order" %}
+{% if ug.size > 0 %}
+<h2>Undergraduate students</h2>
+<div class="people">{% for m in ug %}{% include person-card.html m=m %}{% endfor %}</div>
+{% endif %}
 
 <h2 id="alumni">Alumni</h2>
-{% assign roles = "phd:PhD,postdoc:Postdocs,ms:Master's,visiting:Visiting researchers,undergrad:Undergraduate researchers" | split: "," %}
-{% for r in roles %}{% assign kv = r | split: ":" %}{% assign list = ppl.alumni | where: "role", kv[0] %}
-  {% if list.size > 0 %}
-  <h3>{{ kv[1] }}</h3>
-  <table class="alumni"><thead><tr><th>Name</th><th>In group</th><th>Now</th></tr></thead><tbody>
-  {% for a in list %}<tr><td>{% if a.url %}<a href="{{ a.url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}{% if a.thesis %}<small>{{ a.thesis }}</small>{% endif %}</td><td>{{ a.years }}</td><td>{{ a.now }}</td></tr>{% endfor %}
-  </tbody></table>
-  {% endif %}
+{% assign alumni = site.people | where: "group", "alumni" %}
+{% assign roles = "phd:Ph.D.,postdoc:Postdoctoral researchers,ms:M.Sc.,visiting:Visiting and exchange students,undergrad:Undergraduate researchers" | split: "," %}
+{% for r in roles %}{% assign kv = r | split: ":" %}{% assign list = alumni | where: "role", kv[0] | sort: "order" %}
+{% if list.size > 0 %}
+<h3>{{ kv[1] }}</h3>
+<table class="alumni">
+  <thead><tr><th scope="col">Name</th><th scope="col">In the group</th><th scope="col">Now</th></tr></thead>
+  <tbody>{% for a in list %}
+    <tr>
+      <td>{% if a.profile %}<a href="{{ a.url | relative_url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}</td>
+      <td>{{ a.years }}{% if a.note %}{% if a.years != "" %}, {% endif %}{{ a.note }}{% endif %}</td>
+      <td>{{ a.now }}</td>
+    </tr>{% endfor %}
+  </tbody>
+</table>
+{% endif %}
 {% endfor %}

@@ -3,12 +3,13 @@ layout: default
 title: Join us
 permalink: /join-us/
 ---
-Start with our [group guide]({{ '/documents/' | relative_url }}).
+A good starting point for those interested in working with us is the [introductory guide]({{ '/documents/' | relative_url }}) to our group.
 
-**Graduate students.** We are accepting students admitted to DMSE or related departments. Email Rodrigo if you are interested.
+**Graduate students**<br>
+We are accepting graduate students who have been admitted to DMSE or related departments. For more information please email Rodrigo directly.
 
-**MIT undergraduates.** Ask Rodrigo about joining the group for a UROP.
+**MIT undergraduates**<br>
+Interested in joining our group for a UROP? Please email Rodrigo directly.
 
-**Undergraduates from other institutions.** Apply to an MIT summer program, such as the [MIT Summer Research Program](https://oge.mit.edu/msrp/) or the MIT MRSEC REU, and name the Freitas group as your research group. You can also join through MIT's Visiting Student status.
-
-_TO IMPORT: exact wording from current site._
+**Undergraduates from other institutions**<br>
+Please apply directly to one of many Summer research programs at MIT (e.g. [MIT Summer Research Program](https://oge.mit.edu/graddiversity/msrp/) or [MIT MRSEC REU](https://mitmrsec.mit.edu/education-outreach/undergrads)) and indicate us as your research group for the Summer! Alternatively, you may also conduct research as part of our group through the [Visiting Student](https://gradadmissions.mit.edu/programs/degrees/exchange-special-visiting) status.

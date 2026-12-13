@@ -1,59 +1,357 @@
-# All publications, newest first. One entry per paper.
+# All publications, newest first. One entry per paper. Claude edits this file
+# when you say "add this paper", "feature X", etc. See CLAUDE.md.
 #
 # Fields:
-#   title, authors, venue, year   (required; year: preprint for preprints)
-#   doi or url                    (link; doi preferred, without https://doi.org/)
-#   role: lead | collab           (lead = driven by the group; collab = collaboration)
-#   featured: true                (shows on the home page and in "Selected papers")
-#   topics: [crystallization, microstructure, ml]   (ids from _data/research.yml)
-#   summary                       (one-sentence takeaway, for featured papers)
-#   image, image_alt              (figure for featured cards, under /assets/img/research/)
-#   note                          (award, editor's choice, cover, etc.)
-#   press: [{name, url}]          (news coverage)
-#
-# NOTE: entries below are placeholders seeded from the old home-page highlights.
-# Full list is imported from the current site in the next step.
+#   title, authors, venue          required
+#   year                           a number, or "preprint"
+#   doi | url                      link (doi without https://doi.org/)
+#   role: lead | collab            lead = driven by the group; collab = collaboration
+#   featured: true                 shown under "Selected papers" (home + publications)
+#   topics: [...]                  ids from _data/research.yml (for the research page)
+#   summary                        one-line takeaway, shown on featured cards
+#   image, image_alt               figure for featured cards
+#   note                           award, editor's suggestion, collection, ...
+#   press: [{name, url}]           news coverage
+#   Authors: put * after names for equal contribution.
 
-- title: "TO IMPORT: Science Advances paper (non-equilibrium)"
-  authors: ""
+# ---------------- Preprints ----------------
+- title: "Precipitation strengthening: a collective multi-dislocation phenomenon"
+  authors: Mahmudul Islam, Nicolas Bertin, Sylvie Aubry, Vasily V. Bulatov, and Rodrigo Freitas
+  venue: arXiv
+  year: preprint
+  url: https://arxiv.org/pdf/2606.14890
+  role: lead
+  topics: [microstructure]
+
+- title: Bond-informed search for ordered configurations in multi-principal element alloys
+  authors: Gaurav Arora, Alex Tai, Rodrigo Freitas, and David Cereceda
+  venue: arXiv
+  year: preprint
+  doi: 10.48550/arXiv.2610.21718
+  role: collab
+
+- title: Direct Observation of Chemical Short-Range Order in CoCrNi Alloy Using Neutron Diffraction
+  authors: Vinícius P. Bacurau, Camilo Salvador, Guilherme C. Stumpf, Angelo F. Andreoli, Caroline B. Stoco, Eric M. Mazzer, Lewis Owen, Yifan Cao, Rodrigo Freitas, Daniel Miracle, Francisco G. Coury
+  venue: arXiv
+  year: preprint
+  doi: 10.48550/arXiv.2605.31395
+  role: collab
+
+- title: Chemical short-range order controls deformation pathways in a complex concentrated alloy
+  authors: Angelo F. Andreoli, Gabriela B. Ribeiro, Guilherme C. Stumpf, Maria F. L. Valverde, Gustavo Bertoli, Vinícius P. Bacurau, David D. S. Silva, Pedro H. F. Oliveira, Eric M. Mazzer, Mamta Silwal, Garritt J. Tucker, Rodrigo Freitas, Martin Sahlberg, Daniel Miracle, Francisco G. Coury
+  venue: arXiv
+  year: preprint
+  url: https://arxiv.org/abs/2607.13896
+  role: collab
+
+- title: Dislocation-Mediated Segregation and Cooperative Enrichment of Boron in Additively Manufactured Ni-Based Superalloys
+  authors: Tyler D. Doležal, Ho-A Kim, Zihan Lin, Youjin Kang, Rodrigo Freitas, Jong-Soo Bae, Fan Sun, Sangtae Kim, Emre Tekoglu, and Ju Li
+  venue: Preprint
+  year: preprint
+  role: lead
+
+# ---------------- 2026 ----------------
+- title: Machine learning potentials for modeling alloys across compositions
+  authors: Killian Sheriff, Daniel Xiao, Yifan Cao, Lewis R. Owen, Rodrigo Freitas
   venue: Science Advances
   year: 2026
   doi: 10.1126/sciadv.aea9951
   role: lead
   featured: true
   topics: [ml]
+  image: /assets/img/research/paper-sciadv-2026.png
+  press:
+    - { name: MIT News, url: "https://news.mit.edu/2026/better-way-to-model-metal-alloys-behavior-0619" }
+    - { name: SDSC, url: "https://www.sdsc.edu/news/2026/PR20260721-materials.html" }
 
-- title: "TO IMPORT: Nature Communications paper (non-equilibrium)"
-  authors: ""
+- title: On the nature of chemical short-range order evolution
+  authors: Guilherme C. Stumpf*, Yifan Cao*, Vinícius P. Bacurau, Daniel Miracle, Witor Wolf, Edgar D. Zanotto, Rodrigo Freitas, Francisco G. Coury
+  venue: Nature Communications
+  year: 2026
+  doi: 10.1038/s41467-026-75622-4
+  role: collab
+
+- title: Detecting the Onset and Progression of Spinodal Decomposition using Transient Grating Spectroscopy
+  authors: Maxwell Rae, Merrill Chiang, Mahmudul Islam, Angus Wylie, Avery Nguyen, Myles Stapelberg, Saleem A. Al Dajani, Kristýna Repček, Tomáš Grabec, Abby Kaplan, Rodrigo Freitas, Michael P. Short
+  venue: npj Materials Degradation
+  year: 2026
+  doi: 10.1038/s41529-026-00909-2
+  role: collab
+
+- title: Complementary thermodynamic mechanisms of boron and carbon segregation at grain boundaries in nickel alloys
+  authors: Tyler D. Doležal, Rodrigo Freitas, and Ju Li
+  venue: npj Computational Materials
+  year: 2026
+  doi: 10.1038/s41524-026-02176-w
+  role: lead
+
+- title: Stable machine learning potentials for liquid metals via dataset engineering
+  authors: Alex Tai, Jason Ogbebor, Rodrigo Freitas
+  venue: Journal of Molecular Liquids
+  year: 2026
+  doi: 10.1016/j.molliq.2026.129753
+  role: lead
+  topics: [ml]
+
+- title: "Spectral analysis of light interstitial segregation energies in Ni: The role of local Cr coordination for boron and carbon"
+  authors: Tyler D. Doležal, Rodrigo Freitas, and Ju Li
+  venue: Scripta Materialia
+  year: 2026
+  doi: 10.1016/j.scriptamat.2025.116974
+  role: lead
+
+- title: "Spectral sampling of boron diffusion in Ni alloys: Cr and Mo effects on bulk and grain boundary transport"
+  authors: Tyler D. Doležal, Rodrigo Freitas, and Ju Li
+  venue: Acta Materialia
+  year: 2026
+  doi: 10.1016/j.actamat.2025.121841
+  role: lead
+
+- title: Dislocation-mediated short-range order evolution during thermomechanical processing
+  authors: Mahmudul Islam, Killian Sheriff, Rodrigo Freitas
+  venue: Acta Materialia
+  year: 2026
+  doi: 10.1016/j.actamat.2025.121838
+  role: lead
+  topics: [microstructure]
+
+# ---------------- 2025 ----------------
+- title: Nonequilibrium chemical short-range order in metallic alloys
+  authors: Mahmudul Islam*, Killian Sheriff*, Yifan Cao*, and Rodrigo Freitas
   venue: Nature Communications
   year: 2025
   doi: 10.1038/s41467-025-64733-z
   role: lead
   featured: true
-  topics: [ml, microstructure]
+  topics: [microstructure]
+  image: /assets/img/research/paper-natcomm-2025.png
+  image_alt: Illustration by Daniel Xiao
+  press:
+    - { name: MIT News, url: "https://news.mit.edu/2025/uncovering-new-physics-metals-manufacturing-1008" }
+    - { name: DMSE News, url: "https://dmse.mit.edu/news/uncovering-new-physics-in-metals-manufacturing/" }
+    - { name: SDSC News, url: "https://www.sdsc.edu/news/2026/PR20260210-metals.html" }
 
-- title: "TO IMPORT: PNAS paper (machine learning and advanced alloys)"
-  authors: ""
-  venue: PNAS
+- title: "Atomistic mechanisms of oxidation and chlorine corrosion in Ni-based superalloys: The role of boron and light interstitial segregation"
+  authors: Tyler D. Doležal, Rodrigo Freitas, and Ju Li
+  venue: Acta Materialia
+  year: 2025
+  doi: 10.1016/j.actamat.2025.121556
+  role: lead
+
+- title: Capturing short-range order in high-entropy alloys with machine learning potentials
+  authors: Yifan Cao, Killian Sheriff, and Rodrigo Freitas
+  venue: npj Computational Materials
+  year: 2025
+  doi: 10.1038/s41524-025-01722-2
+  role: lead
+  topics: [ml]
+
+- title: "Segregation and ordering of light interstitials (B, C, H, and N) in Cr-Ni Alloys: Implications for grain boundary stability in superalloy design"
+  authors: Tyler D. Doležal, Rodrigo Freitas, and Ju Li
+  venue: Acta Materialia
+  year: 2025
+  doi: 10.1016/j.actamat.2025.121221
+  role: lead
+
+- title: Atomistic simulations of short-range ordering with light interstitials in Inconel superalloys
+  authors: Tyler D. Doležal, Emre Tekoglu, Jong-Soo Bae, Gi-Dong Sim, Rodrigo Freitas, and Ju Li
+  venue: Computational Materials Science
+  year: 2025
+  doi: 10.1016/j.commatsci.2025.113858
+  role: lead
+
+- title: Roadmap for the development of machine learning-based interatomic potentials
+  authors: "Section “Capturing chemical complexity in high-entropy materials”: Killian Sheriff*, Yifan Cao*, and Rodrigo Freitas"
+  venue: Modelling and Simulation in Materials Science and Engineering
+  year: 2025
+  doi: 10.1088/1361-651X/ad9d63
+  role: lead
+  topics: [ml]
+
+# ---------------- 2024 ----------------
+- title: Simultaneous discovery of reaction coordinates and committor functions using equivariant graph neural networks
+  authors: Killian Sheriff, Rodrigo Freitas, Amalie Trewartha, Steven Torrisi
+  venue: NeurIPS 2024 – AI for Accelerated Materials Discovery (AI4Mat) Workshop
+  year: 2024
+  url: https://openreview.net/pdf?id=NX2ROvVb2Y
+  role: lead
+  topics: [ml]
+
+- title: Chemical-motif characterization of short-range order with E(3)-equivariant graph neural networks
+  authors: Killian Sheriff, Yifan Cao, and Rodrigo Freitas
+  venue: npj Computational Materials
+  year: 2024
+  doi: 10.1038/s41524-024-01393-5
+  role: lead
+  featured: true
+  topics: [ml]
+  image: /assets/img/research/paper-npj-2024.png
+  note: 'Highlighted in the <a href="https://www.nature.com/collections/ehbjaifcgc">Nobel Prize in Physics 2024</a> collection.'
+
+- title: Comprehensive analysis of ordering in CoCrNi and CrNi₂ alloys
+  authors: Vinícius Bacurau, Pedro Moreira, Gustavo Bertoli, Angelo Andreoli, Eric Mazzer, Flavio Assis, Piter Gargarella, Guilherme Koga, Guilherme C. Stumpf, Santiago Figueroa, Michael Widom, Michael Kaufman, Andrea Fantin, Yifan Cao, Rodrigo Freitas, Daniel Miracle, Francisco Coury
+  venue: Nature Communications
+  year: 2024
+  doi: 10.1038/s41467-024-52018-w
+  role: collab
+
+- title: Quantifying chemical short-range order in metallic alloys
+  authors: Killian Sheriff*, Yifan Cao*, Tess Smidt, Rodrigo Freitas
+  venue: Proceedings of the National Academy of Sciences
   year: 2024
   doi: 10.1073/pnas.2322962121
   role: lead
   featured: true
   topics: [ml]
+  image: /assets/img/research/paper-pnas-2024.png
+  press:
+    - { name: MIT News, url: "https://news.mit.edu/2024/machine-learning-unlocks-secrets-advanced-alloys-0718" }
+    - { name: DMSE News, url: "https://dmse.mit.edu/news/machine-learning-unlocks-secrets-to-advanced-alloys/" }
+    - { name: ACCESS News, url: "https://access-ci.org/simulated-alloys/" }
+    - { name: Kudos, url: "https://www.growkudos.com/publications/10.1073%25252Fpnas.2322962121/reader" }
 
-- title: "TO IMPORT: npj Computational Materials article"
-  authors: ""
-  venue: npj Computational Materials
+- title: "Na vs Li metal anodes for batteries: unraveling thermodynamic and electronic origins of voids and developing descriptors for artificial surface coatings"
+  authors: Victor Venturi, Rodrigo Freitas, Iwnetim I. Abate
+  venue: Journal of Materials Chemistry A
   year: 2024
-  doi: 10.1038/s41524-024-01393-5
-  featured: true
-  topics: [ml]
+  doi: 10.1039/D4TA00971A
+  role: lead
 
-- title: "TO IMPORT: MRS Communications prospective (ML potentials for crystal defects)"
-  authors: ""
+# ---------------- 2022 ----------------
+- title: "Temperature extrapolation of molecular dynamics simulations of complex chemistry to microsecond timescales using kinetic models: applications to hydrocarbon pyrolysis"
+  authors: Vincent Dufour-Decieux, Brandi Ransom, Austin D. Sendek, Rodrigo Freitas, Jose Blanchet, and Evan J. Reed
+  venue: Journal of Chemical Theory and Computation
+  year: 2022
+  doi: 10.1021/acs.jctc.2c00623
+  role: collab
+
+- title: Machine-learning potentials for crystal defects
+  authors: Rodrigo Freitas and Yifan Cao
   venue: MRS Communications
   year: 2022
   doi: 10.1557/s43579-022-00221-5
   role: lead
   featured: true
   topics: [ml]
+  image: /assets/img/research/paper-mrs-2022.png
+  summary: Prospective article on the application of machine-learning potentials to crystal defects (open access).
+  note: 'Selected for the journal’s <a href="https://link.springer.com/collections/acgajjjgef">Interest and Influence Collection</a> (most-read articles).'
+
+- title: Dual phase patterning during a congruent grain boundary phase transition in elemental copper
+  authors: Lena Langenohl*, Tobias Brink*, Rodrigo Freitas, Timofey Frolov, Gerhard Dehm, and Christian H. Liebscher
+  venue: Nature Communications
+  year: 2022
+  doi: 10.1038/s41467-022-30922-3
+  role: collab
+
+- title: Data-centric framework for crystal structure identification in atomistic simulations using machine learning
+  authors: Heejung W. Chung*, Rodrigo Freitas*, Gowoon Cheon, and Evan J. Reed
+  venue: Physical Review Materials
+  year: 2022
+  doi: 10.1103/PhysRevMaterials.6.043801
+  role: lead
+  topics: [ml]
+  note: Editors’ Suggestion
+
+# ---------------- 2021 ----------------
+- title: Spectrum of exfoliable 1D van der Waals molecular wires and their electronic properties
+  authors: Yanbing Zhu, Daniel A. Rehn, Evan A. Antoniuk, Gowoon Cheon, Rodrigo Freitas, Aditi Krishnapriyan, and Evan J. Reed
+  venue: ACS Nano
+  year: 2021
+  url: https://pubs.acs.org/doi/abs/10.1021/acsnano.1c00781
+  role: collab
+
+- title: Atomic-level features for kinetic Monte Carlo models of complex chemistry from molecular dynamics simulations
+  authors: Vincent Dufour-Decieux, Rodrigo Freitas, and Evan Reed
+  venue: The Journal of Physical Chemistry A
+  year: 2021
+  doi: 10.1021/acs.jpca.1c00942
+  role: collab
+
+# ---------------- 2020 ----------------
+- title: Atomistic insights into metal hardening
+  authors: Luis A. Zepeda-Ruiz, Alexander Stukowski, Tomas Oppelstrup, Nicolas Bertin, Nathan Barton, Rodrigo Freitas, and Vasily V. Bulatov
+  venue: Nature Materials
+  year: 2020
+  url: https://www.nature.com/articles/s41563-020-00815-1
+  role: collab
+
+- title: Uncovering the effects of interface-induced ordering of liquid on crystal growth using machine learning
+  authors: Rodrigo Freitas and Evan J. Reed
+  venue: Nature Communications
+  year: 2020
+  url: https://www.nature.com/articles/s41467-020-16892-4
+  role: lead
+  topics: [crystallization, ml]
+
+# ---------------- 2019 ----------------
+- title: Transferable kinetic Monte Carlo models with thousands of reactions learned from molecular dynamics simulations
+  authors: Enze Chen, Qian Yang, Vincent Dufour-Décieux, Carlos A. Sing-Long, Rodrigo Freitas, and Evan J. Reed
+  venue: The Journal of Physical Chemistry A
+  year: 2019
+  url: https://pubs.acs.org/doi/abs/10.1021/acs.jpca.8b09947
+  role: collab
+
+# ---------------- 2018 ----------------
+- title: Quantum effects on dislocation motion from ring-polymer molecular dynamics
+  authors: Rodrigo Freitas, Mark Asta, and Vasily Bulatov
+  venue: npj Computational Materials
+  year: 2018
+  url: https://www.nature.com/articles/s41524-018-0112-9
+  role: lead
+  topics: [microstructure]
+
+- title: "Free energy of grain boundary phases: Atomistic calculations for Σ5(310)[001] grain boundary in Cu"
+  authors: Rodrigo Freitas, Robert E. Rudd, Mark Asta, and Timofey Frolov
+  venue: Physical Review Materials
+  year: 2018
+  url: https://journals.aps.org/prmaterials/abstract/10.1103/PhysRevMaterials.2.093603
+  role: lead
+
+- title: Anomalous diffusion of water molecules at grain boundaries in ice Ih
+  authors: Pedro A. Moreira, Roberto G. Veiga, Ingrid A. Ribeiro, Rodrigo Freitas, Julian Helfferich, and Maurice de Koning
+  venue: Physical Chemistry Chemical Physics
+  year: 2018
+  url: https://pubs.rsc.org/en/content/articlehtml/2018/cp/c8cp00933c
+  role: collab
+
+# ---------------- 2017 ----------------
+- title: "Capillary fluctuations of surface steps: An atomistic simulation study for the model Cu (111) system"
+  authors: Rodrigo Freitas, Timofey Frolov, and Mark Asta
+  venue: Physical Review E
+  year: 2017
+  url: https://journals.aps.org/pre/abstract/10.1103/PhysRevE.96.043308
+  role: lead
+  topics: [crystallization]
+
+- title: Free energy of steps at faceted (111) solid-liquid interfaces in the Si-Al system calculated using capillary fluctuation method
+  authors: Peyman Saidi, Rodrigo Freitas, Timofey Frolov, Mark Asta, and Jeff Hoyt
+  venue: Computational Materials Science
+  year: 2017
+  url: https://www.sciencedirect.com/science/article/pii/S0927025617301659
+  role: collab
+  topics: [crystallization]
+
+- title: "Step free energies at faceted solid surfaces: Theory and atomistic calculations for steps on the Cu (111) surface"
+  authors: Rodrigo Freitas, Timofey Frolov, and Mark Asta
+  venue: Physical Review B
+  year: 2017
+  url: https://journals.aps.org/prb/abstract/10.1103/PhysRevB.95.155444
+  role: lead
+  topics: [crystallization]
+
+# ---------------- 2016 ----------------
+- title: "The Uhlenbeck-Ford model: Exact virial coefficients and application as a reference system in fluid-phase free-energy calculations"
+  authors: Rodolfo Leite, Rodrigo Freitas, Rodolfo Azevedo, and Maurice de Koning
+  venue: The Journal of Chemical Physics
+  year: 2016
+  url: https://aip.scitation.org/doi/full/10.1063/1.4967775
+  role: collab
+
+- title: Nonequilibrium free-energy calculation of solids using LAMMPS
+  authors: Rodrigo Freitas, Mark Asta, and Maurice de Koning
+  venue: Computational Materials Science
+  year: 2016
+  url: https://www.sciencedirect.com/science/article/pii/S0927025615007089
+  role: lead
+  note: Editor’s Choice

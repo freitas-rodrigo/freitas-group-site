@@ -1,14 +1,16 @@
-{%- comment -%} Cards for featured papers. Optional include.topic filters by topic id. {%- endcomment -%}
 {%- assign feats = site.data.publications | where: "featured", true -%}
-{%- if include.topic -%}{%- assign feats = feats | where_exp: "p", "p.topics contains include.topic" -%}{%- endif -%}
 <div class="cards">
 {%- for p in feats -%}
+  {%- capture link -%}{% if p.doi %}https://doi.org/{{ p.doi }}{% else %}{{ p.url }}{% endif %}{%- endcapture -%}
   <article class="card">
-    {% if p.image %}<img src="{{ p.image | relative_url }}" alt="{{ p.image_alt | default: p.title }}" loading="lazy">{% endif %}
+    {% if p.image %}<a href="{{ link }}" tabindex="-1" aria-hidden="true"><img src="{{ p.image | relative_url }}" alt="" loading="lazy"></a>{% endif %}
     <div class="card-body">
-      <p class="card-venue">{{ p.venue }} · {{ p.year }}{% if p.role == "lead" %} · <span class="tag tag-lead">Group-led</span>{% endif %}</p>
-      <h3><a href="{% if p.doi %}https://doi.org/{{ p.doi }}{% else %}{{ p.url }}{% endif %}">{{ p.title }}</a></h3>
+      <p class="card-venue">{{ p.venue }} · {{ p.year }}</p>
+      <h3><a href="{{ link }}">{{ p.title }}</a></h3>
+      <p class="card-authors">{{ p.authors }}</p>
       {% if p.summary %}<p>{{ p.summary }}</p>{% endif %}
+      {% if p.note %}<p class="pub-note">{{ p.note }}</p>{% endif %}
+      {% if p.press %}<p class="pub-press">In the news: {% for x in p.press %}<a href="{{ x.url }}">{{ x.name }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</p>{% endif %}
     </div>
   </article>
 {%- endfor -%}

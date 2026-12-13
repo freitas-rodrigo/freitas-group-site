@@ -1,9 +1,8 @@
 {%- assign p = include.p -%}
-<li class="pub" data-role="{{ p.role }}" data-topics="{{ p.topics | join: ' ' }}">
+<li class="pub" data-role="{{ p.role }}">
   <span class="pub-title">{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a>{% elsif p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</span>
-  <span class="pub-authors">{{ p.authors }}</span>
-  <span class="pub-venue"><em>{{ p.venue }}</em>{% if p.year %} ({{ p.year }}){% endif %}</span>
-  {%- if p.role %} <span class="tag tag-{{ p.role }}">{% case p.role %}{% when "lead" %}Group-led{% when "collab" %}Collaboration{% endcase %}</span>{% endif -%}
+  <span class="pub-authors">{{ p.authors | replace: "Rodrigo Freitas", "<strong>Rodrigo Freitas</strong>" }}</span>
+  <span class="pub-venue"><em>{{ p.venue }}</em>{% if p.year != "preprint" %} ({{ p.year }}){% endif %}</span>
   {%- if p.note %}<span class="pub-note">{{ p.note }}</span>{% endif -%}
-  {%- if p.press %}<span class="pub-press">Press: {% for x in p.press %}<a href="{{ x.url }}">{{ x.name }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</span>{% endif -%}
+  {%- if p.press %}<span class="pub-press">In the news: {% for x in p.press %}<a href="{{ x.url }}">{{ x.name }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</span>{% endif -%}
 </li>

@@ -1,0 +1,31 @@
+# Simulation images shown in the gallery on the research page (formerly the home-page highlights).
+# video: mp4 (plays as a looping animation); image: still (used as poster for videos)
+- image: /assets/img/research/crystallization.png
+  caption: Initial stages of silicon growth. Liquid atoms are colored according to a Machine-Learning defined structural parameter. Atoms in the crystalline phase are colored in gray.
+- image: /assets/img/research/surface-step.png
+  caption: Surface step configuration from a Molecular Dynamics simulation. Using information collected from atomistic simulations we formulated a quantitative thermodynamic theory of step properties on faceted crystalline surfaces. Our approach was substantiated by further developing a statistical-mechanical framework for the configurational contributions to step free energies.
+- image: /assets/img/research/si-growth.png
+  caption: Crystal growth of silicon using Molecular Dynamics. The last frame shows the dislocation network formed during the growth process. Atomistic simulations of this magnitude have been called “cross-scale” for their ability to represent mesoscale elements of the microstructure while accounting for each constituent atom individually.
+- image: /assets/img/research/cu-growth.jpg
+  video: /assets/img/research/cu-growth.mp4
+  caption: Machine Learning assisted characterization of crystal growth of copper. Atoms are colored according a Machine Learning constructed parameter that encodes all atomic-scale mechanisms of crystallization.
+- image: /assets/img/research/interface-ordering.png
+  caption: Illustration of how interface-induced ordering of the liquid alters the local structure around crystallizing atoms.
+- image: /assets/img/research/capillary-waves.jpg
+  video: /assets/img/research/capillary-waves.mp4
+  caption: Capillary wave fluctuations of a rough surface step.
+- image: /assets/img/research/ml-classification.png
+  caption: Machine Learning based crystal-structure classification of a Molecular Dynamics simulation of copper crystallization.
+- image: /assets/img/research/dislocation.png
+  caption: Atomistic simulation of a screw dislocation where quantum effects on the mechanical properties metals were investigated.
+- image: /assets/img/research/island-growth.jpg
+  video: /assets/img/research/island-growth.mp4
+  caption: Island nucleation and growth mechanism in silicon during solidification from the melt.
+- image: /assets/img/research/dynamic-heterogeneity.png
+  caption: Dynamical heterogeneity in supercooled liquids detected through Machine Learning methods.
+- image: /assets/img/research/rough-step.png
+  caption: Capillary wave fluctuation of a rough surface step.
+- image: /assets/img/research/step-directions.png
+  caption: Atomic resolution of surface step directions.
+- image: /assets/img/research/attachment-interfaces.png
+  caption: Distribution of interfaces to which crystallizing atoms attach, showing a strong preference for (111) vicinals. Step–step separation distances for steps on (111) surfaces.

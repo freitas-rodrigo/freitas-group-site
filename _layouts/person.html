@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<div class="profile">
+  {% if page.photo %}<img src="{{ page.photo | relative_url }}" alt="Portrait of {{ page.name }}">{% endif %}
+  <div>
+    <h1>{{ page.name }}</h1>
+    {% if page.note %}<p class="muted">{{ page.note }}</p>{% endif %}
+    {% if page.group == "alumni" %}<p class="muted">Alumni{% if page.years != "" %}, {{ page.years }}{% endif %}{% if page.now != "" %}. Now: {{ page.now }}{% endif %}</p>{% endif %}
+    {% for e in page.education %}<p class="edu">{{ e }}</p>{% endfor %}
+    <p>{% if page.email %}<a href="mailto:{{ page.email }}">{{ page.email }}</a>{% endif %}{% if page.website %} · <a href="{{ page.website }}">{{ page.website | remove: "https://" | remove: "http://" }}</a>{% endif %}</p>
+    {{ content }}
+    <p><a href="{{ '/group-members/' | relative_url }}">← All group members</a></p>
+  </div>
+</div>

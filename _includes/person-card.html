@@ -1,0 +1,5 @@
+{%- assign m = include.m -%}
+<figure class="person">
+  {% if m.profile %}<a href="{{ m.url | relative_url }}">{% endif %}<img src="{{ m.photo | relative_url }}" alt="Portrait of {{ m.name }}" loading="lazy">{% if m.profile %}</a>{% endif %}
+  <figcaption>{% if m.profile %}<a href="{{ m.url | relative_url }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}{% if m.note %}<small>({{ m.note }})</small>{% endif %}</figcaption>
+</figure>

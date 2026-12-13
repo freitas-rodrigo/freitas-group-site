@@ -3,13 +3,31 @@ layout: default
 title: Research
 permalink: /research/
 ---
-<p class="lede">TO IMPORT: research intro.</p>
-{% for t in site.data.research %}
+{% assign r = site.data.research %}
+<p class="lede">{{ r.intro }}</p>
+{% if r.poster %}<p><a href="{{ r.poster | relative_url }}">Poster summarizing our research focus (PDF)</a></p>{% endif %}
+
+{% for t in r.themes %}
 <section class="theme" id="{{ t.id }}">
   <h2>{{ t.title }}</h2>
-  {% if t.image != "" %}<img src="{{ t.image | relative_url }}" alt="" loading="lazy">{% endif %}
-  <p>{{ t.text }}</p>
-  {% assign n = site.data.publications | where_exp: "p", "p.featured and p.topics contains t.id" | size %}
-  {% if n > 0 %}<h3>Key papers</h3>{% include featured.html topic=t.id %}{% endif %}
+  <div class="theme-body">
+    {% if t.image %}<img src="{{ t.image | relative_url }}" alt="" loading="lazy">{% endif %}
+    <div>{% for para in t.text %}<p>{{ para }}</p>{% endfor %}</div>
+  </div>
+  {% assign tp = site.data.publications | where_exp: "p", "p.topics contains t.id" %}
+  {% if tp.size > 0 %}
+  <h3>Related papers</h3>
+  <ul class="pubs compact">{% for p in tp limit: 5 %}{% include pub.html p=p %}{% endfor %}</ul>
+  {% endif %}
 </section>
 {% endfor %}
+
+<h2 id="gallery">Gallery</h2>
+<div class="gallery">
+{% for g in site.data.gallery %}
+  <figure>
+    {% if g.video %}<video src="{{ g.video | relative_url }}" poster="{{ g.image | relative_url }}" autoplay loop muted playsinline></video>{% else %}<img src="{{ g.image | relative_url }}" alt="" loading="lazy">{% endif %}
+    <figcaption>{{ g.caption }}</figcaption>
+  </figure>
+{% endfor %}
+</div>
