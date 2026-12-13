@@ -6,7 +6,7 @@ order: 5
 photo: "/assets/img/people/eliana-feygin.jpg"
 email: "efeygin@mit.edu"
 profile: true
-note: "co-advised with <a href='https://schuh.northwestern.edu/'>Prof. Schuh</a> (Northwestern)"
+note: "co-advised with <a href='https://schuh.northwestern.edu/'>Prof. Schuh</a>"
 education:
   - "B.Sc. in Materials and Nanosciences, University of Waterloo, Canada, 2021"
 ---
