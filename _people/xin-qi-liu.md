@@ -2,7 +2,7 @@
 name: "Xin Qi Liu"
 group: "alumni"
 role: "undergrad"
-order: 3
+order: 9
 years: "2023–2024"
 note: "UROP"
 now: ""

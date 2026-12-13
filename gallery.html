@@ -1,0 +1,14 @@
+---
+layout: default
+title: Gallery
+permalink: /gallery/
+---
+<div class="gallery">
+{% for g in site.data.gallery %}
+  {% assign p = nil %}{% if g.paper %}{% assign p = site.data.publications | where: "title", g.paper | first %}{% endif %}
+  <figure>
+    {% if g.video %}<video src="{{ g.video | relative_url }}" poster="{{ g.image | relative_url }}" autoplay loop muted playsinline aria-label="{{ g.caption | strip_html | escape }}"></video>{% else %}<img src="{{ g.image | relative_url }}" alt="{{ g.caption | strip_html | escape }}" loading="lazy">{% endif %}
+    <figcaption>{{ g.caption }}{% if p %} <a href="{% if p.doi %}https://doi.org/{{ p.doi }}{% else %}{{ p.url }}{% endif %}">({{ p.venue }}{% if p.year != "preprint" %} {{ p.year }}{% endif %})</a>{% endif %}</figcaption>
+  </figure>
+{% endfor %}
+</div>

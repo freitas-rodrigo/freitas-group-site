@@ -4,6 +4,7 @@ group: "alumni"
 role: "ms"
 order: 1
 years: "2021–2022"
+thesis: "Investigating Dislocation Behavior in High Entropy Alloys Using Atomistic Simulations"
 now: 'Graduate student in the <a href="http://hjkgrp.mit.edu/">Kulik Research Group</a> at MIT'
 photo: "/assets/img/people/changhwan.jpg"
 email: "ohch@mit.edu"

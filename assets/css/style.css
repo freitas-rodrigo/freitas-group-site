@@ -50,3 +50,6 @@ main { max-width:var(--max); margin:0 auto; padding:2rem 1.25rem 4rem; }
 .docs { list-style:none; padding:0; } .docs li { margin-bottom:1.4rem; } .docs a { font-weight:600; font-size:1.05rem; } .docs p { margin:.2rem 0 0; }
 .site-footer { border-top:1px solid var(--line); text-align:center; padding:2rem 1rem; color:var(--muted); font-size:.9rem; } .site-footer p { margin:.5rem 0 0; }
 @media (max-width:700px) { body { font-size:16px; } .theme-body { grid-template-columns:1fr; } .pi img, .profile > img { width:160px; } .alumni td:first-child { width:auto; } }
+.honors { font-size:.92rem; color:var(--muted); }
+.alumni small { display:block; font-weight:400; font-style:italic; }
+.pi > div { flex:1; min-width:260px; }

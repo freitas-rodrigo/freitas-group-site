@@ -1,31 +1,55 @@
-# Simulation images shown in the gallery on the research page (formerly the home-page highlights).
-# video: mp4 (plays as a looping animation); image: still (used as poster for videos)
-- image: /assets/img/research/crystallization.png
-  caption: Initial stages of silicon growth. Liquid atoms are colored according to a Machine-Learning defined structural parameter. Atoms in the crystalline phase are colored in gray.
-- image: /assets/img/research/surface-step.png
-  caption: Surface step configuration from a Molecular Dynamics simulation. Using information collected from atomistic simulations we formulated a quantitative thermodynamic theory of step properties on faceted crystalline surfaces. Our approach was substantiated by further developing a statistical-mechanical framework for the configurational contributions to step free energies.
-- image: /assets/img/research/si-growth.png
-  caption: Crystal growth of silicon using Molecular Dynamics. The last frame shows the dislocation network formed during the growth process. Atomistic simulations of this magnitude have been called “cross-scale” for their ability to represent mesoscale elements of the microstructure while accounting for each constituent atom individually.
+# Gallery page, in display order. Newest group-led work first.
+# image: still (also the poster for videos); video: mp4 that loops; paper: title of the related paper (links it)
+- image: /assets/img/research/deformation-2026.jpg
+  video: /assets/img/research/deformation-2026.mp4
+  caption: Large-scale deformation simulation following the dislocation network and the alloy's chemical order as strain accumulates.
+- image: /assets/img/research/nonequilibrium-sro.jpg
+  caption: Dislocation network (green) moving through an alloy, driving its chemical short-range order away from equilibrium.
+  paper: Nonequilibrium chemical short-range order in metallic alloys
+- image: /assets/img/research/precipitates.png
+  caption: A dislocation network sweeping through a field of precipitates.
+  paper: "Precipitation strengthening: a collective multi-dislocation phenomenon"
+- image: /assets/img/research/paper-sciadv-2026.png
+  caption: Random versus motif-based sampling of training data for machine-learning potentials.
+  paper: Machine learning potentials for modeling alloys across compositions
+- image: /assets/img/research/paper-pnas-2024.png
+  caption: Cover art for our PNAS paper on quantifying chemical short-range order.
+  paper: Quantifying chemical short-range order in metallic alloys
+- image: /assets/img/research/pnas-motif-map.png
+  caption: Map of local chemical motifs in a three-element alloy.
+  paper: Quantifying chemical short-range order in metallic alloys
+- image: /assets/img/research/motif-cube.png
+  caption: Local chemical motifs identified in an alloy by an E(3)-equivariant graph neural network.
+  paper: Chemical-motif characterization of short-range order with E(3)-equivariant graph neural networks
+- image: /assets/img/research/dislocations-twins.jpg
+  caption: Dislocations (green) and twin boundaries (gray) in a large-scale atomistic simulation.
+- image: /assets/img/research/cocrni-sro.jpg
+  caption: Chemical short-range order in CoCrNi (Ni red, Co blue, Cr yellow).
+- image: /assets/img/research/jmca-cover.jpg
+  caption: Journal of Materials Chemistry A cover for our work on Na and Li metal anodes.
+  paper: "Na vs Li metal anodes for batteries: unraveling thermodynamic and electronic origins of voids and developing descriptors for artificial surface coatings"
+# ---- earlier work (Rodrigo's PhD and postdoc) ----
 - image: /assets/img/research/cu-growth.jpg
   video: /assets/img/research/cu-growth.mp4
-  caption: Machine Learning assisted characterization of crystal growth of copper. Atoms are colored according a Machine Learning constructed parameter that encodes all atomic-scale mechanisms of crystallization.
-- image: /assets/img/research/interface-ordering.png
-  caption: Illustration of how interface-induced ordering of the liquid alters the local structure around crystallizing atoms.
+  caption: Machine-learning assisted characterization of crystal growth of copper. Atoms are colored by a machine-learned parameter that encodes the atomic-scale mechanisms of crystallization.
+  paper: Uncovering the effects of interface-induced ordering of liquid on crystal growth using machine learning
+- image: /assets/img/research/crystallization.png
+  caption: Initial stages of silicon growth. Liquid atoms are colored by a machine-learned structural parameter; crystalline atoms are gray.
+- image: /assets/img/research/island-growth.jpg
+  video: /assets/img/research/island-growth.mp4
+  caption: Island nucleation and growth in silicon during solidification from the melt.
 - image: /assets/img/research/capillary-waves.jpg
   video: /assets/img/research/capillary-waves.mp4
   caption: Capillary wave fluctuations of a rough surface step.
-- image: /assets/img/research/ml-classification.png
-  caption: Machine Learning based crystal-structure classification of a Molecular Dynamics simulation of copper crystallization.
+  paper: "Capillary fluctuations of surface steps: An atomistic simulation study for the model Cu (111) system"
+- image: /assets/img/research/surface-step.png
+  caption: Surface step configuration from a molecular dynamics simulation, the basis of a quantitative thermodynamic theory of steps on faceted surfaces.
+  paper: "Step free energies at faceted solid surfaces: Theory and atomistic calculations for steps on the Cu (111) surface"
 - image: /assets/img/research/dislocation.png
-  caption: Atomistic simulation of a screw dislocation where quantum effects on the mechanical properties metals were investigated.
-- image: /assets/img/research/island-growth.jpg
-  video: /assets/img/research/island-growth.mp4
-  caption: Island nucleation and growth mechanism in silicon during solidification from the melt.
+  caption: Screw dislocation simulation used to study quantum effects on the mechanical properties of metals.
+  paper: Quantum effects on dislocation motion from ring-polymer molecular dynamics
+- image: /assets/img/research/ml-classification.png
+  caption: Machine-learning crystal-structure classification of a molecular dynamics simulation of copper crystallization.
+  paper: Data-centric framework for crystal structure identification in atomistic simulations using machine learning
 - image: /assets/img/research/dynamic-heterogeneity.png
-  caption: Dynamical heterogeneity in supercooled liquids detected through Machine Learning methods.
-- image: /assets/img/research/rough-step.png
-  caption: Capillary wave fluctuation of a rough surface step.
-- image: /assets/img/research/step-directions.png
-  caption: Atomic resolution of surface step directions.
-- image: /assets/img/research/attachment-interfaces.png
-  caption: Distribution of interfaces to which crystallizing atoms attach, showing a strong preference for (111) vicinals. Step–step separation distances for steps on (111) surfaces.
+  caption: Dynamical heterogeneity in supercooled liquids detected with machine learning.

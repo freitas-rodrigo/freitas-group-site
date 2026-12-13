@@ -11,13 +11,16 @@ content-driven.
   Alumni also have `role: phd|postdoc|ms|visiting|undergrad`, `years`, `now`. `profile: true` gives
   them a linked page (body = bio). When someone graduates, change `group` to `alumni` and fill in
   `role`, `years`, `now`; don't delete the file.
-- `_data/research.yml`: research intro and themes. `_data/gallery.yml`: simulation images.
-- `_data/documents.yml`: Documents page. `_config.yml`: nav, top banner (`banner.text: ""` hides it),
-  PI info.
+- `_data/research.yml`: research intro and themes (drafted from Rodrigo's Sep 2026 FPR).
+- `_data/gallery.yml`: Gallery page, newest group-led work first; `paper:` links a publication by title.
+- `_config.yml`: nav, top banner (`banner.text: ""` hides it), PI info and honors.
+- Rodrigo's figure sources: Dropbox `miscellaneous/illustrations` and `manuscripts/important ones`
+  (the latter = his most important papers = the featured set).
 - Images: `assets/img/people/` (resize to <=600px), `assets/img/research/`. Convert GIFs to MP4.
 
 ## Rules
 - Never invent author lists, years or DOIs: copy them from the paper or ask.
 - Run `jekyll build` and check for errors before pushing.
-- Work on a branch and open a PR unless Rodrigo says to publish directly.
+- Until freitas.mit.edu points here, push to `main` (it only updates the github.io preview).
+  After launch, work on a branch and open a PR unless Rodrigo says to publish directly.
 - Site must stay accessible (alt text, headings in order) per MIT policy.

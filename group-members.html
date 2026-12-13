@@ -9,6 +9,7 @@ permalink: /group-members/
   <div>
     <h2>{{ pi.name }}</h2>
     <p>{{ pi.title }}<br>{{ pi.dept }}</p>
+    {% if pi.honors %}<p class="honors">{{ pi.honors | join: " · " }}</p>{% endif %}
     <p class="links">{% for l in pi.links %}<a href="{{ l.url | relative_url }}">{{ l.name }}</a>{% endfor %}</p>
   </div>
 </section>
@@ -33,7 +34,7 @@ permalink: /group-members/
   <thead><tr><th scope="col">Name</th><th scope="col">In the group</th><th scope="col">Now</th></tr></thead>
   <tbody>{% for a in list %}
     <tr>
-      <td>{% if a.profile %}<a href="{{ a.url | relative_url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}</td>
+      <td>{% if a.profile %}<a href="{{ a.url | relative_url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}{% if a.thesis %}<small>Thesis: {{ a.thesis }}</small>{% endif %}</td>
       <td>{{ a.years }}{% if a.note %}{% if a.years != "" %}, {% endif %}{{ a.note }}{% endif %}</td>
       <td>{{ a.now }}</td>
     </tr>{% endfor %}

@@ -3,7 +3,7 @@
 {%- for p in feats -%}
   {%- capture link -%}{% if p.doi %}https://doi.org/{{ p.doi }}{% else %}{{ p.url }}{% endif %}{%- endcapture -%}
   <article class="card">
-    {% if p.image %}<a href="{{ link }}" tabindex="-1" aria-hidden="true"><img src="{{ p.image | relative_url }}" alt="" loading="lazy"></a>{% endif %}
+    {% if p.image %}<a href="{{ link }}" tabindex="-1" aria-hidden="true"><img src="{{ p.image | relative_url }}" alt="" loading="lazy"{% if p.image_fit %} style="object-fit:{{ p.image_fit }}"{% endif %}></a>{% endif %}
     <div class="card-body">
       <p class="card-venue">{{ p.venue }} · {{ p.year }}</p>
       <h3><a href="{{ link }}">{{ p.title }}</a></h3>

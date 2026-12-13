@@ -4,7 +4,7 @@ group: "alumni"
 role: "postdoc"
 order: 1
 years: "2022–2023"
-now: 'Postdoctoral researcher in <a href="https://abatelab.mit.edu/">Prof. Abate</a>’s group at MIT (still visits us sometimes!)'
+now: "Postdoctoral Researcher, Argonne National Laboratory"
 photo: "/assets/img/people/victor.jpg"
 email: "vventuri@mit.edu"
 website: "https://www.mit.edu/~vventuri/"

@@ -1,37 +1,76 @@
-# Research page. "id" is what publications use in their "topics" list.
+# Research page. Theme "id" is what publications use in their "topics" list.
+# Draft rewritten Dec 2026 from Rodrigo's FPR research statement.
 intro: >-
-  We are a computational materials science research group based in the Department of Materials Science and Engineering at MIT.
-  Our work is focused on elucidating the mechanisms of microstructural evolution for systems of relevance in materials science broadly construed.
-  We employ a combination of computational, theoretical, and data-driven techniques to perform physics-based modeling of materials.
-poster: /assets/poster-2022.pdf
+  We work in computational physical metallurgy: the science of how the processing of a metal sets its internal
+  structure and, through it, its properties. We study it with atomistic simulations that follow every atom in a
+  material under the laws of physics.
+overview:
+  - >-
+    Nearly everything that carries load, heat, or current is a metallic alloy, from turbines and reactors to cars and
+    power lines. An alloy's properties do not follow from its list of elements alone. They come from how the atoms
+    arrange and from defects in that arrangement, such as dislocations, grain boundaries, and precipitates.
+    Metallurgists plan processing with a small set of quantitative frameworks (phase diagrams, solidification theory,
+    strengthening models) whose equations are empirical: reliable inside the data used to fit them, and unreliable
+    outside it, which is exactly where new alloys are developed.
+  - >-
+    Each of these frameworks is, at bottom, a statement about atoms, and atomistic simulation is the natural instrument
+    for testing it. Two obstacles kept that test out of reach. Chemical realism: the energy differences that govern
+    alloy chemistry are about a thousand times smaller than a chemical bond. Microstructural realism: simulations
+    typically hold one or a few defects, while a real alloy holds millions. Our research removes both.
 themes:
+  - id: chemistry
+    title: Atomic models that capture alloy chemistry
+    image: /assets/img/research/motif-cube.png
+    image_alt: Local chemical motifs in a three-element alloy
+    text:
+      - >-
+        Every atom in an alloy sits in a different chemical neighborhood. We defined the local chemical motif, an atom
+        together with its full first shell of neighbors, as the unit for describing it, and built a neural network that
+        tells millions of motifs apart. Counting motifs gives the first complete measure of chemical short-range order,
+        the subtle neighbor preferences that the pair statistics used since the 1950s cannot resolve.
+      - >-
+        The same count showed why machine-learning potentials had failed for alloys: in randomly generated training
+        data, the rare motifs that carry the chemistry almost never appear. Sampling the training set by motif gave a
+        single potential accurate across all compositions of CrCoNi, where foundation models trained on far larger
+        datasets miss by several times more. With these potentials we computed alloy phase diagrams from atoms alone,
+        with nothing fitted, and they land on decades of measurements. We also check our potentials against experiment,
+        for example by measuring and computing the ordering enthalpy of CoCrNi with Francisco Coury's group.
+  - id: processing
+    title: Processing at the scale of real microstructure
+    image: /assets/img/research/nonequilibrium-sro.jpg
+    image_alt: Dislocations moving through an alloy with chemical short-range order
+    text:
+      - >-
+        Using two INCITE allocations on the Frontier supercomputer, we simulate processing with hundreds of millions of
+        atoms and realistic defect networks, large enough to follow how an alloy's chemistry evolves while it is being
+        made.
+      - >-
+        Processing models assume that an alloy's chemistry is set by its temperature history. Our simulations show
+        otherwise. Deformation mixes atoms, but defect motion is also chemically biased and creates order at a fixed
+        rate, so a deformed alloy settles into a chemical state that no heat treatment reproduces. During
+        solidification, from casting speeds to the ultrafast growth of laser 3D printing, the solid inherits chemical
+        order from the liquid. How an alloy was made is part of its chemistry, which matters for anything that is
+        forged, rolled, or printed. Experimental groups at Penn State and the Federal University of São Carlos are now
+        testing these predictions.
+  - id: next
+    title: What comes next
+    image: /assets/img/research/precipitates.png
+    image_alt: Dislocation network moving through a field of precipitates
+    text:
+      - >-
+        Phase diagrams were the first framework we tested. Solidification theory and strengthening models are next: we
+        are extending phase-diagram calculations to full composition spaces, simulating solidification at the growth
+        rates of additive manufacturing to test how solute is trapped at moving interfaces, and following dislocation
+        networks through precipitate fields to test the strengthening models used in alloy development. The long-term
+        goal is to make atomistic simulation a practical partner to experiment: a way to test mechanisms, reduce
+        uncertainty, and guide interpretation where data are limited.
   - id: crystallization
-    title: Crystallization and solid-liquid interfaces
+    title: Earlier work on crystal growth and interfaces
     image: /assets/img/research/crystallization.png
+    image_alt: Initial stages of silicon growth from the melt
     text:
       - >-
-        Solidification from the melt is a pervasive process in industry, from metal casting for structural applications to the Czochralski process for semiconductor wafer growth for electronics.
-        It is important to control and understand the crystal growth process because it is at this stage that the material’s microstructure morphology is formed, which in turn defines the material’s mechanical, transport, and thermal properties.
-      - >-
-        We aim to develop models of crystal growth that are predictive and account for the nonequilibrium and multiscale behavior of materials during solidification.
-        Our approach is derived from atomistics principles and contains a physics-based description microstructural elements.
-  - id: microstructure
-    title: Microstructural evolution
-    image: /assets/img/research/dislocation.png
-    text:
-      - >-
-        Atomic-level modeling performed at large scales enables the investigation of mesoscale materials properties while taking into account the contribution of each constituent atom individually.
-        The spatial complexity of such cross-scale simulations renders them unsuitable for simple human visual inspection and challenging to post-process, severely limiting the amount and quality of scientific information that can be extracted.
-      - >-
-        Our work in this area involves the development of specialized structure characterization techniques to aid interpretation of cross-scale simulations.
-        We aim to better understand the interplay between thermodynamic and kinetic forces that govern the process of microstructure evolution.
-  - id: ml
-    title: Physics-based materials modeling with Machine Learning
-    image: /assets/img/research/ml-classification.png
-    text:
-      - >-
-        We perform physics-based modeling of materials by blending prevailing scientific methods with Machine Learning frameworks, producing physically-consistent models and conceptual knowledge.
-        By leveraging Machine Learning as an aid to augment human intuition we facilitate the computation of quantities of practical importance in materials science – such as activation energies, kinetic coefficients, free energies, and growth rates.
-      - >-
-        The algorithms developed in our research group aim to analyze atomistic simulations with unprecedented sophistication.
-        Our goal is to disentangle the contribution of each atomistic kinetic event leading to microstructural evolution in order to uncover the emergence of structure-property relationships.
+        Before MIT, Rodrigo's work focused on solidification and solid-liquid interfaces: free energies of surface steps
+        and grain-boundary phases, capillary fluctuations, quantum effects on dislocation motion, and machine-learning
+        characterization of crystal growth. He also implemented the nonequilibrium free-energy methods in LAMMPS that
+        made rigorous solid-phase free energies a routine calculation.

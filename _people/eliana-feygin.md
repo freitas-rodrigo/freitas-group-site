@@ -5,7 +5,7 @@ order: 5
 photo: "/assets/img/people/eliana-feygin.jpg"
 email: "efeygin@mit.edu"
 profile: true
-note: 'co-advised with <a href="https://schuh.mit.edu">Prof. Schuh</a>'
+note: "co-advised with Prof. Schuh"
 education:
   - "B.Sc. in Materials and Nanosciences, University of Waterloo, Canada, 2021"
 ---

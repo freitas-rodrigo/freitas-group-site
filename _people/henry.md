@@ -3,8 +3,9 @@ name: "Yifan (Henry) Cao"
 group: "alumni"
 role: "phd"
 order: 1
-years: ""
-now: "Postdoc at TAMU"
+years: "Ph.D. 2025"
+thesis: "Atomistic Insights into Alloy Solidification using Machine-Learning Potentials"
+now: "Postdoctoral researcher, Texas A&M University"
 photo: "/assets/img/people/henry.jpg"
 email: "yifanc@mit.edu"
 profile: true

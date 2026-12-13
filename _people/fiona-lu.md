@@ -1,7 +1,11 @@
 ---
 name: "Fiona Lu"
-group: "undergrad"
+group: "alumni"
+role: "undergrad"
 order: 6
+years: ""
+note: "UROP"
+now: ""
 photo: "/assets/img/people/fiona-lu.jpg"
 ---
 
