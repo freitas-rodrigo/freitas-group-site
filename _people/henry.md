@@ -1,5 +1,6 @@
 ---
 name: "Yifan (Henry) Cao"
+pub_names: ["Yifan Cao"]
 group: "alumni"
 role: "phd"
 order: 1

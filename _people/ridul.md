@@ -1,5 +1,6 @@
 ---
 name: "Mahmudul Islam (Ridul)"
+pub_names: ["Mahmudul Islam"]
 group: "grad"
 order: 1
 photo: "/assets/img/people/ridul.jpg"

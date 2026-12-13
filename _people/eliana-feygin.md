@@ -1,5 +1,6 @@
 ---
 name: "Eliana Feygin"
+pub_names: ["Eliana Feygin"]
 group: "grad"
 order: 5
 photo: "/assets/img/people/eliana-feygin.jpg"

@@ -1,5 +1,6 @@
 ---
 name: "Owen Dunton"
+pub_names: ["Owen Dunton"]
 group: "grad"
 order: 9
 photo: "/assets/img/people/owen-dunton.jpg"

@@ -3,7 +3,7 @@ layout: default
 title: Publications
 permalink: /publications/
 ---
-<p>See also <a href="https://scholar.google.com/citations?user=6m8YLdcAAAAJ&hl">Google Scholar</a>. * denotes equal contribution.</p>
+<p>See also <a href="https://scholar.google.com/citations?user=6m8YLdcAAAAJ&hl">Google Scholar</a>. <strong>Rodrigo Freitas</strong> in bold, <span class="grp">group members</span> highlighted, * equal contribution.</p>
 
 <h2>Selected papers</h2>
 {% include featured.html %}
@@ -13,6 +13,7 @@ permalink: /publications/
   <button type="button" data-filter="all" aria-pressed="true">All</button>
   <button type="button" data-filter="lead" aria-pressed="false">Led by our group</button>
   <button type="button" data-filter="collab" aria-pressed="false">Collaborations</button>
+  <label class="premit-toggle"><input type="checkbox" id="show-premit"> Include work before MIT</label>
 </div>
 {% assign groups = site.data.publications | group_by: "year" %}
 {% for g in groups %}

@@ -1,0 +1,6 @@
+{%- comment -%}Author list: PI in bold, group members (people with pub_names) highlighted.{%- endcomment -%}
+{%- assign a = include.authors | replace: "Rodrigo Freitas", "<strong>Rodrigo Freitas</strong>" -%}
+{%- for m in site.people -%}{%- for n in m.pub_names -%}
+{%- assign rep = '<span class="grp">' | append: n | append: '</span>' -%}{%- assign a = a | replace: n, rep -%}
+{%- endfor -%}{%- endfor -%}
+{{- a -}}

@@ -1,5 +1,6 @@
 ---
 name: "Killian Sheriff"
+pub_names: ["Killian Sheriff"]
 group: "alumni"
 role: "phd"
 order: 2

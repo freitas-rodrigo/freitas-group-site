@@ -62,6 +62,8 @@ h1 { font-size:clamp(2rem,4vw,2.9rem); margin:0; } h2 { font-size:clamp(1.45rem,
 .filters button[aria-pressed="true"] { background:var(--red); color:#fff; }
 .pub-year { display:grid; grid-template-columns:7rem 1fr; gap:1.5rem; } .pub-year h3 { margin:1.1rem 0 0; color:var(--red); font-size:1.25rem; }
 .pub[hidden], .pub-year[hidden] { display:none; }
+.grp { color:var(--red); font-weight:600; } .pub .grp { display:inline; }
+.premit-toggle { margin-left:auto; display:flex; align-items:center; gap:.4rem; font-size:.9rem; color:var(--muted); cursor:pointer; } .premit-toggle input { accent-color:var(--red); width:1rem; height:1rem; }
 /* research rows */
 .split { display:grid; grid-template-columns:5fr 7fr; gap:clamp(2rem,5vw,4.5rem); align-items:start; }
 .flip .split-media { order:2; }

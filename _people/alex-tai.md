@@ -1,5 +1,6 @@
 ---
 name: "Alex Tai"
+pub_names: ["Alex Tai"]
 group: "grad"
 order: 3
 photo: "/assets/img/people/alex-tai.jpg"

@@ -1,18 +1,25 @@
-// Publication filter: All / Led by our group / Collaborations
+// Publication filter: All / Led by our group / Collaborations, plus "Include work before MIT"
+var pubFilter = 'all', premit = document.getElementById('show-premit');
+function applyPubFilter() {
+  var showOld = premit && premit.checked;
+  document.querySelectorAll('.pub-year').forEach(function (sec) {
+    var shown = 0;
+    sec.querySelectorAll('.pub').forEach(function (li) {
+      var ok = (pubFilter === 'all' || li.dataset.role === pubFilter) && (showOld || !li.hasAttribute('data-premit'));
+      li.hidden = !ok; if (ok) shown++;
+    });
+    sec.hidden = shown === 0;
+  });
+}
 document.querySelectorAll('.filters').forEach(function (bar) {
   bar.addEventListener('click', function (e) {
     var btn = e.target.closest('button'); if (!btn) return;
-    var f = btn.dataset.filter;
+    pubFilter = btn.dataset.filter;
     bar.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b === btn); });
-    document.querySelectorAll('.pub-year').forEach(function (sec) {
-      var shown = 0;
-      sec.querySelectorAll('.pub').forEach(function (li) {
-        var ok = f === 'all' || li.dataset.role === f; li.hidden = !ok; if (ok) shown++;
-      });
-      sec.hidden = shown === 0;
-    });
+    applyPubFilter();
   });
 });
+if (premit) { premit.addEventListener('change', applyPubFilter); applyPubFilter(); }
 
 // Mobile menu
 var toggle = document.querySelector('.nav-toggle');

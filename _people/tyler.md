@@ -1,5 +1,6 @@
 ---
 name: "Tyler Doležal, Captain, USAF"
+pub_names: ["Tyler D. Doležal"]
 group: "grad"
 order: 7
 photo: "/assets/img/people/tyler.png"

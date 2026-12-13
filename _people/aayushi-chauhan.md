@@ -1,5 +1,6 @@
 ---
 name: "Aayushi Chauhan"
+pub_names: ["Aayushi Chauhan"]
 group: "grad"
 order: 6
 photo: "/assets/img/people/aayushi-chauhan.jpg"

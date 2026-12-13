@@ -1,5 +1,6 @@
 ---
 name: "Dr. Victor Venturi"
+pub_names: ["Victor Venturi"]
 group: "alumni"
 role: "postdoc"
 order: 1

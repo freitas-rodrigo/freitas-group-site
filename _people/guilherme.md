@@ -1,5 +1,6 @@
 ---
 name: "Guilherme Cardeal Stumpf"
+pub_names: ["Guilherme C. Stumpf"]
 group: "grad"
 order: 8
 photo: "/assets/img/people/guilherme.jpg"
