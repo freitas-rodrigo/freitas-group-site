@@ -5,13 +5,13 @@ beyond what GitHub Pages supports). Rodrigo maintains it by asking Claude; keep 
 content-driven.
 
 ## Where content lives
-- `_data/publications.yml`: every paper, newest first. `role: lead|collab`, `featured: true` puts it
+- `_data/publications.yml`: every paper, newest first. `role: lead|collab` (lead = Rodrigo first or last author), `featured: true` puts it
   in "Selected papers" (home + publications). `topics` link papers to research themes. `pre_mit: true` marks work from before MIT
-  (hidden on Publications unless the "Include work before MIT" box is ticked).
+  (its own "Before MIT" filter; Led/Collaborations show MIT-era work only).
 - `_people/<slug>.md`: one file per person. `group: grad|undergrad|alumni`, `order` sets position.
   Alumni also have `role: phd|postdoc|ms|visiting|undergrad`, `years`, `now`. `profile: true` gives
   them a linked page (body = bio). `pub_names` lists how the person is written in author lists
-  (highlighted in red on paper lists); add it when a new member publishes. When someone graduates, change `group` to `alumni` and fill in
+  (shaded gray in author lists); add it when a new member publishes. When someone graduates, change `group` to `alumni` and fill in
   `role`, `years`, `now`; don't delete the file.
 - `_data/research.yml`: research intro and themes (drafted from Rodrigo's Sep 2026 FPR).
 - `_data/gallery.yml`: Gallery page, newest group-led work first; `paper:` links a publication by title.

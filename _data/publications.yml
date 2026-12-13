@@ -5,12 +5,12 @@
 #   title, authors, venue          required
 #   year                           a number, or "preprint"
 #   doi | url                      link (doi without https://doi.org/)
-#   role: lead | collab            lead = driven by the group; collab = collaboration
+#   role: lead | collab            lead = Rodrigo Freitas is first or last author; otherwise collab
 #   featured: true                 shown under "Selected papers" (home + publications)
 #   topics: [...]                  research theme ids: chemistry, processing, next, crystallization
 #   summary                        one-line takeaway, shown on featured cards
 #   image, image_alt               figure for featured cards
-#   pre_mit: true                  work from before MIT (hidden unless the toggle is on)
+#   pre_mit: true                  work from before MIT (own "Before MIT" filter)
 #   note                           award, editor's suggestion, collection, ...
 #   press: [{name, url}]           news coverage
 #   Authors: put * after names for equal contribution.
@@ -53,7 +53,7 @@
   authors: Tyler D. Doležal, Ho-A Kim, Zihan Lin, Youjin Kang, Rodrigo Freitas, Jong-Soo Bae, Fan Sun, Sangtae Kim, Emre Tekoglu, and Ju Li
   venue: Preprint
   year: preprint
-  role: lead
+  role: collab
 
 - title: Machine learning potentials for modeling alloys across compositions
   authors: Killian Sheriff, Daniel Xiao, Yifan Cao, Lewis R. Owen, Rodrigo Freitas
@@ -92,7 +92,7 @@
   venue: npj Computational Materials
   year: 2026
   doi: 10.1038/s41524-026-02176-w
-  role: lead
+  role: collab
 
 - title: Stable machine learning potentials for liquid metals via dataset engineering
   image: "/assets/img/research/jml-fig2.jpg"
@@ -111,14 +111,14 @@
   venue: Scripta Materialia
   year: 2026
   doi: 10.1016/j.scriptamat.2025.116974
-  role: lead
+  role: collab
 
 - title: 'Spectral sampling of boron diffusion in Ni alloys: Cr and Mo effects on bulk and grain boundary transport'
   authors: Tyler D. Doležal, Rodrigo Freitas, and Ju Li
   venue: Acta Materialia
   year: 2026
   doi: 10.1016/j.actamat.2025.121841
-  role: lead
+  role: collab
 
 - title: Dislocation-mediated short-range order evolution during thermomechanical processing
   authors: Mahmudul Islam, Killian Sheriff, Rodrigo Freitas
@@ -128,6 +128,9 @@
   role: lead
   topics:
   - processing
+  featured: true
+  image: "/assets/img/research/acta-tmp-fig1.jpg"
+  image_fit: contain
 
 - title: Nonequilibrium chemical short-range order in metallic alloys
   authors: Mahmudul Islam*, Killian Sheriff*, Yifan Cao*, and Rodrigo Freitas
@@ -152,7 +155,7 @@
   venue: Acta Materialia
   year: 2025
   doi: 10.1016/j.actamat.2025.121556
-  role: lead
+  role: collab
 
 - title: Capturing short-range order in high-entropy alloys with machine learning potentials
   authors: Yifan Cao, Killian Sheriff, and Rodrigo Freitas
@@ -171,14 +174,14 @@
   venue: Acta Materialia
   year: 2025
   doi: 10.1016/j.actamat.2025.121221
-  role: lead
+  role: collab
 
 - title: Atomistic simulations of short-range ordering with light interstitials in Inconel superalloys
   authors: Tyler D. Doležal, Emre Tekoglu, Jong-Soo Bae, Gi-Dong Sim, Rodrigo Freitas, and Ju Li
   venue: Computational Materials Science
   year: 2025
   doi: 10.1016/j.commatsci.2025.113858
-  role: lead
+  role: collab
 
 - title: Roadmap for the development of machine learning-based interatomic potentials
   authors: 'Section “Capturing chemical complexity in high-entropy materials”: Killian Sheriff*, Yifan Cao*, and Rodrigo Freitas'
@@ -194,7 +197,7 @@
   venue: NeurIPS 2024 – AI for Accelerated Materials Discovery (AI4Mat) Workshop
   year: 2024
   url: https://openreview.net/pdf?id=NX2ROvVb2Y
-  role: lead
+  role: collab
 
 - title: Chemical-motif characterization of short-range order with E(3)-equivariant graph neural networks
   authors: Killian Sheriff, Yifan Cao, and Rodrigo Freitas
@@ -243,7 +246,7 @@
   venue: Journal of Materials Chemistry A
   year: 2024
   doi: 10.1039/D4TA00971A
-  role: lead
+  role: collab
 
 - title: 'Temperature extrapolation of molecular dynamics simulations of complex chemistry to microsecond timescales using kinetic models: applications to hydrocarbon pyrolysis'
   authors: Vincent Dufour-Decieux, Brandi Ransom, Austin D. Sendek, Rodrigo Freitas, Jose Blanchet, and Evan J. Reed
@@ -280,7 +283,7 @@
   year: 2022
   pre_mit: true
   doi: 10.1103/PhysRevMaterials.6.043801
-  role: lead
+  role: collab
   topics:
   - crystallization
   note: Editors’ Suggestion

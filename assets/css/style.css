@@ -46,7 +46,7 @@ h1 { font-size:clamp(2rem,4vw,2.9rem); margin:0; } h2 { font-size:clamp(1.45rem,
 .tile-body { padding:1.1rem 1.2rem 1.4rem; } .tile-title { display:block; font-weight:650; font-size:1.1rem; margin-bottom:.4rem; } .tile-text { display:block; font-size:.93rem; color:#444; }
 .cta { display:flex; align-items:center; justify-content:space-between; gap:2rem; flex-wrap:wrap; } .cta h2 { margin-bottom:.4rem; } .cta p { margin:0; max-width:40rem; }
 /* featured paper cards */
-.cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:1.4rem; }
+.cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:1.4rem; }
 .card { border:1px solid var(--line); border-radius:10px; overflow:hidden; display:flex; flex-direction:column; background:#fff; transition:box-shadow .2s; } .card:hover { box-shadow:0 12px 30px rgba(0,0,0,.07); }
 .card img { width:100%; aspect-ratio:16/10; object-fit:cover; background:#fff; border-bottom:1px solid var(--line); }
 .card-body { padding:1.1rem 1.2rem 1.3rem; } .card-body h3 { margin:.25rem 0 .5rem; font-size:1.05rem; } .card-body h3 a { color:var(--ink); } .card-body p { margin:.35rem 0; font-size:.9rem; }
@@ -62,8 +62,7 @@ h1 { font-size:clamp(2rem,4vw,2.9rem); margin:0; } h2 { font-size:clamp(1.45rem,
 .filters button[aria-pressed="true"] { background:var(--red); color:#fff; }
 .pub-year { display:grid; grid-template-columns:7rem 1fr; gap:1.5rem; } .pub-year h3 { margin:1.1rem 0 0; color:var(--red); font-size:1.25rem; }
 .pub[hidden], .pub-year[hidden] { display:none; }
-.grp { color:var(--red); font-weight:600; } .pub .grp { display:inline; }
-.premit-toggle { margin-left:auto; display:flex; align-items:center; gap:.4rem; font-size:.9rem; color:var(--muted); cursor:pointer; } .premit-toggle input { accent-color:var(--red); width:1rem; height:1rem; }
+.grp { background:#e9ebef; border-radius:3px; padding:0 .15em; color:inherit; } .pub .grp { display:inline; }
 /* research rows */
 .split { display:grid; grid-template-columns:5fr 7fr; gap:clamp(2rem,5vw,4.5rem); align-items:start; }
 .flip .split-media { order:2; }
