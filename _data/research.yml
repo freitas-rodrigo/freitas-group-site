@@ -1,0 +1,16 @@
+# Research themes. "id" is what publications use in their "topics" list.
+- id: crystallization
+  title: Crystallization and solid-liquid interfaces
+  image: ""
+  text: >-
+    TO IMPORT from current site.
+- id: microstructure
+  title: Microstructural evolution
+  image: ""
+  text: >-
+    TO IMPORT from current site.
+- id: ml
+  title: Physics-based materials modeling with machine learning
+  image: ""
+  text: >-
+    TO IMPORT from current site.

@@ -1,0 +1,15 @@
+---
+layout: default
+title: Research
+permalink: /research/
+---
+<p class="lede">TO IMPORT: research intro.</p>
+{% for t in site.data.research %}
+<section class="theme" id="{{ t.id }}">
+  <h2>{{ t.title }}</h2>
+  {% if t.image != "" %}<img src="{{ t.image | relative_url }}" alt="" loading="lazy">{% endif %}
+  <p>{{ t.text }}</p>
+  {% assign n = site.data.publications | where_exp: "p", "p.featured and p.topics contains t.id" | size %}
+  {% if n > 0 %}<h3>Key papers</h3>{% include featured.html topic=t.id %}{% endif %}
+</section>
+{% endfor %}

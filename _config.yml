@@ -1,0 +1,18 @@
+title: Freitas Research Group
+description: Computational materials science at MIT DMSE
+url: "https://freitas.mit.edu"
+baseurl: ""
+permalink: pretty
+markdown: kramdown
+exclude: [README.md, CLAUDE.md, Gemfile, Gemfile.lock, vendor]
+nav:
+  - { title: Group members, url: /group-members/ }
+  - { title: Research, url: /research/ }
+  - { title: Publications, url: /publications/ }
+  - { title: Documents, url: /documents/ }
+  - { title: Join us, url: /join-us/ }
+  - { title: Contact, url: /contact/ }
+# Banner shown at the top of every page. Leave text empty to hide it.
+banner:
+  text: "We have a postdoctoral position open"
+  url: "https://www.dropbox.com/scl/fi/0yd2o8ot2ne259lyoxigi/Postdoc-position-Freitas-MIT.pdf"

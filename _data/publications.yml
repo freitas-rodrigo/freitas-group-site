@@ -1,0 +1,59 @@
+# All publications, newest first. One entry per paper.
+#
+# Fields:
+#   title, authors, venue, year   (required; year: preprint for preprints)
+#   doi or url                    (link; doi preferred, without https://doi.org/)
+#   role: lead | collab           (lead = driven by the group; collab = collaboration)
+#   featured: true                (shows on the home page and in "Selected papers")
+#   topics: [crystallization, microstructure, ml]   (ids from _data/research.yml)
+#   summary                       (one-sentence takeaway, for featured papers)
+#   image, image_alt              (figure for featured cards, under /assets/img/research/)
+#   note                          (award, editor's choice, cover, etc.)
+#   press: [{name, url}]          (news coverage)
+#
+# NOTE: entries below are placeholders seeded from the old home-page highlights.
+# Full list is imported from the current site in the next step.
+
+- title: "TO IMPORT: Science Advances paper (non-equilibrium)"
+  authors: ""
+  venue: Science Advances
+  year: 2026
+  doi: 10.1126/sciadv.aea9951
+  role: lead
+  featured: true
+  topics: [ml]
+
+- title: "TO IMPORT: Nature Communications paper (non-equilibrium)"
+  authors: ""
+  venue: Nature Communications
+  year: 2025
+  doi: 10.1038/s41467-025-64733-z
+  role: lead
+  featured: true
+  topics: [ml, microstructure]
+
+- title: "TO IMPORT: PNAS paper (machine learning and advanced alloys)"
+  authors: ""
+  venue: PNAS
+  year: 2024
+  doi: 10.1073/pnas.2322962121
+  role: lead
+  featured: true
+  topics: [ml]
+
+- title: "TO IMPORT: npj Computational Materials article"
+  authors: ""
+  venue: npj Computational Materials
+  year: 2024
+  doi: 10.1038/s41524-024-01393-5
+  featured: true
+  topics: [ml]
+
+- title: "TO IMPORT: MRS Communications prospective (ML potentials for crystal defects)"
+  authors: ""
+  venue: MRS Communications
+  year: 2022
+  doi: 10.1557/s43579-022-00221-5
+  role: lead
+  featured: true
+  topics: [ml]

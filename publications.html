@@ -1,0 +1,21 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+---
+<p>Full list also on <a href="https://scholar.google.com/">Google Scholar</a>.</p>
+
+<h2>Selected papers</h2>
+{% include featured.html %}
+
+<h2>All publications</h2>
+<div class="filters" role="group" aria-label="Filter publications">
+  <button data-filter="all" aria-pressed="true">All</button>
+  <button data-filter="lead" aria-pressed="false">Group-led</button>
+  <button data-filter="collab" aria-pressed="false">Collaborations</button>
+</div>
+{% assign groups = site.data.publications | group_by: "year" %}
+{% for g in groups %}
+  <h3>{% if g.name == "preprint" %}Preprints{% else %}{{ g.name }}{% endif %}</h3>
+  <ul class="pubs">{% for p in g.items %}{% include pub.html p=p %}{% endfor %}</ul>
+{% endfor %}
