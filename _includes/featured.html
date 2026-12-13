@@ -7,7 +7,7 @@
     <div class="card-body">
       <p class="card-venue">{{ p.venue }} · {{ p.year }}</p>
       <h3><a href="{{ link }}">{{ p.title }}</a></h3>
-      <p class="card-authors">{% include authors.html authors=p.authors %}</p>
+      <p class="card-authors">{% if include.plain %}{{ p.authors }}{% else %}{% include authors.html authors=p.authors %}{% endif %}</p>
       {% if p.summary %}<p>{{ p.summary }}</p>{% endif %}
       {% if p.note %}<p class="pub-note">{{ p.note }}</p>{% endif %}
       {% if p.press %}<p class="pub-press">In the news: {% for x in p.press %}<a href="{{ x.url }}">{{ x.name }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</p>{% endif %}
