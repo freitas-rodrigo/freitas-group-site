@@ -13,7 +13,7 @@ content-driven.
   them a linked page (body = bio). `pub_names` lists how the person is written in author lists
   (shaded gray in author lists); add it when a new member publishes. When someone graduates, change `group` to `alumni` and fill in
   `role`, `years`, `now`; don't delete the file.
-- `_data/research.yml`: research intro and themes (edited with Rodrigo, Dec 2026; field description, no result lists or paper links).
+- `_data/research.yml`: research intro and themes (edited with Rodrigo, Dec 2026; field description, no result lists or paper links). `intro` is also the home-page hero text, so one edit updates both.
 - `_data/gallery.yml`: Gallery page, newest group-led work first; `paper:` links a publication by title.
 - `_config.yml`: nav, top banner (`banner.text: ""` hides it), PI info and honors.
 - Rodrigo's figure sources: Dropbox `miscellaneous/illustrations` and `manuscripts/important ones`
