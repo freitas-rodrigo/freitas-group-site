@@ -91,7 +91,7 @@
   role: collab
 
 - title: Stable machine learning potentials for liquid metals via dataset engineering
-  image: "/assets/img/research/card-jml-2026.jpg"
+  image: "/assets/img/cells/bcc_dis_MYB.jpg"
   authors: Alex Tai, Jason Ogbebor, Rodrigo Freitas
   venue: Journal of Molecular Liquids
   year: 2026
@@ -154,7 +154,7 @@
   role: lead
   topics: [chemistry]
   featured: true
-  image: "/assets/img/research/card-npj-2025.jpg"
+  image: "/assets/img/cells/fcc_dis_YOG.jpg"
 
 - title: 'Segregation and ordering of light interstitials (B, C, H, and N) in Cr–Ni alloys: Implications for grain boundary stability in superalloy design'
   authors: Tyler D. Doležal, Rodrigo Freitas, and Ju Li
