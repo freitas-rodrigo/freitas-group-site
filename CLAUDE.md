@@ -21,6 +21,38 @@ content-driven.
   (the latter = his most important papers = the featured set).
 - Images: `assets/img/people/` (resize to <=600px), `assets/img/research/`. Convert GIFs to MP4.
 
+## Updating publications ("update publications")
+Rodrigo's CV is the single source for publications: Dropbox `/Rodrigo Freitas/CV/main.tex`
+(read it with the Dropbox connector; on his Mac it is `~/MIT Dropbox/Rodrigo Freitas/CV/main.tex`).
+Use the "Journal Publications" section only; skip commented-out (`%`) items.
+
+Field mapping, CV `\item` -> `_data/publications.yml`:
+- ``` ``Title'' ``` -> `title` (drop LaTeX: `$\Sigma5$` -> Σ5, `CrNi$_2$` -> CrNi₂, `I$_\mathrm{h}$` -> Ih).
+- Author line -> `authors`, same order and spelling; `$^*$` -> `*` (equal contribution).
+  A `\textit{Section:}` line (Roadmap) goes in front: `Section “...”: names`.
+- Journal line -> `venue`, year in parentheses -> `year`. `\textit{Submitted (YYYY)}` -> `year: preprint`,
+  `venue: arXiv` if it has an arXiv id, else `venue: Preprint`.
+- `DOI: \href{https://doi.org/X}` -> `doi: X`. arXiv ids -> `url: https://arxiv.org/abs/<id>` (never the PDF,
+  never the 10.48550 DOI). Other links (`\texttt{Link}`) -> `url`, the abstract/forum page, not a PDF.
+- `See also: \href{u}{Name}` -> `press: [{name, url}]`. Italic notes (Editors' Suggestion, collections) -> `note`.
+- Volume/pages are not shown on the site.
+
+Categories:
+- `role: lead` if Rodrigo is first or last author, else `collab`. Overrides (keep the comment):
+  Nat Commun 2026 "On the nature of chemical short-range order evolution" = lead;
+  Nat Commun 2022 "Dual phase patterning..." = collab.
+- `pre_mit: true` for papers from 2022 and earlier, except MRS Communications 2022
+  ("Machine-learning potentials for crystal defects") and Nat Commun 2022 dual-phase.
+- New members who appear as authors need `pub_names` in their `_people` file.
+
+Steps:
+1. Diff every CV entry against publications.yml: missing, extra, and any field mismatch.
+2. Apply factual changes directly (new papers, preprint -> published, titles, authors, DOIs, years),
+   keeping newest-first order. If a title changes, update `paper:` in `_data/gallery.yml` too.
+3. Ask Rodrigo only about judgment calls: category overrides, whether to feature a new paper,
+   and its card figure/topics. If the CV itself looks wrong (checked against the paper), say so; don't edit the CV unasked.
+4. Build, push, and report a short list of what changed.
+
 ## Rules
 - Never invent author lists, years or DOIs: copy them from the paper or ask.
 - arXiv links always go to the abstract page (arxiv.org/abs/...), never the PDF.
