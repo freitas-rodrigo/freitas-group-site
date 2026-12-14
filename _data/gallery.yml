@@ -26,8 +26,8 @@
   caption: A dislocation network sweeping through a field of precipitates.
   paper: "Precipitation strengthening: a collective multi-dislocation phenomenon"
 - image: /assets/img/research/card-sciadv-2026.jpg
-  width: 1024
-  height: 584
+  width: 2400
+  height: 1369
   caption: Random versus motif-based sampling of training data for machine-learning potentials.
   paper: Machine learning potentials for modeling alloys across compositions
 - image: /assets/img/research/paper-pnas-2024.png
@@ -69,8 +69,8 @@
   caption: Surface step configuration from a molecular dynamics simulation, the basis of a quantitative thermodynamic theory of steps on faceted surfaces.
   paper: "Step free energies at faceted solid surfaces: Theory and atomistic calculations for steps on the Cu (111) surface"
 - image: /assets/img/research/dislocation.png
-  width: 905
-  height: 1024
+  width: 1454
+  height: 1646
   caption: Screw dislocation simulation used to study quantum effects on the mechanical properties of metals.
   paper: Quantum effects on dislocation motion from ring-polymer molecular dynamics
 - image: /assets/img/research/ml-classification.png
