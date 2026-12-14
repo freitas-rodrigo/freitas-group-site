@@ -73,8 +73,8 @@
   height: 1646
   caption: Screw dislocation simulation used to study quantum effects on the mechanical properties of metals.
   paper: Quantum effects on dislocation motion from ring-polymer molecular dynamics
-- image: /assets/img/research/ml-classification.png
-  width: 1024
-  height: 1009
+- image: /assets/img/research/ml-classification.jpg
+  width: 2400
+  height: 1060
   caption: Machine-learning crystal-structure classification of a molecular dynamics simulation of copper crystallization.
   paper: Data-centric framework for crystal structure identification in atomistic simulations using machine learning
