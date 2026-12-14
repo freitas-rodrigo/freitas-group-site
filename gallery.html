@@ -8,7 +8,7 @@ permalink: /gallery/
   {% assign p = nil %}{% if g.paper %}{% assign p = site.data.publications | where: "title", g.paper | first %}{% endif %}
   <figure{% if g.wide %} class="wide"{% endif %}>
     {% if g.video %}<video src="{{ g.video | relative_url }}" poster="{{ g.image | relative_url }}" width="{{ g.width }}" height="{{ g.height }}" autoplay loop muted playsinline aria-label="{{ g.caption | strip_html | escape }}"></video>{% else %}<img src="{{ g.image | relative_url }}" width="{{ g.width }}" height="{{ g.height }}" alt="{{ g.caption | strip_html | escape }}" loading="lazy">{% endif %}
-    <figcaption>{{ g.caption }}{% if p %} <a href="{% if p.doi %}https://doi.org/{{ p.doi }}{% else %}{{ p.url }}{% endif %}">({{ p.venue }}{% if p.year != "preprint" %} {{ p.year }}{% endif %})</a>{% endif %}{% if g.hq %} <a href="{{ g.hq | relative_url }}">Full resolution</a>{% endif %}</figcaption>
+    <figcaption>{{ g.caption }}{% if p %} <a href="{% if p.doi %}https://doi.org/{{ p.doi }}{% else %}{{ p.url }}{% endif %}">({{ p.venue }}{% if p.year != "preprint" %} {{ p.year }}{% endif %})</a>{% endif %}</figcaption>
   </figure>
 {% endfor %}
 </div>

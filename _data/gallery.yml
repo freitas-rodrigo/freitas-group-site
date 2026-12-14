@@ -1,11 +1,10 @@
 # Gallery page, in display order. Newest group-led work first.
 # image: still (also the poster for videos); video: mp4 that loops; paper: title of the related paper (links it)
-# wide: true spans the full width; hq: link to a full-resolution file
+# wide: true spans the full width
 - image: /assets/img/research/deformation-2026.jpg
-  width: 960
-  height: 480
+  width: 1920
+  height: 960
   video: /assets/img/research/deformation-2026.mp4
-  hq: /assets/img/research/deformation-2026-hq.mp4
   wide: true
   caption: Large-scale deformation simulation following the dislocation network and the alloy's chemical order as strain accumulates.
   paper: Dislocation-mediated short-range order evolution during thermomechanical processing
