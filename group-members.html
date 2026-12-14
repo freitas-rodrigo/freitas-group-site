@@ -3,16 +3,6 @@ layout: default
 title: Group members
 permalink: /group-members/
 ---
-{% assign pi = site.pi %}
-<section class="pi">
-  <img src="{{ pi.photo | relative_url }}" alt="Portrait of {{ pi.name }}">
-  <div>
-    <h2>{{ pi.name }}</h2>
-    <p class="pi-role">{{ pi.title }}<br>{{ pi.dept }}</p>
-    <p class="chips">{% for l in pi.links %}<a class="chip" href="{{ l.url | relative_url }}">{{ l.name }}</a>{% endfor %}</p>
-  </div>
-</section>
-
 {% assign grad = site.people | where: "group", "grad" | sort: "order" %}
 <h2>Graduate students</h2>
 <div class="people">{% for m in grad %}{% include person-card.html m=m %}{% endfor %}</div>

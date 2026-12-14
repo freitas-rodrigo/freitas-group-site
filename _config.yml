@@ -1,9 +1,10 @@
-title: Freitas Research Group
-description: Computational materials science at MIT DMSE
+title: Atomistic Metallurgy Group
+description: Rodrigo Freitas's research group at MIT. Atomistic simulation of metals and alloys.
 permalink: pretty
 markdown: kramdown
 exclude: [README.md, CLAUDE.md, Gemfile, Gemfile.lock, vendor]
 nav:
+  - { title: Dr. Freitas, url: /dr-freitas/ }
   - { title: Group members, url: /group-members/ }
   - { title: Research, url: /research/ }
   - { title: Publications, url: /publications/ }
@@ -28,6 +29,13 @@ pi:
   photo: /assets/img/people/rodrigo-freitas.jpg
   email: rodrigof@mit.edu
   office: 13-5049
+  bio: >-
+    Rodrigo Freitas is the TDK Assistant Professor in the Department of Materials Science and Engineering at MIT.
+    His research uses atomistic simulations to study how manufacturing builds the internal structure of metals and
+    how that structure determines their performance. He earned a B.Sc. in Physics from the University of Campinas in
+    Brazil, followed by a Ph.D. in Materials Science and Engineering from the University of California, Berkeley,
+    where he was also a Graduate Scholar at Lawrence Livermore National Laboratory. Before joining MIT, he held a
+    postdoctoral research position at Stanford University.
   links:
     - { name: CV, url: /assets/docs/CV-Rodrigo-Freitas.pdf }
     - { name: Google Scholar, url: "https://scholar.google.com/citations?user=6m8YLdcAAAAJ&hl" }

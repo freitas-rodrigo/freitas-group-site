@@ -1,0 +1,18 @@
+---
+layout: default
+title: Dr. Freitas
+permalink: /dr-freitas/
+full: true
+---
+{% assign pi = site.pi %}
+<div class="wrap page-body">
+<section class="pi pi-page">
+  <img src="{{ pi.photo | relative_url }}" alt="Portrait of {{ pi.name }}">
+  <div>
+    <h1>{{ pi.name }}</h1>
+    <p class="pi-role">{{ pi.title }}<br>{{ pi.dept }}</p>
+    <p class="chips">{% for l in pi.links %}<a class="chip" href="{{ l.url | relative_url }}">{{ l.name }}</a>{% endfor %}</p>
+  </div>
+</section>
+<div class="pi-bio">{{ pi.bio | markdownify }}</div>
+</div>
