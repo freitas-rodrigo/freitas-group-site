@@ -23,8 +23,8 @@ themes:
 
   - id: microstructure
     title: Microstructural evolution
-    image: /assets/img/research/precipitates.jpg
-    image_alt: Dislocation network moving through a field of precipitates
+    image: /assets/img/research/precipitates.png
+    image_alt: Simulated metal crystal with precipitates (blue) and a dense dislocation network (green); the lower half shows the atoms
     text:
       - >-
         Each time a metal is forged, rolled or heat treated, its grains, dislocations and precipitates rearrange, and
