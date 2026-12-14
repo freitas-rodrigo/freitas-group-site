@@ -11,7 +11,7 @@ content-driven.
 - `_people/<slug>.md`: one file per person. `group: grad|undergrad|alumni`, `order` sets position.
   Alumni also have `role: phd|postdoc|ms|visiting|undergrad`, `years`, `now`. `profile: true` gives
   them a linked page (body = bio). `pub_names` lists how the person is written in author lists
-  (shaded gray in author lists); add it when a new member publishes. When someone graduates, change `group` to `alumni` and fill in
+  (shown in red in author lists); add it when a new member publishes. When someone graduates, change `group` to `alumni` and fill in
   `role`, `years`, `now`; don't delete the file.
 - `_data/research.yml`: research intro and themes (edited with Rodrigo, Dec 2026; field description, no result lists or paper links). `intro` is also the home-page hero text, so one edit updates both.
 - `_data/gallery.yml`: Gallery, split into pages by section (`sections:` with `id`, `title`, `items`; first section is /gallery/, others /gallery/<id>/ from `gallery/<id>.html`). Newest group-led work first within a section; `paper:` links a publication by its exact title. If you change a paper title in publications.yml, update it here too (an unmatched title silently drops the link).
