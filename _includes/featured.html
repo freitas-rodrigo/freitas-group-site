@@ -5,7 +5,7 @@
   <article class="card">
     {% if p.image %}<a href="{{ link }}" tabindex="-1" aria-hidden="true"><img src="{{ p.image | relative_url }}" alt="" loading="lazy"{% if p.image_fit %} style="object-fit:{{ p.image_fit }}"{% endif %}></a>{% endif %}
     <div class="card-body">
-      <p class="card-venue">{{ p.venue }} · {{ p.year }}</p>
+      <p class="card-venue">{{ p.venue_short | default: p.venue }} · {{ p.year }}</p>
       <h3><a href="{{ link }}">{{ p.title }}</a></h3>
       <p class="card-authors">{% if include.plain %}{{ p.authors }}{% else %}{% include authors.html authors=p.authors %}{% endif %}</p>
       {% if p.summary %}<p>{{ p.summary }}</p>{% endif %}

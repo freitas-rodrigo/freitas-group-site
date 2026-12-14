@@ -7,6 +7,7 @@
 #   doi | url                      link (doi without https://doi.org/)
 #   role: lead | collab            lead = Rodrigo Freitas is first or last author; otherwise collab
 #   featured: true                 shown under "Selected papers" (home + publications)
+#   venue_short                    shorter journal name for Selected papers cards (keeps it on one line)
 #   topics: [...]                  research theme ids: chemistry, microstructure, solidification (lead papers show as key papers)
 #   summary                        one-line takeaway, shown on featured cards
 #   image, image_alt               figure for featured cards
@@ -204,6 +205,7 @@
 - title: Quantifying chemical short-range order in metallic alloys
   authors: Killian Sheriff*, Yifan Cao*, Tess Smidt, Rodrigo Freitas
   venue: Proceedings of the National Academy of Sciences
+  venue_short: PNAS
   year: 2024
   doi: 10.1073/pnas.2322962121
   role: lead
