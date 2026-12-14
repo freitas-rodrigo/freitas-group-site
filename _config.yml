@@ -4,7 +4,7 @@ permalink: pretty
 markdown: kramdown
 exclude: [README.md, CLAUDE.md, Gemfile, Gemfile.lock, vendor]
 nav:
-  - { title: Dr. Freitas, url: /dr-freitas/ }
+  - { title: Prof. Freitas, url: /prof-freitas/ }
   - { title: Group members, url: /group-members/ }
   - { title: Research, url: /research/ }
   - { title: Publications, url: /publications/ }
