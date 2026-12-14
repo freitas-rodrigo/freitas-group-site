@@ -98,9 +98,9 @@ sections:
       video: /assets/img/research/si-dislocations.mp4
       caption: Evolution of the dislocation network inside a growing silicon crystal.
       paper: Uncovering the effects of interface-induced ordering of liquid on crystal growth using machine learning
-    - image: /assets/img/research/si-growth.png
-      width: 1100
-      height: 1100
+    - image: /assets/img/research/si-growth-full.jpg
+      width: 1400
+      height: 1400
       caption: Initial stages of silicon growth. Liquid atoms are colored by a machine-learned structural parameter; crystalline atoms are gray.
       paper: Uncovering the effects of interface-induced ordering of liquid on crystal growth using machine learning
     - image: /assets/img/research/dynamic-heterogeneity.png
