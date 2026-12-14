@@ -99,10 +99,12 @@ h1 { font-size:clamp(2rem,4vw,2.9rem); margin:0; } h2 { font-size:clamp(1.45rem,
 .lightbox img, .lightbox video { max-width:95vw; max-height:88vh; border-radius:6px; } .lightbox[hidden] { display:none; }
 .docs { list-style:none; padding:0; }
 /* footer */
-.site-footer { border-top:1px solid var(--line); padding:2.5rem 0 2rem; font-size:.85rem; color:var(--muted); }
+.site-footer { border-top:3px solid var(--red); background:var(--soft); padding:3rem 0 2.2rem; font-size:.85rem; color:var(--muted); }
 .footer-inner { display:flex; flex-direction:column; align-items:center; gap:1.2rem; text-align:center; }
-.footer-logos { display:flex; align-items:center; gap:2.5rem; flex-wrap:wrap; justify-content:center; } .footer-logos img { height:auto; }
+.footer-logos { display:flex; align-items:center; gap:2.2rem; flex-wrap:wrap; justify-content:center; } .footer-logos img { height:auto; }
 .site-footer p { margin:0; }
+.footer-divider { width:1px; height:44px; background:#cfcfd4; }
+@media (max-width:520px) { .footer-divider { display:none; } }
 @media (max-width:900px) {
   .tiles { grid-template-columns:1fr; } .split { grid-template-columns:1fr; } .flip .split-media { order:0; } .split-media { position:static; max-width:520px; }
   .pub-year, .alumni-group { grid-template-columns:1fr; gap:.6rem; }
