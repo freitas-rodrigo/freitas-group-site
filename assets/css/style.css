@@ -104,7 +104,7 @@ h1 { font-size:clamp(2rem,4vw,2.9rem); margin:0; } h2 { font-size:clamp(1.45rem,
 .footer-inner { display:flex; flex-direction:column; align-items:center; gap:1.2rem; text-align:center; }
 .footer-logos { display:flex; align-items:center; gap:2.2rem; flex-wrap:wrap; justify-content:center; } .footer-logos img { height:auto; }
 .site-footer p { margin:0; }
-.footer-divider { width:1px; height:44px; background:#cfcfd4; }
+.footer-divider { width:1px; height:58px; background:#cfcfd4; }
 @media (max-width:520px) { .footer-divider { display:none; } }
 @media (max-width:900px) {
   .tiles { grid-template-columns:1fr; } .split { grid-template-columns:1fr; } .flip .split-media { order:0; } .split-media { position:static; max-width:520px; }
