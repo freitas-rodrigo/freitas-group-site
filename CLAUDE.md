@@ -23,7 +23,7 @@ content-driven.
 - Figures: always use the original file at full quality (never a crop/screenshot of a web copy or paper). Card figures
   should fill the 16:10 card with as little white space as possible.
 - `assets/img/cells/`: 18 card-ready alloy cell renders (1920x1200, cube at full height). Use one as the card figure
-  for a featured paper with no striking figure of its own (in use, picked by Rodrigo to look good together: fcc_L10_YB = Nat Commun 2026 SRO evolution, fcc_D022_MB = J Mol Liq, fcc_dis_MYBOG = npj 2025).
+  for a featured paper with no striking figure of its own (in use, chosen to look good together in the card grid: fcc_L10_YB = Nat Commun 2026 SRO evolution, fcc_D022_MB = J Mol Liq, fcc_dis_MYBOG = npj 2025).
   Pick an unused one. Source: Rodrigo's `cells_18_individual` renders; the grid version is in the gallery (Roadmap paper).
 
 ## Updating publications ("update publications")
