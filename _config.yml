@@ -40,7 +40,6 @@ pi:
     - { name: CV, url: /assets/docs/CV-Rodrigo-Freitas.pdf }
     - { name: Google Scholar, url: "https://scholar.google.com/citations?user=6m8YLdcAAAAJ&hl" }
     - { name: ORCID, url: "https://orcid.org/0000-0001-8523-2916" }
-    - { name: DMSE profile, url: "https://dmse.mit.edu/people/faculty/rodrigo-freitas/" }
 
 # GoatCounter analytics: the code chosen at goatcounter.com ("" disables it)
 goatcounter: "freitas-mit"
