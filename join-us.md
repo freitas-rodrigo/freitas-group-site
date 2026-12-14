@@ -8,6 +8,9 @@ A good starting point for those interested in working with us is the [introducto
 **Graduate students**<br>
 We are accepting graduate students who have been admitted to DMSE or related departments. For more information please email Rodrigo directly.
 
+**Postdocs**<br>
+We currently have no open postdoc positions. Openings will be posted on this page.
+
 **MIT undergraduates**<br>
 Interested in joining our group for a UROP? Please email Rodrigo directly.
 
