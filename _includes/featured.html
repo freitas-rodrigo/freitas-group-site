@@ -1,4 +1,4 @@
-{%- assign feats = site.data.publications | where: "featured", true -%}
+{%- assign feats = site.data.publications | where: "featured", true | sort: "card_order", "last" -%}
 <div class="cards">
 {%- for p in feats -%}
   {%- capture link -%}{% if p.doi %}https://doi.org/{{ p.doi }}{% else %}{{ p.url }}{% endif %}{%- endcapture -%}

@@ -6,7 +6,7 @@ content-driven.
 
 ## Where content lives
 - `_data/publications.yml`: every paper, newest first. `role: lead|collab` (lead = Rodrigo first or last author, plus exceptions he names, marked with a comment), `featured: true` puts it
-  in "Selected papers" (home + publications). `topics` link papers to research themes. `pre_mit: true` marks work from before MIT
+  in "Selected papers" (home + publications); `card_order` sets the card position (chosen so neighbouring cards, e.g. Ridul's two dislocation papers, don't look alike; give a newly featured paper one too). `topics` link papers to research themes. `pre_mit: true` marks work from before MIT
   (its own "Before MIT" filter; Led/Collaborations show MIT-era work only).
 - `_people/<slug>.md`: one file per person. `group: grad|undergrad|alumni`, `order` sets position.
   Alumni also have `role: phd|postdoc|ms|visiting|undergrad`, `years`, `now`. `profile: true` gives
