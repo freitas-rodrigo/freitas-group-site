@@ -36,8 +36,8 @@ themes:
 
   - id: solidification
     title: Solidification
-    image: /assets/img/research/si-growth.png
-    image_alt: Initial stages of crystal growth from the melt
+    image: /assets/img/research/si-growth-full.jpg
+    image_alt: Silicon crystal growing from its melt, with the whole simulation box in view
     text:
       - >-
         Nearly every metal part begins as a liquid. Solidification fixes its grain structure, its chemical segregation

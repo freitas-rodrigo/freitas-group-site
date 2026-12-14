@@ -1,0 +1,11 @@
+{% assign sections = site.data.gallery.sections %}{% assign sec = sections | where: "id", include.section | first %}
+<nav class="chips gallery-pages" aria-label="Gallery pages">{% for s in sections %}{% if forloop.first %}{% assign u = "/gallery/" %}{% else %}{% assign u = "/gallery/" | append: s.id | append: "/" %}{% endif %}<a class="chip" href="{{ u | relative_url }}"{% if s.id == sec.id %} aria-current="page"{% endif %}>{{ s.title }}</a>{% endfor %}</nav>
+<div class="gallery masonry">
+{% for g in sec.items %}
+  {% assign p = nil %}{% if g.paper %}{% assign p = site.data.publications | where: "title", g.paper | first %}{% endif %}
+  <figure{% if g.wide %} class="wide"{% endif %}>
+    {% if g.video %}<video src="{{ g.video | relative_url }}" poster="{{ g.image | relative_url }}" width="{{ g.width }}" height="{{ g.height }}" autoplay loop muted playsinline preload="metadata" aria-label="{{ g.caption | strip_html | escape }}"></video>{% else %}<img src="{{ g.image | relative_url }}" width="{{ g.width }}" height="{{ g.height }}" alt="{{ g.caption | strip_html | escape }}" loading="lazy">{% endif %}
+    <figcaption>{{ g.caption }}{% if p %} <a href="{% if p.doi %}https://doi.org/{{ p.doi }}{% else %}{{ p.url }}{% endif %}">({{ p.venue }}{% if p.year != "preprint" %} {{ p.year }}{% endif %})</a>{% endif %}</figcaption>
+  </figure>
+{% endfor %}
+</div>

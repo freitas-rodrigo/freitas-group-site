@@ -14,7 +14,7 @@ content-driven.
   (shaded gray in author lists); add it when a new member publishes. When someone graduates, change `group` to `alumni` and fill in
   `role`, `years`, `now`; don't delete the file.
 - `_data/research.yml`: research intro and themes (edited with Rodrigo, Dec 2026; field description, no result lists or paper links). `intro` is also the home-page hero text, so one edit updates both.
-- `_data/gallery.yml`: Gallery page, newest group-led work first; `paper:` links a publication by its exact title. If you change a paper title in publications.yml, update it here too (an unmatched title silently drops the link).
+- `_data/gallery.yml`: Gallery, split into pages by section (`sections:` with `id`, `title`, `items`; first section is /gallery/, others /gallery/<id>/ from `gallery/<id>.html`). Newest group-led work first within a section; `paper:` links a publication by its exact title. If you change a paper title in publications.yml, update it here too (an unmatched title silently drops the link).
 - Single source: Selected papers (home + publications), Research key papers and the publications list all render from `_data/publications.yml` (card figure = its `image`). Never copy paper info into another file.
 - `_config.yml`: nav, top banner (`banner.text: ""` hides it), PI info and honors.
 - Rodrigo's figure sources: Dropbox `miscellaneous/illustrations` and `manuscripts/important ones`
@@ -23,7 +23,7 @@ content-driven.
 - Figures: always use the original file at full quality (never a crop/screenshot of a web copy or paper). Card figures
   should fill the 16:10 card with as little white space as possible.
 - `assets/img/cells/`: 18 card-ready alloy cell renders (1920x1200, cube at full height). Use one as the card figure
-  for a featured paper with no striking figure of its own (in use: fcc_dis_YOG = npj 2025, bcc_dis_MYB = J Mol Liq).
+  for a featured paper with no striking figure of its own (in use: fcc_dis_YOG = npj 2025, bcc_dis_MYB = J Mol Liq, fcc_L12_MY = Nat Commun 2026 SRO evolution).
   Pick an unused one. Source: Rodrigo's `cells_18_individual` renders; the grid version is in the gallery (Roadmap paper).
 
 ## Updating publications ("update publications")
