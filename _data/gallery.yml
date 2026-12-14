@@ -44,9 +44,9 @@ sections:
       caption: Dislocation network (green) moving through an alloy, driving its chemical short-range order away from equilibrium.
       paper: Nonequilibrium chemical short-range order in metallic alloys
     - image: /assets/img/research/gb-kites.jpg
-      width: 1696
-      height: 1786
-      caption: Two phases of the same grain boundary in copper, normal kites (top) and split kites (bottom). Grain-boundary atoms are gray.
+      width: 1697
+      height: 1788
+      caption: Two phases of the same grain boundary in copper, normal kites (top) and split kites (bottom), with the kite structural units outlined. Grain-boundary atoms are gray.
       paper: "Free energy of grain boundary phases: Atomistic calculations for Σ5(310)[001] grain boundary in Cu"
     - image: /assets/img/research/dislocation.png
       width: 1454
@@ -64,11 +64,11 @@ sections:
       height: 1000
       caption: Surface step configuration from a molecular dynamics simulation, the basis of a quantitative thermodynamic theory of steps on faceted surfaces.
       paper: "Step free energies at faceted solid surfaces: Theory and atomistic calculations for steps on the Cu (111) surface"
-    - image: /assets/img/research/step-profile.jpg
-      width: 3200
-      height: 1503
+    - image: /assets/img/research/step-orientations.jpg
+      width: 2366
+      height: 1022
       wide: true
-      caption: Atoms in the top layer of a surface step on Cu(111), the grid used to locate the step edge, and the resulting step profile.
+      caption: Three orientations of a surface step on the (111) surface of copper. Blue atoms are in the top layer and red atoms in the layer below.
       paper: "Capillary fluctuations of surface steps: An atomistic simulation study for the model Cu (111) system"
 - id: solidification
   title: Solidification
