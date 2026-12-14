@@ -73,7 +73,7 @@
   venue: Nature Communications
   year: 2026
   doi: 10.1038/s41467-026-75622-4
-  role: collab
+  role: lead   # Rodrigo: counts as group-led despite author position
 
 - title: Detecting the Onset and Progression of Spinodal Decomposition using Transient Grating Spectroscopy
   authors: Maxwell Rae, Merrill Chiang, Mahmudul Islam, Angus Wylie, Avery Nguyen, Myles Stapelberg, Saleem A. Al Dajani, Kristýna Repček, Tomáš Grabec, Abby Kaplan, Rodrigo Freitas, Michael P. Short

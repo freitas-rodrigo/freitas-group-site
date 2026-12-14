@@ -5,7 +5,7 @@ beyond what GitHub Pages supports). Rodrigo maintains it by asking Claude; keep 
 content-driven.
 
 ## Where content lives
-- `_data/publications.yml`: every paper, newest first. `role: lead|collab` (lead = Rodrigo first or last author), `featured: true` puts it
+- `_data/publications.yml`: every paper, newest first. `role: lead|collab` (lead = Rodrigo first or last author, plus exceptions he names, marked with a comment), `featured: true` puts it
   in "Selected papers" (home + publications). `topics` link papers to research themes. `pre_mit: true` marks work from before MIT
   (its own "Before MIT" filter; Led/Collaborations show MIT-era work only).
 - `_people/<slug>.md`: one file per person. `group: grad|undergrad|alumni`, `order` sets position.
