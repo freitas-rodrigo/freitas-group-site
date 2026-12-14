@@ -36,8 +36,8 @@
   caption: Artistic rendering of the "slightly less random than completely random" arrangement of atoms in a high-entropy alloy.
   paper: Quantifying chemical short-range order in metallic alloys
 - image: /assets/img/research/nonequilibrium-sro.jpg
-  width: 1800
-  height: 1200
+  width: 3240
+  height: 2160
   caption: Dislocation network (green) moving through an alloy, driving its chemical short-range order away from equilibrium.
   paper: Nonequilibrium chemical short-range order in metallic alloys
 # ---- earlier work (Rodrigo's PhD and postdoc) ----
