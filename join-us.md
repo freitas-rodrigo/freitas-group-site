@@ -12,4 +12,4 @@ We are accepting graduate students who have been admitted to DMSE or related dep
 Interested in joining our group for a UROP? Please email Rodrigo directly.
 
 **Undergraduates from other institutions**<br>
-Please apply directly to one of many Summer research programs at MIT (e.g. [MIT Summer Research Program](https://oge.mit.edu/graddiversity/msrp/) or [MIT MRSEC REU](https://mitmrsec.mit.edu/education-outreach/undergrads)) and indicate us as your research group for the Summer! Alternatively, you may also conduct research as part of our group through the [Visiting Student](https://gradadmissions.mit.edu/programs/degrees/exchange-special-visiting) status.
+Please apply directly to one of many Summer research programs at MIT (e.g. [MIT Summer Research Program](https://oge.mit.edu/graddiversity/msrp/) or [MIT MRSEC REU](https://mitmrsec.mit.edu/education-outreach/undergrads)) and indicate us as your research group for the Summer!
