@@ -32,7 +32,7 @@ themes:
         atoms alone.
   - id: microstructure
     title: Microstructural evolution
-    image: /assets/img/research/precipitates.png
+    image: /assets/img/research/precipitates.jpg
     image_alt: Dislocation network moving through a field of precipitates
     text:
       - >-
