@@ -42,8 +42,8 @@
   paper: Nonequilibrium chemical short-range order in metallic alloys
 # ---- earlier work (Rodrigo's PhD and postdoc) ----
 - image: /assets/img/research/si-growth.png
-  width: 875
-  height: 875
+  width: 1100
+  height: 1100
   caption: Initial stages of silicon growth. Liquid atoms are colored by a machine-learned structural parameter; crystalline atoms are gray.
   paper: Uncovering the effects of interface-induced ordering of liquid on crystal growth using machine learning
 - image: /assets/img/research/dynamic-heterogeneity.png
