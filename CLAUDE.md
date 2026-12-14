@@ -20,6 +20,11 @@ content-driven.
 - Rodrigo's figure sources: Dropbox `miscellaneous/illustrations` and `manuscripts/important ones`
   (the latter = his most important papers = the featured set).
 - Images: `assets/img/people/` (resize to <=600px), `assets/img/research/`. Convert GIFs to MP4.
+- Figures: always use the original file at full quality (never a crop/screenshot of a web copy or paper). Card figures
+  should fill the 16:10 card with as little white space as possible.
+- `assets/img/cells/`: 18 card-ready alloy cell renders (1920x1200, cube at full height). Use one as the card figure
+  for a featured paper with no striking figure of its own (in use: fcc_dis_YOG = npj 2025, bcc_dis_MYB = J Mol Liq).
+  Pick an unused one. Source: Rodrigo's `cells_18_individual` renders; the grid version is in the gallery (Roadmap paper).
 
 ## Updating publications ("update publications")
 Rodrigo's CV is the single source for publications: Dropbox `/Rodrigo Freitas/CV/main.tex`
