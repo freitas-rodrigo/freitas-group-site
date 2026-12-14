@@ -2,8 +2,8 @@
 # image: still (also the poster for videos); video: mp4 that loops; paper: title of the related paper (links it)
 # wide: true spans the full width
 - image: /assets/img/research/deformation-2026.jpg
-  width: 1740
-  height: 956
+  width: 2560
+  height: 1406
   video: /assets/img/research/deformation-2026.mp4
   wide: true
   caption: Large-scale deformation simulation following the dislocation network and the alloy's chemical order as strain accumulates.
