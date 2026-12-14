@@ -19,6 +19,9 @@ content-driven.
 - `_config.yml`: nav, top banner (`banner.text: ""` hides it), PI info and honors.
 - Rodrigo's figure sources: Dropbox `miscellaneous/illustrations` and `manuscripts/important ones`
   (the latter = his most important papers = the featured set).
+- PDFs: `assets/docs/` (no Dropbox links on the site). `CV-Rodrigo-Freitas.pdf` is a copy of Dropbox
+  `CV/main.pdf`: whenever Rodrigo recompiles his CV (or after an "update publications"), recopy it from his Mac.
+  `Guide-Freitas-Research-Group.pdf` comes from Dropbox `miscellaneous/research group/website/`.
 - Images: `assets/img/people/` (resize to <=600px), `assets/img/research/`. Convert GIFs to MP4.
 - Figures: always use the original file at full quality (never a crop/screenshot of a web copy or paper). Card figures
   should fill the 16:10 card with as little white space as possible.

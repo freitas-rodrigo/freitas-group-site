@@ -3,7 +3,7 @@ layout: default
 title: Join us
 permalink: /join-us/
 ---
-A good starting point for those interested in working with us is the [introductory guide](https://www.dropbox.com/s/519jcjo15elvj7k/Guide%20for%20the%20Freitas%20Research%20Group.pdf?dl=0) to our group.
+A good starting point for those interested in working with us is the [introductory guide]({{ "/assets/docs/Guide-Freitas-Research-Group.pdf" | relative_url }}) to our group.
 
 **Graduate students**<br>
 We are accepting graduate students who have been admitted to DMSE or related departments. For more information please email Rodrigo directly.

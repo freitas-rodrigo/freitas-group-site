@@ -29,7 +29,7 @@ pi:
   email: rodrigof@mit.edu
   office: 13-5049
   links:
-    - { name: CV, url: "https://www.dropbox.com/s/862xluabit6x3in/CV%20-%20Rodrigo%20Freitas.pdf?dl=0" }
+    - { name: CV, url: /assets/docs/CV-Rodrigo-Freitas.pdf }
     - { name: Google Scholar, url: "https://scholar.google.com/citations?user=6m8YLdcAAAAJ&hl" }
     - { name: DMSE profile, url: "https://dmse.mit.edu/people/faculty/rodrigo-freitas/" }
 

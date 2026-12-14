@@ -49,8 +49,8 @@ sections:
       caption: Two phases of the same grain boundary in copper, normal kites (top) and split kites (bottom), with the kite structural units outlined. Grain-boundary atoms are gray.
       paper: "Free energy of grain boundary phases: Atomistic calculations for Σ5(310)[001] grain boundary in Cu"
     - image: /assets/img/research/dislocation.jpg
-      width: 1454
-      height: 1646
+      width: 816
+      height: 1111
       caption: Screw dislocation simulation used to study quantum effects on the mechanical properties of metals.
       paper: Quantum effects on dislocation motion from ring-polymer molecular dynamics
     - image: /assets/img/research/capillary-waves.jpg
