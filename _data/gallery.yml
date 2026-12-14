@@ -30,9 +30,9 @@
   height: 1369
   caption: Random versus motif-based sampling of training data for machine-learning potentials.
   paper: Machine learning potentials for modeling alloys across compositions
-- image: /assets/img/research/paper-pnas-2024.png
-  width: 1443
-  height: 1455
+- image: /assets/img/research/paper-pnas-2024.jpg
+  width: 2164
+  height: 2182
   caption: Artistic rendering of the "slightly less random than completely random" arrangement of atoms in a high-entropy alloy.
   paper: Quantifying chemical short-range order in metallic alloys
 - image: /assets/img/research/nonequilibrium-sro.jpg
