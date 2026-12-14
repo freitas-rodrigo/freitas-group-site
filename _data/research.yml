@@ -1,22 +1,11 @@
 # Research page. Theme "id" is what publications use in their "topics" list.
-# Draft rewritten Dec 2026 from Rodrigo's FPR research statement.
+# Theme text: describe the field and why it matters (in and beyond academia); no result lists, no paper links.
 intro: >-
-  We work in computational physical metallurgy: the science of how the processing of a metal sets its internal
-  structure and, through it, its properties. We study it with atomistic simulations that follow every atom in a
-  material under the laws of physics.
-overview:
-  - >-
-    Nearly everything that carries load, heat, or current is a metallic alloy, from turbines and reactors to cars and
-    power lines. An alloy's properties do not follow from its list of elements alone. They come from how the atoms
-    arrange and from defects in that arrangement, such as dislocations, grain boundaries, and precipitates.
-    Metallurgists plan processing with a small set of quantitative frameworks (phase diagrams, solidification theory,
-    strengthening models) whose equations are empirical: reliable inside the data used to fit them, and unreliable
-    outside it, which is exactly where new alloys are developed.
-  - >-
-    Each of these frameworks is, at bottom, a statement about atoms, and atomistic simulation is the natural instrument
-    for testing it. Two obstacles kept that test out of reach. Chemical realism: the energy differences that govern
-    alloy chemistry are about a thousand times smaller than a chemical bond. Microstructural realism: simulations
-    typically hold one or a few defects, while a real alloy holds millions. Our research removes both.
+  We study how the processing of a metal sets its internal structure, and how that structure sets its properties.
+  Our tools are atomistic simulations, which follow every atom in a material, built on statistical mechanics, quantum
+  mechanics and machine learning. The questions come from how alloys are designed and made in industry, and we work
+  with companies and experimental groups to answer them.
+overview: []
 themes:
   - id: chemistry
     title: Alloy chemistry
@@ -25,28 +14,35 @@ themes:
     image_alt: Map of local chemical motifs in a three-component alloy
     text:
       - >-
-        Every atom in an alloy sits in a different chemical neighborhood. We describe it by the local chemical motif,
-        an atom with its full first shell of neighbors, and use an equivariant neural network to count motifs, giving
-        the first complete measure of chemical short-range order. Sampling training data by motif yields
-        machine-learning potentials accurate across compositions, which we use to compute alloy phase diagrams from
-        atoms alone.
+        An alloy's properties depend not only on which elements it contains, but on how those elements arrange among
+        themselves, from random mixtures to ordered compounds. Alloy design has long relied on phase diagrams that map
+        these arrangements across composition and temperature, built from decades of measurements. Modern alloys, with
+        many elements in comparable amounts, sit far from where those measurements were made, and the space of possible
+        compositions is too large to explore by experiment alone. We develop atomistic models that capture alloy
+        chemistry accurately enough to predict it, so that new alloys can be explored on the computer before they are
+        made.
   - id: microstructure
     title: Microstructural evolution
     image: /assets/img/research/precipitates.jpg
     image_alt: Dislocation network moving through a field of precipitates
     text:
       - >-
-        On the Frontier supercomputer we simulate processing with hundreds of millions of atoms and realistic defect
-        networks. Defect motion is chemically biased, so a deformed alloy settles into a chemical state that no heat
-        treatment reproduces: how an alloy was made is part of its chemistry. We also follow dislocation networks
-        through precipitate fields to test the strengthening models used in alloy development.
+        Forging, rolling and heat treatment turn a metal into a part by building its microstructure: the grains,
+        dislocations and precipitates that set its strength, toughness and lifetime in service. Industry plans these
+        steps with models calibrated on experiments, which work well for familiar alloys and processes and less well for
+        new ones. We simulate processing itself, at a scale large enough to contain realistic networks of defects, to
+        understand how microstructure and alloy chemistry change together as a metal is made. The aim is processing
+        models grounded in physics rather than fitting, which remain reliable for the alloys and processes still to
+        come.
   - id: solidification
     title: Solidification
     image: /assets/img/research/si-growth.png
     image_alt: Initial stages of crystal growth from the melt
     text:
       - >-
-        From casting to the ultrafast growth of laser 3D printing, the solid inherits chemical order from the liquid.
-        We build stable machine-learning potentials for liquid metals and simulate growth at additive-manufacturing
-        rates to test how solute is trapped at moving interfaces. This builds on earlier work on crystal growth,
-        solid–liquid interfaces and surface steps.
+        Nearly every metal part begins as a liquid. Solidification sets its initial grain structure, chemical segregation
+        and many of its defects, and later processing can only partly undo them. Additive manufacturing has made this
+        more pressing: laser 3D printing solidifies metal orders of magnitude faster than casting, in conditions where
+        classical solidification theory was never tested. We study how liquid metals crystallize, from the slow growth of
+        castings to the rapid growth of printing, to understand what the solid inherits from the liquid and how
+        processing conditions control it.
