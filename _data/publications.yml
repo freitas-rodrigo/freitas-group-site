@@ -63,7 +63,7 @@
   press:
   - name: MIT News
     url: https://news.mit.edu/2026/better-way-to-model-metal-alloys-behavior-0619
-  - name: SDSC
+  - name: SDSC News
     url: https://www.sdsc.edu/news/2026/PR20260721-materials.html
   featured: true
   image: "/assets/img/research/card-sciadv-2026.jpg"
@@ -133,8 +133,6 @@
   press:
   - name: MIT News
     url: https://news.mit.edu/2025/uncovering-new-physics-metals-manufacturing-1008
-  - name: DMSE News
-    url: https://dmse.mit.edu/news/uncovering-new-physics-in-metals-manufacturing/
   - name: SDSC News
     url: https://www.sdsc.edu/news/2026/PR20260210-metals.html
   featured: true
@@ -213,8 +211,6 @@
   press:
   - name: MIT News
     url: https://news.mit.edu/2024/machine-learning-unlocks-secrets-advanced-alloys-0718
-  - name: DMSE News
-    url: https://dmse.mit.edu/news/machine-learning-unlocks-secrets-to-advanced-alloys/
   - name: ACCESS News
     url: https://access-ci.org/simulated-alloys/
   featured: true
