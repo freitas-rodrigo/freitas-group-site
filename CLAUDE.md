@@ -15,6 +15,7 @@ content-driven.
   `role`, `years`, `now`; don't delete the file.
 - `_data/research.yml`: research intro and themes (edited with Rodrigo, Dec 2026; field description, no result lists or paper links). `intro` is also the home-page hero text, so one edit updates both.
 - `_data/gallery.yml`: Gallery, split into pages by section (`sections:` with `id`, `title`, `items`; first section is /gallery/, others /gallery/<id>/ from `gallery/<id>.html`). Newest group-led work first within a section; `paper:` links a publication by its exact title. If you change a paper title in publications.yml, update it here too (an unmatched title silently drops the link).
+  Captions (style set with Rodrigo, Dec 2026): one or two short sentences saying what the viewer sees, not the full science; explain colors only when needed. The linked journal shows abbreviated via `_data/journals.yml` (add new journals there).
 - Single source: Selected papers (home + publications), Research key papers and the publications list all render from `_data/publications.yml` (card figure = its `image`). Never copy paper info into another file.
 - `_config.yml`: nav, top banner (`banner.text: ""` hides it), PI info and honors.
 - Rodrigo's figure sources: Dropbox `miscellaneous/illustrations` and `manuscripts/important ones`

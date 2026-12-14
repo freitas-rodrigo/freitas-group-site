@@ -1,0 +1,22 @@
+# Short journal names, used in Gallery captions (full name in the publications list).
+# Key = exact `venue` in publications.yml.
+"Proceedings of the National Academy of Sciences": PNAS
+"Science Advances": Sci. Adv.
+"Modelling and Simulation in Materials Science and Engineering": MSMSE
+"Nature Communications": Nat. Commun.
+"Nature Materials": Nat. Mater.
+"Physical Review B": PRB
+"Physical Review E": PRE
+"Physical Review Materials": PRMaterials
+"npj Computational Materials": npj Comput. Mater.
+"npj Materials Degradation": npj Mater. Degrad.
+"Acta Materialia": Acta Mater.
+"Scripta Materialia": Scripta Mater.
+"Computational Materials Science": Comput. Mater. Sci.
+"Journal of Chemical Theory and Computation": JCTC
+"Journal of Materials Chemistry A": J. Mater. Chem. A
+"Journal of Molecular Liquids": J. Mol. Liq.
+"MRS Communications": MRS Commun.
+"Physical Chemistry Chemical Physics": PCCP
+"The Journal of Chemical Physics": JCP
+"The Journal of Physical Chemistry A": J. Phys. Chem. A

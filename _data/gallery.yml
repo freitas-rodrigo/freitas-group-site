@@ -10,23 +10,23 @@ sections:
       width: 1000
       height: 900
       video: /assets/img/research/motif-map.mp4
-      caption: Map of local chemical motifs in a three-element alloy.
+      caption: Map of the local chemical motifs in a three-element alloy. Similar motifs sit close together.
       paper: Quantifying chemical short-range order in metallic alloys
     - image: /assets/img/research/card-sciadv-2026.jpg
       width: 2400
       height: 1369
-      caption: Random versus motif-based sampling of training data for machine-learning potentials.
+      caption: Random versus motif-based sampling of atomic configurations for training machine-learning potentials.
       paper: Machine learning potentials for modeling alloys across compositions
     - image: /assets/img/research/paper-pnas-2024.jpg
       width: 2164
       height: 2118
-      caption: Artistic rendering of the "slightly less random than completely random" arrangement of atoms in a high-entropy alloy.
+      caption: Artistic rendering of a high-entropy alloy, with atoms "slightly less random than completely random."
       paper: Quantifying chemical short-range order in metallic alloys
     - image: /assets/img/research/roadmap-cells-grid.jpg
       width: 3200
       height: 1594
       wide: true
-      caption: Eighteen fcc and bcc alloy configurations, from random and dilute solid solutions to ordered phases such as B2, D0₃, L1₀ and L1₂.
+      caption: Eighteen fcc and bcc alloy cells with different chemical orderings, including random solutions and ordered phases such as B2 and L1₀.
       paper: Roadmap for the development of machine learning-based interatomic potentials
 - id: microstructure
   title: Microstructural evolution
@@ -36,39 +36,39 @@ sections:
       height: 1406
       video: /assets/img/research/deformation-2026.mp4
       wide: true
-      caption: Large-scale deformation simulation following the dislocation network and the alloy's chemical order as strain accumulates.
+      caption: Deformation of an alloy, showing its dislocation network and chemical order as strain accumulates.
       paper: Nonequilibrium chemical short-range order in metallic alloys
     - image: /assets/img/research/nonequilibrium-sro.jpg
       width: 3240
       height: 2160
-      caption: Dislocation network (green) moving through an alloy, driving its chemical short-range order away from equilibrium.
+      caption: Dislocations (green) moving through an alloy push its chemical short-range order away from equilibrium.
       paper: Nonequilibrium chemical short-range order in metallic alloys
     - image: /assets/img/research/gb-kites.jpg
       width: 1697
       height: 1788
-      caption: Two phases of the same grain boundary in copper, normal kites (top) and split kites (bottom), with the kite structural units outlined. Grain-boundary atoms are gray.
+      caption: Two phases of the same grain boundary in copper, with kite (top) and split-kite (bottom) structural units outlined.
       paper: "Free energy of grain boundary phases: Atomistic calculations for Σ5(310)[001] grain boundary in Cu"
     - image: /assets/img/research/dislocation.jpg
       width: 816
       height: 1111
-      caption: Screw dislocation simulation used to study quantum effects on the mechanical properties of metals.
+      caption: Screw dislocation in a metal crystal, used to study quantum effects on dislocation motion.
       paper: Quantum effects on dislocation motion from ring-polymer molecular dynamics
     - image: /assets/img/research/capillary-waves.jpg
       width: 1024
       height: 982
       video: /assets/img/research/capillary-waves.mp4
-      caption: Capillary wave fluctuations of a rough surface step.
+      caption: Capillary fluctuations of a step on the Cu(111) surface.
       paper: "Capillary fluctuations of surface steps: An atomistic simulation study for the model Cu (111) system"
     - image: /assets/img/research/surface-step.png
       width: 1000
       height: 1000
-      caption: Surface step configuration from a molecular dynamics simulation, the basis of a quantitative thermodynamic theory of steps on faceted surfaces.
+      caption: A step on the Cu(111) surface from a molecular dynamics simulation.
       paper: "Step free energies at faceted solid surfaces: Theory and atomistic calculations for steps on the Cu (111) surface"
     - image: /assets/img/research/step-orientations.jpg
       width: 2366
       height: 1022
       wide: true
-      caption: Three orientations of a surface step on the (111) surface of copper. Blue atoms are in the top layer and red atoms in the layer below.
+      caption: Steps along three orientations on the Cu(111) surface. Top-layer atoms are blue and the layer below is red.
       paper: "Capillary fluctuations of surface steps: An atomistic simulation study for the model Cu (111) system"
 - id: solidification
   title: Solidification
@@ -78,46 +78,46 @@ sections:
       height: 1200
       video: /assets/img/research/sro-solidification.mp4
       wide: true
-      caption: Solidification of a metallic alloy below its melting temperature. The solid-liquid interfaces (green) advance through the melt, and the solid they leave behind keeps chemical short-range order inherited from the liquid.
+      caption: An alloy solidifying below its melting point. The advancing solid-liquid interfaces (green) leave behind a solid that keeps the short-range order of the liquid.
       paper: Nonequilibrium chemical short-range order in metallic alloys
     - image: /assets/img/research/cu-growth.jpg
       width: 1000
       height: 1000
       video: /assets/img/research/cu-growth.mp4
-      caption: Machine-learning assisted characterization of crystal growth of copper. Atoms are colored by a machine-learned parameter that encodes the atomic-scale mechanisms of crystallization.
+      caption: Copper crystal growing from its melt. Atoms are colored by a machine-learned parameter that tracks how they crystallize.
       paper: Uncovering the effects of interface-induced ordering of liquid on crystal growth using machine learning
     - image: /assets/img/research/si-crystallization.jpg
       width: 2500
       height: 522
       wide: true
-      caption: Crystal growth of silicon from its melt. A small crystalline seed (yellow) grows inside the liquid (transparent blue); the last frame shows the dislocation network formed during growth.
+      caption: Silicon crystal (yellow) growing from a small seed inside its melt (blue). The last panel shows the dislocations formed during growth.
       paper: Uncovering the effects of interface-induced ordering of liquid on crystal growth using machine learning
     - image: /assets/img/research/si-dislocations.jpg
       width: 1000
       height: 1000
       video: /assets/img/research/si-dislocations.mp4
-      caption: Evolution of the dislocation network inside a growing silicon crystal.
+      caption: Dislocation network evolving inside a growing silicon crystal.
       paper: Uncovering the effects of interface-induced ordering of liquid on crystal growth using machine learning
     - image: /assets/img/research/si-growth-full.jpg
       width: 1400
       height: 1400
-      caption: Initial stages of silicon growth. Liquid atoms are colored by a machine-learned structural parameter; crystalline atoms are gray.
+      caption: Early stages of silicon crystal growth. Crystalline atoms are gray and liquid atoms are colored by a machine-learned structural parameter.
       paper: Uncovering the effects of interface-induced ordering of liquid on crystal growth using machine learning
     - image: /assets/img/research/dynamic-heterogeneity.png
       width: 1000
       height: 1000
-      caption: Dynamical heterogeneity in supercooled liquids detected with machine learning.
+      caption: Dynamical heterogeneity in a supercooled liquid, detected with machine learning.
       paper: Uncovering the effects of interface-induced ordering of liquid on crystal growth using machine learning
     - image: /assets/img/research/island-growth.jpg
       width: 1000
       height: 700
       video: /assets/img/research/island-growth.mp4
-      caption: Island nucleation and growth in silicon during solidification from the melt.
+      caption: Islands nucleating and growing during solidification of silicon.
       paper: Uncovering the effects of interface-induced ordering of liquid on crystal growth using machine learning
     - image: /assets/img/research/ml-classification.jpg
       width: 2400
       height: 1060
-      caption: Machine-learning crystal-structure classification of a molecular dynamics simulation of copper crystallization.
+      caption: Crystal structures identified by machine learning as copper crystallizes in a molecular dynamics simulation.
       paper: Data-centric framework for crystal structure identification in atomistic simulations using machine learning
 - id: more
   title: Teaching and more
@@ -127,9 +127,9 @@ sections:
       height: 2160
       video: /assets/img/research/illustration-movies.mp4
       wide: true
-      caption: A set of illustration videos of physical metallurgy models and phenomena that Rodrigo uses in his course 3.14/3.40 Modern Physical Metallurgy.
+      caption: Illustration videos of physical metallurgy models and phenomena from Rodrigo's course 3.14/3.40, Modern Physical Metallurgy.
     - image: /assets/img/research/guardrail.jpg
       width: 3986
       height: 1420
       wide: true
-      caption: The guardrail behind the parking lot of a CVS near Rodrigo's house. The rail is high-strength steel, hot-dip galvanized with a zinc coating that protects it from corrosion. The grains of the coating are macroscopic and visible to the naked eye. Fun fact, this is the only experimental data Rodrigo has ever collected himself.
+      caption: Guardrail behind a CVS parking lot near Rodrigo's house. The steel rail is hot-dip galvanized, and the grains of its zinc coating are large enough to see by eye. It is the only experimental data Rodrigo has ever collected himself.
