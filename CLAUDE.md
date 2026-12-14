@@ -14,7 +14,8 @@ content-driven.
   (shaded gray in author lists); add it when a new member publishes. When someone graduates, change `group` to `alumni` and fill in
   `role`, `years`, `now`; don't delete the file.
 - `_data/research.yml`: research intro and themes (edited with Rodrigo, Dec 2026; field description, no result lists or paper links). `intro` is also the home-page hero text, so one edit updates both.
-- `_data/gallery.yml`: Gallery page, newest group-led work first; `paper:` links a publication by title.
+- `_data/gallery.yml`: Gallery page, newest group-led work first; `paper:` links a publication by its exact title. If you change a paper title in publications.yml, update it here too (an unmatched title silently drops the link).
+- Single source: Selected papers (home + publications), Research key papers and the publications list all render from `_data/publications.yml` (card figure = its `image`). Never copy paper info into another file.
 - `_config.yml`: nav, top banner (`banner.text: ""` hides it), PI info and honors.
 - Rodrigo's figure sources: Dropbox `miscellaneous/illustrations` and `manuscripts/important ones`
   (the latter = his most important papers = the featured set).
