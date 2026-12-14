@@ -58,8 +58,8 @@
   caption: Island nucleation and growth in silicon during solidification from the melt.
   paper: Uncovering the effects of interface-induced ordering of liquid on crystal growth using machine learning
 - image: /assets/img/research/capillary-waves.jpg
-  width: 800
-  height: 768
+  width: 1024
+  height: 982
   video: /assets/img/research/capillary-waves.mp4
   caption: Capillary wave fluctuations of a rough surface step.
   paper: "Capillary fluctuations of surface steps: An atomistic simulation study for the model Cu (111) system"
