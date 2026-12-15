@@ -29,7 +29,9 @@ content-driven.
 - `assets/img/cells/`: 18 card-ready alloy cell renders (1920x1200, cube at full height). Use one as the card figure
   for a featured paper with no striking figure of its own (in use, chosen to look good together in the card grid: fcc_dis_YOG = Nat Commun 2026 SRO evolution (solid solution, Rodrigo's ask), fcc_D022_MB = J Mol Liq, fcc_dis_MYBOG = npj 2025).
   Cards use a `card-<name>.jpg` version: cube keyed off white onto a soft radial glow in a hue matching its atoms, plus a soft
-  drop shadow (chosen by Rodrigo, Dec 2026); make the same for any new one. Pick an unused one. Source: Rodrigo's `cells_18_individual` renders; the grid version is in the gallery (Roadmap paper).
+  drop shadow (chosen by Rodrigo, Dec 2026); make the same for any new one.
+  Other card figures on white get the same glow behind them (`<card>-glow.jpg`, multiply blend on the white, no shadow);
+  script in project files card-backgrounds/scripts/figglow.py. Pick an unused one. Source: Rodrigo's `cells_18_individual` renders; the grid version is in the gallery (Roadmap paper).
 
 ## Updating publications ("update publications")
 Rodrigo's CV is the single source for publications: Dropbox `/Rodrigo Freitas/CV/main.tex`

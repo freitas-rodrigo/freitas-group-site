@@ -129,7 +129,7 @@
   topics: [microstructure]
   featured: true
   home: false                   # Selected papers on Publications only, not the home page
-  image: "/assets/img/research/card-acta-2026.jpg"
+  image: "/assets/img/research/card-acta-2026-glow.jpg"
 
 - title: Nonequilibrium chemical short-range order in metallic alloys
   authors: Mahmudul Islam*, Killian Sheriff*, Yifan Cao*, and Rodrigo Freitas
@@ -200,7 +200,7 @@
   note: Highlighted in the <a href="https://www.nature.com/collections/ehbjaifcgc">Nobel Prize in Physics 2024</a> collection.
   featured: true
   home: false                   # Selected papers on Publications only, not the home page
-  image: "/assets/img/research/card-npj-2024.jpg"
+  image: "/assets/img/research/card-npj-2024-glow.jpg"
 
 - title: Comprehensive analysis of ordering in CoCrNi and CrNi₂ alloys
   authors: Vinícius Bacurau, Pedro Moreira, Gustavo Bertoli, Angelo Andreoli, Eric Mazzer, Flavio Assis, Piter Gargarella, Guilherme Koga, Guilherme C. Stumpf, Santiago Figueroa, Michael Widom, Michael Kaufman, Andrea Fantin, Yifan Cao, Rodrigo Freitas, Daniel Miracle, Francisco Coury
@@ -223,7 +223,7 @@
   - name: ACCESS News
     url: https://access-ci.org/simulated-alloys/
   featured: true
-  image: "/assets/img/research/card-pnas-2024.jpg"
+  image: "/assets/img/research/card-pnas-2024-glow.jpg"
 
 - title: 'Na vs Li metal anodes for batteries: unraveling thermodynamic and electronic origins of voids and developing descriptors for artificial surface coatings'
   authors: Victor Venturi, Rodrigo Freitas, Iwnetim I. Abate
@@ -249,7 +249,7 @@
   topics: [microstructure]
   note: Selected for the journal’s <a href="https://link.springer.com/collections/acgajjjgef">Interest and Influence Collection</a> (most-read articles).
   featured: true
-  image: "/assets/img/research/card-mrs-2022.jpg"
+  image: "/assets/img/research/card-mrs-2022-glow.jpg"
 
 - title: Dual phase patterning during a congruent grain boundary phase transition in elemental copper
   authors: Lena Langenohl*, Tobias Brink*, Rodrigo Freitas, Timofey Frolov, Gerhard Dehm, and Christian H. Liebscher
