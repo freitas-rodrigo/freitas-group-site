@@ -78,8 +78,8 @@
   role: lead   # Rodrigo: counts as group-led despite author position
   topics: [chemistry]
   featured: true
-  image: "/assets/img/cells/card-fcc_L10_YB.jpg"
-  image_alt: Rendering of an ordered alloy crystal
+  image: "/assets/img/cells/card-fcc_dis_YOG.jpg"
+  image_alt: Rendering of an alloy solid solution crystal
 
 - title: Detecting the Onset and Progression of Spinodal Decomposition using Transient Grating Spectroscopy
   authors: Maxwell Rae, Merrill Chiang, Mahmudul Islam, Angus P. C. Wylie, Avery Nguyen, Myles Stapelberg, Saleem A. Al Dajani, Kristýna Repček, Tomáš Grabec, Abby Kaplan, Rodrigo Freitas, Michael P. Short
