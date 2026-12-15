@@ -86,7 +86,7 @@ h1 { font-size:clamp(2rem,4vw,2.9rem); margin:0; } h2 { font-size:clamp(1.45rem,
 .alumni-group h3 { margin:0; font-size:1rem; font-weight:600; color:var(--red); }
 .alumni-list { list-style:none; margin:0; padding:0; display:grid; gap:1rem; }
 .alumni-list.cols { grid-template-columns:repeat(auto-fill,minmax(15rem,1fr)); gap:.9rem 2rem; }
-.a-name { display:block; } .a-meta { display:block; color:var(--muted); font-size:.9rem; } .a-thesis { display:block; color:var(--muted); font-size:.85rem; font-style:italic; max-width:40rem; }
+.a-name { display:block; } .a-meta { display:block; color:var(--muted); font-size:.9rem; } .a-thesis { display:block; color:var(--muted); font-size:.85rem; font-style:italic; max-width:40rem; } .a-now { display:block; color:var(--muted); font-size:.9rem; }
 /* gallery */
 .masonry { columns:3 300px; column-gap:1.4rem; } .masonry figure { break-inside:avoid; margin:0 0 1.6rem; }
 .masonry img, .masonry video { width:100%; border-radius:8px; background:var(--soft); cursor:zoom-in; }

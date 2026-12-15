@@ -21,8 +21,8 @@ permalink: /group-members/
 <section class="alumni-group">
   <h3>{{ kv[1] }}</h3>
   <ul class="alumni-list{% if kv[0] == "undergrad" %} cols{% endif %}">{% for a in list %}
-    {%- capture meta -%}{{ a.years }}{% if a.note %}{% if a.years != "" %}, {% endif %}{{ a.note }}{% endif %}{% if a.now and a.now != "" %} · {{ a.now }}{% endif %}{%- endcapture -%}
-    <li><span class="a-name">{% if a.profile %}<a href="{{ a.url | relative_url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}</span>{% if meta != "" %}<span class="a-meta">{{ meta }}</span>{% endif %}{% if a.thesis %}<span class="a-thesis">Thesis: {{ a.thesis }}</span>{% endif %}</li>{% endfor %}
+    {%- capture meta -%}{{ a.years }}{% if a.note %}{% if a.years != "" %}, {% endif %}{{ a.note }}{% endif %}{% if kv[0] == "undergrad" and a.now and a.now != "" %} · {{ a.now }}{% endif %}{%- endcapture -%}
+    <li><span class="a-name">{% if a.profile %}<a href="{{ a.url | relative_url }}">{{ a.name }}</a>{% else %}{{ a.name }}{% endif %}</span>{% if meta != "" %}<span class="a-meta">{{ meta }}</span>{% endif %}{% if a.thesis %}<span class="a-thesis">Thesis: {{ a.thesis }}</span>{% endif %}{% if kv[0] != "undergrad" and a.now and a.now != "" %}<span class="a-now">Now: {{ a.now }}</span>{% endif %}</li>{% endfor %}
   </ul>
 </section>
 {% endif %}
