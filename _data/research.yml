@@ -1,8 +1,8 @@
 # Research page. Theme "id" is what publications use in their "topics" list.
 # Theme text: describe the field and why it matters (in and beyond academia); no result lists, no paper links.
 intro: >-
-  We study how manufacturing builds the internal structure of a metal and how that structure determines its
-  performance. We do this with atomistic simulations, which follow every atom in a material and draw on statistical
+  We study how processing creates the microstructure of a metal and how the microstructure determines its
+  performance. We use atomistic simulations, which follow every atom in a material and draw on statistical
   mechanics, quantum mechanics and machine learning. Our questions come from how alloys are designed and made in
   industry, and we work with companies and experimental groups to answer them.
 overview: []
@@ -15,11 +15,11 @@ themes:
     text:
       - >-
         The same elements can make very different alloys. Depending on composition and temperature, they mix into a
-        uniform solid solution, order into compounds, or separate into several phases, and which one forms decides
-        much of how the alloy behaves. Alloy design relies on phase diagrams built from decades of measurements. They
-        are reliable where they were measured and uncertain where new alloys are being designed, and there are too
-        many compositions to measure them all. We develop atomistic models accurate enough to predict which phases
-        form, so that new alloys can be evaluated before they are made.
+        uniform solid solution, order into intermetallics, or separate into several phases. Alloy design relies on
+        phase diagrams built from decades of measurements. New alloys, however, often combine several elements in
+        proportions that were never measured, and the number of possible combinations is far larger than experiments
+        can cover. We develop atomistic models that are accurate enough to compute these diagrams, so that new alloys
+        can be evaluated before they are made.
 
   - id: microstructure
     title: Microstructural evolution
@@ -27,12 +27,13 @@ themes:
     image_alt: Simulated metal crystal with precipitates (blue) and a dense dislocation network (green); the lower half shows the atoms
     text:
       - >-
-        Each time a metal is forged, rolled or heat treated, its grains, dislocations and precipitates rearrange, and
-        its mechanical properties change with them. The models industry uses to plan these steps are fitted to
-        experiments, so they work for familiar alloys and become unreliable for new ones. We simulate these steps
-        directly, with enough atoms to capture realistic networks of defects, and follow how microstructure and
-        chemistry evolve together. The goal is processing models built on physics, which hold for new alloys as well
-        as familiar ones.
+        Each time a metal is forged or heat treated, its grains, dislocations, and precipitates rearrange, and
+        its mechanical properties change with them. These properties emerge from the collective behavior of
+        many interacting defects, which simulations of a single defect cannot capture. We simulate defect
+        networks large enough to evolve as they do in a real metal, and follow how microstructure and
+        chemistry change together during processing. At this scale a simulation works much like an experiment:
+        the metal is prepared, deformed, and observed with no prior choice of which mechanisms will operate,
+        so mechanisms nobody anticipated can appear.
 
   - id: solidification
     title: Solidification
@@ -40,8 +41,9 @@ themes:
     image_alt: Silicon crystal growing from its melt, with the whole simulation box in view
     text:
       - >-
-        Nearly every metal part begins as a liquid. Solidification fixes its grain structure, its chemical segregation
-        and many of its defects, and later processing can only partly undo them. Newer processes such as additive
-        manufacturing solidify metal much faster than casting, which changes the structures that form. We simulate how
-        liquid metals crystallize across this range of growth rates, to learn what the solid inherits from the liquid
-        and how processing controls it.
+        Nearly every metal part begins as a liquid. Solidification fixes its grain structure, its chemical
+        segregation and many of its defects, and later processing can only partly undo them. Newer processes
+        such as additive manufacturing solidify metal thousands of times faster than casting, fast enough to
+        trap solute atoms in the growing crystal and to form phases absent from the phase diagram. We simulate
+        how liquid metals crystallize across this range of growth rates, to learn what the solid inherits from
+        the liquid and how processing controls this inheritance.
