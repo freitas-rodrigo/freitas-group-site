@@ -57,7 +57,7 @@ sections:
       width: 1024
       height: 982
       video: /assets/img/research/capillary-waves.mp4
-      caption: Capillary fluctuations of a step on the Cu(111) surface.
+      caption: Capillary fluctuations of a step on the (111) surface of an fcc crystal.
       paper: "Capillary fluctuations of surface steps: An atomistic simulation study for the model Cu (111) system"
     - image: /assets/img/research/surface-step.png
       width: 1000
