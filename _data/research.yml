@@ -27,12 +27,12 @@ themes:
     image_alt: Simulated metal crystal with precipitates (blue) and a dense dislocation network (green); the lower half shows the atoms
     text:
       - >-
-        Each time a metal is forged, rolled or heat treated, its grains, dislocations and precipitates rearrange, and
-        its mechanical properties change with them. The models industry uses to plan these steps are fitted to
-        experiments, so they work for familiar alloys and become unreliable for new ones. We simulate these steps
-        directly, with enough atoms to capture realistic networks of defects, and follow how microstructure and
-        chemistry evolve together. The goal is processing models built on physics, which hold for new alloys as well
-        as familiar ones.
+        Each time a metal is forged or heat treated, its grains, dislocations, and precipitates rearrange, and
+        its mechanical properties change with them. The models that industry uses to plan these steps are
+        fitted to experiments on existing alloys, so they lose their reliability when the alloy is new. We
+        simulate these steps with the 100 million atoms needed to capture realistic networks of defects, and
+        follow how microstructure and chemistry evolve together. The goal is processing models built on
+        physics, which carry over from one alloy to the next.
 
   - id: solidification
     title: Solidification
@@ -40,8 +40,9 @@ themes:
     image_alt: Silicon crystal growing from its melt, with the whole simulation box in view
     text:
       - >-
-        Nearly every metal part begins as a liquid. Solidification fixes its grain structure, its chemical segregation
-        and many of its defects, and later processing can only partly undo them. Newer processes such as additive
-        manufacturing solidify metal much faster than casting, which changes the structures that form. We simulate how
-        liquid metals crystallize across this range of growth rates, to learn what the solid inherits from the liquid
-        and how processing controls it.
+        Nearly every metal part begins as a liquid. Solidification fixes its grain structure, its chemical
+        segregation and many of its defects, and later processing can only partly undo them. Newer processes
+        such as additive manufacturing solidify metal thousands of times faster than casting, fast enough to
+        trap solute atoms in the growing crystal and to form phases absent from the phase diagram. We simulate
+        how liquid metals crystallize across this range of growth rates, to learn what the solid inherits from
+        the liquid and how processing controls this inheritance.
