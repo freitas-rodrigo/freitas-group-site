@@ -92,6 +92,7 @@ h1 { font-size:clamp(2rem,4vw,2.9rem); margin:0; } h2 { font-size:clamp(1.45rem,
 .masonry img, .masonry video { width:100%; border-radius:8px; background:var(--soft); cursor:zoom-in; }
 .masonry.js-cols { columns:auto; display:flex; gap:1.4rem; align-items:flex-start; flex-wrap:wrap; }
 .masonry.js-cols > .wide { flex:0 0 100%; }
+.masonry .wide.medium { padding:0 19%; } @media (max-width:700px) { .masonry .wide.medium { padding:0; } }
 .masonry.js-cols > .col { flex:1 1 0; min-width:0; }
 .masonry img, .masonry video { height:auto; }
 .masonry figure.wide { column-span:all; margin-bottom:2rem; }

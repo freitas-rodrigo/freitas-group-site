@@ -1,7 +1,7 @@
 # Gallery, split into pages (one per section). Each section: id (page URL /gallery/<id>/, the first section is /gallery/),
 # title (page button), items in display order, newest group-led work first.
 # Item fields: image: still (also the poster for videos); video: mp4 that loops; paper: exact title of the related paper (links it);
-# wide: true spans the full width (wide items show first on their page).
+# wide: true spans the full width (wide items show first on their page); add size: medium to a wide item to show it at ~60% width.
 sections:
 - id: chemistry
   title: Alloy chemistry
@@ -90,23 +90,7 @@ sections:
       width: 2500
       height: 522
       wide: true
-      caption: Silicon crystal (yellow) growing from a small seed inside its melt (blue). The last panel shows the dislocations formed during growth.
-      paper: Uncovering the effects of interface-induced ordering of liquid on crystal growth using machine learning
-    - image: /assets/img/research/si-dislocations.jpg
-      width: 1000
-      height: 1000
-      video: /assets/img/research/si-dislocations.mp4
-      caption: Dislocation network evolving inside a growing silicon crystal.
-      paper: Uncovering the effects of interface-induced ordering of liquid on crystal growth using machine learning
-    - image: /assets/img/research/si-growth-full.jpg
-      width: 1400
-      height: 1400
-      caption: Early stages of silicon crystal growth. Crystalline atoms are gray and liquid atoms are colored by a machine-learned structural parameter.
-      paper: Uncovering the effects of interface-induced ordering of liquid on crystal growth using machine learning
-    - image: /assets/img/research/dynamic-heterogeneity.png
-      width: 1000
-      height: 1000
-      caption: Dynamical heterogeneity in a supercooled liquid, detected with machine learning.
+      caption: Silicon crystal (yellow) growing from a small seed inside its melt (blue). The last panel shows the dislocation network formed during growth.
       paper: Uncovering the effects of interface-induced ordering of liquid on crystal growth using machine learning
     - image: /assets/img/research/island-growth.jpg
       width: 1000
@@ -114,9 +98,16 @@ sections:
       video: /assets/img/research/island-growth.mp4
       caption: Islands nucleating and growing during solidification of silicon.
       paper: Uncovering the effects of interface-induced ordering of liquid on crystal growth using machine learning
+    - image: /assets/img/research/si-growth-full.jpg
+      width: 1400
+      height: 1400
+      caption: Early stages of silicon crystal growth. Crystalline atoms are gray and liquid atoms are colored by a machine-learned structural parameter, which reveals dynamical heterogeneity in the supercooled liquid.
+      paper: Uncovering the effects of interface-induced ordering of liquid on crystal growth using machine learning
     - image: /assets/img/research/ml-classification.jpg
       width: 2400
       height: 1060
+      wide: true
+      size: medium
       caption: Crystal structures identified by machine learning as copper crystallizes in a molecular dynamics simulation.
       paper: Data-centric framework for crystal structure identification in atomistic simulations using machine learning
 - id: more
