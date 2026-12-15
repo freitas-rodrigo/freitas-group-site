@@ -48,3 +48,22 @@ themes:
         solute atoms in the growing crystal and to form phases absent from the phase diagram. We simulate how
         liquid metals crystallize across this range of growth rates, to learn what the solid inherits from the
         liquid and how processing controls this inheritance.
+
+  - id: methods
+    title: Methods
+    image: /assets/img/research/paper-pnas-2024.jpg
+    image_alt: Artistic rendering of chemical short-range order in a high-entropy alloy
+    text:
+      - >-
+        Our main tool is atomistic simulations, in which the interactions between atoms follow from the laws
+        of physics without any prior assumption about the material behavior. We train machine learning models
+        of these interactions on quantum-mechanical calculations, and use them to run simulations of millions
+        to hundreds of millions of atoms on supercomputers. Statistical mechanics is then used to evaluate
+        thermodynamic and kinetic quantities, such as free energies, phase diagrams, and growth rates. Large
+        simulations also produce more data than anyone can inspect by eye, so we develop methods that identify
+        crystal structures, defects, and chemical order in the atomic configurations. Most students in the
+        group work on all of these, writing their own code and running simulations on national computing
+        facilities.
+    keywords: >-
+      Molecular dynamics, Monte Carlo, machine-learning interatomic potentials, density functional theory,
+      free-energy calculations, phase diagrams, crystal structure and defect identification, high-performance computing
