@@ -28,11 +28,12 @@ themes:
     text:
       - >-
         Each time a metal is forged or heat treated, its grains, dislocations, and precipitates rearrange, and
-        its mechanical properties change with them. The models that industry uses to plan these steps are
-        fitted to experiments on existing alloys, so they lose their reliability when the alloy is new. We
-        simulate these steps with the 100 million atoms needed to capture realistic networks of defects, and
-        follow how microstructure and chemistry evolve together. The goal is processing models built on
-        physics, which carry over from one alloy to the next.
+        its mechanical properties change with them. These properties emerge from the collective behavior of
+        many interacting defects, which simulations of a single defect cannot capture. We simulate defect
+        networks large enough to evolve as they do in a real metal, and follow how microstructure and
+        chemistry change together during processing. At this scale a simulation works much like an experiment:
+        the metal is prepared, deformed, and observed with no prior choice of which mechanisms will operate,
+        so mechanisms nobody anticipated can appear.
 
   - id: solidification
     title: Solidification
