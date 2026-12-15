@@ -41,7 +41,7 @@ sections:
     - image: /assets/img/research/nonequilibrium-sro.jpg
       width: 3240
       height: 2160
-      caption: Dislocations (green) moving through an alloy push its chemical short-range order away from equilibrium.
+      caption: Dislocations (green) moving through a ternary alloy.
       paper: Nonequilibrium chemical short-range order in metallic alloys
     - image: /assets/img/research/gb-kites.jpg
       width: 1697
