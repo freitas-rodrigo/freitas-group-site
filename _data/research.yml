@@ -14,12 +14,13 @@ themes:
     image_alt: Map of local chemical motifs in a three-component alloy
     text:
       - >-
-        The same elements can make very different alloys. Depending on composition and temperature, they mix into a
-        uniform solid solution, order into intermetallics, or separate into several phases. Alloy design relies on
-        phase diagrams built from decades of measurements. New alloys, however, often combine several elements in
-        proportions that were never measured, and the number of possible combinations is far larger than experiments
-        can cover. We develop atomistic models that are accurate enough to compute these diagrams, so that new alloys
-        can be evaluated before they are made.
+        The same elements can make very different alloys. Depending on composition and temperature, they mix
+        into a solid solution, order into intermetallics, or separate into several phases. Even within a
+        single phase, the atoms are not arranged at random: they order over a few neighbors and collect at
+        grain boundaries and dislocations, and this local chemistry changes how the alloy deforms and evolves.
+        These structures are set by the interactions between atoms, which have never been measured for most
+        combinations of elements. We develop atomistic models of these interactions and use them to compute
+        the phases and local chemistry of new alloys.
 
   - id: microstructure
     title: Microstructural evolution
