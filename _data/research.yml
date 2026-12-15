@@ -2,7 +2,7 @@
 # Theme text: describe the field and why it matters (in and beyond academia); no result lists, no paper links.
 intro: >-
   We study how processing creates the microstructure of a metal and how the microstructure determines its
-  performance. We do this with atomistic simulations, which follow every atom in a material and draw on statistical
+  performance. We use atomistic simulations, which follow every atom in a material and draw on statistical
   mechanics, quantum mechanics and machine learning. Our questions come from how alloys are designed and made in
   industry, and we work with companies and experimental groups to answer them.
 overview: []
@@ -15,11 +15,11 @@ themes:
     text:
       - >-
         The same elements can make very different alloys. Depending on composition and temperature, they mix into a
-        solid solution, order into intermetallics, or separate into several phases, and which one forms decides
-        much of how the alloy behaves. Alloy design relies on phase diagrams built from decades of measurements. They
-        are reliable where they were measured and uncertain where new alloys are being designed, and there are too
-        many compositions to measure them all. We develop atomistic models accurate enough to predict which phases
-        form, so that new alloys can be evaluated before they are made.
+        uniform solid solution, order into intermetallics, or separate into several phases. Alloy design relies on
+        phase diagrams built from decades of measurements. New alloys, however, often combine several elements in
+        proportions that were never measured, and the number of possible combinations is far larger than experiments
+        can cover. We develop atomistic models that are accurate enough to compute these diagrams, so that new alloys
+        can be evaluated before they are made.
 
   - id: microstructure
     title: Microstructural evolution
