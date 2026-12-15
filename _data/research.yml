@@ -1,7 +1,7 @@
 # Research page. Theme "id" is what publications use in their "topics" list.
 # Theme text: describe the field and why it matters (in and beyond academia); no result lists, no paper links.
 intro: >-
-  We study how manufacturing builds the internal structure of a metal and how that structure determines its
+  We study how processing creates the microstructure of a metal and how the microstructure determines its
   performance. We do this with atomistic simulations, which follow every atom in a material and draw on statistical
   mechanics, quantum mechanics and machine learning. Our questions come from how alloys are designed and made in
   industry, and we work with companies and experimental groups to answer them.
