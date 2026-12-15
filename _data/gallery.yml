@@ -108,7 +108,7 @@ sections:
       height: 1060
       wide: true
       size: medium
-      caption: Crystal structures identified by machine learning as copper crystallizes in a molecular dynamics simulation.
+      caption: Crystal structures identified by machine learning as copper crystallizes.
       paper: Data-centric framework for crystal structure identification in atomistic simulations using machine learning
 - id: more
   title: Teaching and more
