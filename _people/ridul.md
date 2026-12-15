@@ -1,5 +1,6 @@
 ---
 name: "Mahmudul Islam"
+title: "Mahmudul Islam"
 pub_names: ["Mahmudul Islam"]
 group: "grad"
 order: 1
