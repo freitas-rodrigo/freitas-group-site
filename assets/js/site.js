@@ -53,6 +53,8 @@ if (masonry) {
       var m = f.querySelector('img, video'), r = m ? (m.getAttribute('height') / m.getAttribute('width')) || 1 : 1;
       var k = hs.indexOf(Math.min.apply(null, hs)); cols[k].appendChild(f); hs[k] += r + 0.25;
     });
+    // Moving a video in the page pauses it and cancels autoplay, so restart the moved ones
+    masonry.querySelectorAll('video').forEach(function (v) { if (v.paused) { var p = v.play(); if (p) p.catch(function () {}); } });
   };
   layout(); window.addEventListener('resize', layout);
 }
