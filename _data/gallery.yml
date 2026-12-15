@@ -124,3 +124,90 @@ sections:
       height: 1420
       wide: true
       caption: Guardrail behind a CVS parking lot near Rodrigo's house. The grains of its zinc coating are visible by eye. This is the only experimental data Rodrigo has ever collected himself.
+- id: us
+  title: Us
+  items:
+    - image: /assets/img/us/2026-mrs.jpg
+      width: 1600
+      height: 1200
+      caption: MRS Fall 2026. Same letters, new year.
+    - image: /assets/img/us/2026-bowling.jpg
+      width: 1600
+      height: 1200
+      caption: Bowling night. Results classified.
+    - image: /assets/img/us/2026-gardner.jpg
+      width: 1600
+      height: 1200
+      caption: Gardner Museum outing. Proof we leave the computer.
+    - image: /assets/img/us/2026-commencement-1.jpg
+      width: 1600
+      height: 1200
+      caption: Commencement 2026. Fancy hats.
+    - image: /assets/img/us/2026-commencement-2.jpg
+      width: 1600
+      height: 1200
+      caption: Commencement 2026. Fancy hats, with Starburst.
+    - image: /assets/img/us/2026-dinner.jpg
+      width: 1600
+      height: 1200
+      caption: Group dinner, May 2026.
+    - image: /assets/img/us/2025-mrs.jpg
+      width: 1200
+      height: 1600
+      caption: MRS Fall 2025.
+    - image: /assets/img/us/2025-mrs-talk.jpg
+      width: 1600
+      height: 1200
+      caption: MRS Fall 2025. What happens during deformation? Ask us.
+    - image: /assets/img/us/2025-cake.jpg
+      width: 1200
+      height: 1600
+      caption: Killian's defense cake. Handled with care.
+    - image: /assets/img/us/2025-talk.jpg
+      width: 1200
+      height: 1600
+      caption: Killian Sheriff defense.
+    - image: /assets/img/us/2025-night.jpg
+      width: 1600
+      height: 1200
+      caption: Night out in Cambridge.
+    - image: /assets/img/us/2025-dmse.jpg
+      width: 1600
+      height: 1200
+      caption: Posing with our own poster in the DMSE hallway.
+    - image: /assets/img/us/2025-dinner.jpg
+      width: 1600
+      height: 1200
+      caption: Group dinner, September 2025.
+    - image: /assets/img/us/2025-henry-defense-2.jpg
+      width: 1600
+      height: 1200
+      caption: Henry Cao defense. Flowers earned.
+    - image: /assets/img/us/2025-henry-defense-1.jpg
+      width: 1600
+      height: 1200
+      caption: Henry Cao defense.
+    - image: /assets/img/us/2025-tms.jpg
+      width: 1600
+      height: 1200
+      caption: TMS 2025, Las Vegas. What happens in Vegas goes in the proceedings.
+    - image: /assets/img/us/2024-ice-cream.jpg
+      width: 1600
+      height: 1200
+      caption: Ice cream run, 2024.
+    - image: /assets/img/us/2023-mrs-talk.jpg
+      width: 1600
+      height: 1200
+      caption: MRS Fall 2023.
+    - image: /assets/img/us/2022-holidays.jpg
+      width: 1200
+      height: 1600
+      caption: Popcorn and holiday decorations, 2022.
+    - image: /assets/img/us/2022-beaver.jpg
+      width: 1200
+      height: 1600
+      caption: With Tim the Beaver, 2022.
+    - image: /assets/img/us/2022-outing.jpg
+      width: 1600
+      height: 1200
+      caption: Group outing, fall 2022. Year one.
