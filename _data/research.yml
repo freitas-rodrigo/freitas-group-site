@@ -18,7 +18,7 @@ themes:
         into a solid solution, order into intermetallics, or separate into several phases. Even within a
         single phase, the atoms are not arranged at random: they order over a few neighbors and collect at
         grain boundaries and dislocations, which changes how the alloy deforms and evolves.
-        These structures are set by the interactions between atoms, which have never been measured for most
+        These structures are set by interactions between atoms that have never been measured for most
         combinations of elements. We develop atomistic models of these interactions and use them to compute
         the phases and local chemistry of new alloys.
 
