@@ -27,7 +27,7 @@
   topics: [microstructure]
   featured: true
   home: false                   # Selected papers on Publications only, not the home page
-  image: "/assets/img/research/card-precipitation.jpg"
+  image: "/assets/img/research/card-precipitation-glow.jpg"
 
 - title: Bond-informed search for ordered configurations in multi-principal element alloys
   authors: Gaurav Arora, Alex Tai, Rodrigo Freitas, and David Cereceda
