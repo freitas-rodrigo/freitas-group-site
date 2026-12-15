@@ -90,7 +90,7 @@ sections:
       width: 2500
       height: 522
       wide: true
-      caption: Silicon crystal (yellow) growing from a small seed inside its melt (blue). The last panel shows the dislocation network formed during growth.
+      caption: Silicon crystal (yellow) growing from a small seed inside its melt (blue). Last panel shows the dislocation network formed during growth.
       paper: Uncovering the effects of interface-induced ordering of liquid on crystal growth using machine learning
     - image: /assets/img/research/island-growth.jpg
       width: 1000
