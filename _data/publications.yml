@@ -7,7 +7,6 @@
 #   doi | url                      link (doi without https://doi.org/)
 #   role: lead | collab            lead = Rodrigo Freitas is first or last author; otherwise collab
 #   featured: true                 shown under "Selected papers" (home + publications)
-#   card_order                     position among Selected papers cards (set by hand so neighbouring cards look different)
 #   venue_short                    shorter journal name for Selected papers cards (keeps it on one line)
 #   topics: [...]                  research theme ids: chemistry, microstructure, solidification (lead papers show as key papers)
 #   summary                        one-line takeaway, shown on featured cards
@@ -26,7 +25,6 @@
   role: lead
   topics: [microstructure]
   featured: true
-  card_order: 1
   image: "/assets/img/research/card-precipitation.jpg"
 
 - title: Bond-informed search for ordered configurations in multi-principal element alloys
@@ -69,7 +67,6 @@
   - name: SDSC News
     url: https://www.sdsc.edu/news/2026/PR20260721-materials.html
   featured: true
-  card_order: 2
   image: "/assets/img/research/card-sciadv-2026.jpg"
 
 - title: On the nature of chemical short-range order evolution
@@ -80,7 +77,6 @@
   role: lead   # Rodrigo: counts as group-led despite author position
   topics: [chemistry]
   featured: true
-  card_order: 3
   image: "/assets/img/cells/fcc_L10_YB.jpg"
   image_alt: Rendering of an ordered alloy crystal
 
@@ -107,7 +103,6 @@
   role: lead
   topics: [solidification]
   featured: true
-  card_order: 4
 
 - title: 'Spectral analysis of light interstitial segregation energies in Ni: The role of local Cr coordination for boron and carbon'
   authors: Tyler D. Doležal, Rodrigo Freitas, and Ju Li
@@ -131,7 +126,6 @@
   role: lead
   topics: [microstructure]
   featured: true
-  card_order: 5
   image: "/assets/img/research/card-acta-2026.jpg"
 
 - title: Nonequilibrium chemical short-range order in metallic alloys
@@ -147,7 +141,6 @@
   - name: SDSC News
     url: https://www.sdsc.edu/news/2026/PR20260210-metals.html
   featured: true
-  card_order: 9
   image: "/assets/img/research/card-ncomm-2025.jpg"
 
 - title: 'Atomistic mechanisms of oxidation and chlorine corrosion in Ni-based superalloys: The role of boron and light interstitial segregation'
@@ -165,7 +158,6 @@
   role: lead
   topics: [chemistry]
   featured: true
-  card_order: 7
   image: "/assets/img/cells/fcc_dis_MYBOG.jpg"
 
 - title: 'Segregation and ordering of light interstitials (B, C, H, and N) in Cr–Ni alloys: Implications for grain boundary stability in superalloy design'
@@ -205,7 +197,6 @@
   topics: [chemistry]
   note: Highlighted in the <a href="https://www.nature.com/collections/ehbjaifcgc">Nobel Prize in Physics 2024</a> collection.
   featured: true
-  card_order: 8
   image: "/assets/img/research/card-npj-2024.jpg"
 
 - title: Comprehensive analysis of ordering in CoCrNi and CrNi₂ alloys
@@ -229,7 +220,6 @@
   - name: ACCESS News
     url: https://access-ci.org/simulated-alloys/
   featured: true
-  card_order: 6
   image: "/assets/img/research/card-pnas-2024.jpg"
 
 - title: 'Na vs Li metal anodes for batteries: unraveling thermodynamic and electronic origins of voids and developing descriptors for artificial surface coatings'
@@ -256,7 +246,6 @@
   topics: [microstructure]
   note: Selected for the journal’s <a href="https://link.springer.com/collections/acgajjjgef">Interest and Influence Collection</a> (most-read articles).
   featured: true
-  card_order: 10
   image: "/assets/img/research/card-mrs-2022.jpg"
 
 - title: Dual phase patterning during a congruent grain boundary phase transition in elemental copper
