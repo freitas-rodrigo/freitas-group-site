@@ -15,7 +15,7 @@ themes:
     text:
       - >-
         The same elements can make very different alloys. Depending on composition and temperature, they mix into a
-        uniform solid solution, order into intermetallics, or separate into several phases, and which one forms decides
+        solid solution, order into intermetallics, or separate into several phases, and which one forms decides
         much of how the alloy behaves. Alloy design relies on phase diagrams built from decades of measurements. They
         are reliable where they were measured and uncertain where new alloys are being designed, and there are too
         many compositions to measure them all. We develop atomistic models accurate enough to predict which phases
