@@ -62,7 +62,7 @@ sections:
     - image: /assets/img/research/surface-step.png
       width: 1000
       height: 1000
-      caption: A step on the Cu(111) surface from a molecular dynamics simulation.
+      caption: Capillary waves along a step on the (111) surface of an fcc crystal.
       paper: "Step free energies at faceted solid surfaces: Theory and atomistic calculations for steps on the Cu (111) surface"
     - image: /assets/img/research/step-orientations.jpg
       width: 2366
