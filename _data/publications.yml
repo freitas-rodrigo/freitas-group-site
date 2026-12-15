@@ -7,6 +7,7 @@
 #   doi | url                      link (doi without https://doi.org/)
 #   role: lead | collab            lead = Rodrigo Freitas is first or last author; otherwise collab
 #   featured: true                 shown under "Selected papers" (home + publications)
+#   home: false                    keep a featured paper off the home page (still in Publications' Selected papers)
 #   venue_short                    shorter journal name for Selected papers cards (keeps it on one line)
 #   topics: [...]                  research theme ids: chemistry, microstructure, solidification (lead papers show as key papers)
 #   summary                        one-line takeaway, shown on featured cards
@@ -103,6 +104,7 @@
   role: lead
   topics: [solidification]
   featured: true
+  home: false                   # Selected papers on Publications only, not the home page
 
 - title: 'Spectral analysis of light interstitial segregation energies in Ni: The role of local Cr coordination for boron and carbon'
   authors: Tyler D. Doležal, Rodrigo Freitas, and Ju Li
@@ -126,6 +128,7 @@
   role: lead
   topics: [microstructure]
   featured: true
+  home: false                   # Selected papers on Publications only, not the home page
   image: "/assets/img/research/card-acta-2026.jpg"
 
 - title: Nonequilibrium chemical short-range order in metallic alloys
@@ -196,6 +199,7 @@
   role: lead
   note: Highlighted in the <a href="https://www.nature.com/collections/ehbjaifcgc">Nobel Prize in Physics 2024</a> collection.
   featured: true
+  home: false                   # Selected papers on Publications only, not the home page
   image: "/assets/img/research/card-npj-2024.jpg"
 
 - title: Comprehensive analysis of ordering in CoCrNi and CrNi₂ alloys

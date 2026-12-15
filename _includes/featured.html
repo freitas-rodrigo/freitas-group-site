@@ -1,4 +1,4 @@
-{%- assign feats = site.data.publications | where: "featured", true -%}
+{%- assign feats = site.data.publications | where: "featured", true -%}{%- if include.home -%}{%- assign feats = feats | where_exp: "p", "p.home != false" -%}{%- endif -%}
 <div class="cards">
 {%- for p in feats -%}
   {%- capture link -%}{% if p.doi %}https://doi.org/{{ p.doi }}{% else %}{{ p.url }}{% endif %}{%- endcapture -%}
