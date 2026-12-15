@@ -68,7 +68,7 @@ sections:
       width: 2366
       height: 1022
       wide: true
-      caption: Steps along three orientations on the Cu(111) surface. Top-layer atoms are blue and the layer below is red.
+      caption: The two ⟨110⟩ step types and a ⟨112⟩ step on an fcc(111) surface.
       paper: "Capillary fluctuations of surface steps: An atomistic simulation study for the model Cu (111) system"
 - id: solidification
   title: Solidification
