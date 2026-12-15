@@ -26,6 +26,7 @@
   role: lead
   topics: [microstructure]
   featured: true
+  home: false                   # Selected papers on Publications only, not the home page
   image: "/assets/img/research/card-precipitation.jpg"
 
 - title: Bond-informed search for ordered configurations in multi-principal element alloys
