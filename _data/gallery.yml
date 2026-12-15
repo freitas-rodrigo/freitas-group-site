@@ -10,7 +10,7 @@ sections:
       width: 1000
       height: 900
       video: /assets/img/research/motif-map.mp4
-      caption: Map of the local chemical motifs in a three-element alloy. Similar motifs sit close together.
+      caption: Low-dimensional embedding of local chemical motifs in a ternary alloy.
       paper: Quantifying chemical short-range order in metallic alloys
     - image: /assets/img/research/card-sciadv-2026.jpg
       width: 2400
