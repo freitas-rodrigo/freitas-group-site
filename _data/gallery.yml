@@ -78,7 +78,7 @@ sections:
       height: 1200
       video: /assets/img/research/sro-solidification.mp4
       wide: true
-      caption: An alloy solidifying below its melting point. The advancing solid-liquid interfaces (green) leave behind a solid that keeps the short-range order of the liquid.
+      caption: Planar solidification of a ternary alloy, with the solid-liquid interfaces (green) tracked as they advance.
       paper: Nonequilibrium chemical short-range order in metallic alloys
     - image: /assets/img/research/cu-growth.jpg
       width: 1000
