@@ -36,7 +36,7 @@ sections:
       height: 1406
       video: /assets/img/research/deformation-2026.mp4
       wide: true
-      caption: Deformation of an alloy, showing its dislocation network and chemical order as strain accumulates.
+      caption: Deformation of an alloy, showing its dislocation network and chemical short-range order as strain accumulates.
       paper: Nonequilibrium chemical short-range order in metallic alloys
     - image: /assets/img/research/nonequilibrium-sro.jpg
       width: 3240
