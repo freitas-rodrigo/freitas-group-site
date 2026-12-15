@@ -42,9 +42,9 @@ themes:
     image_alt: Silicon crystal growing from its melt, with the whole simulation box in view
     text:
       - >-
-        Nearly every metal part begins as a liquid. Solidification fixes its grain structure, its chemical
-        segregation and many of its defects, and later processing can only partly undo them. Newer processes
-        such as additive manufacturing solidify metal thousands of times faster than casting, fast enough to
-        trap solute atoms in the growing crystal and to form phases absent from the phase diagram. We simulate
-        how liquid metals crystallize across this range of growth rates, to learn what the solid inherits from
-        the liquid and how processing controls this inheritance.
+        Nearly every metal part begins as a liquid. Solidification establishes the grain structure, chemical
+        segregation, and many defects, which later processing can only partly undo. Newer processes such as
+        additive manufacturing solidify metal thousands of times faster than casting, fast enough to trap
+        solute atoms in the growing crystal and to form phases absent from the phase diagram. We simulate how
+        liquid metals crystallize across this range of growth rates, to learn what the solid inherits from the
+        liquid and how processing controls this inheritance.
