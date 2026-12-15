@@ -130,84 +130,80 @@ sections:
     - image: /assets/img/us/2026-mrs.jpg
       width: 1600
       height: 1200
-      caption: MRS Fall 2026. Same letters, new year.
+      caption: MRS Fall Meeting (December 2026).
     - image: /assets/img/us/2026-bowling.jpg
       width: 1600
       height: 1200
-      caption: Bowling night. Results classified.
+      caption: Bowling night. Results classified (October 2026).
     - image: /assets/img/us/2026-gardner.jpg
       width: 1600
       height: 1200
-      caption: Gardner Museum outing. Proof we leave the computer.
+      caption: Gardner Museum outing (August 2026).
     - image: /assets/img/us/2026-commencement-1.jpg
       width: 1600
       height: 1200
-      caption: Commencement 2026. Fancy hats.
-    - image: /assets/img/us/2026-commencement-2.jpg
-      width: 1600
-      height: 1200
-      caption: Commencement 2026. Fancy hats, with Starburst.
+      caption: Commencement (May 2026).
     - image: /assets/img/us/2026-dinner.jpg
       width: 1600
       height: 1200
-      caption: Group dinner, May 2026.
+      caption: Group dinner (May 2026).
     - image: /assets/img/us/2025-mrs.jpg
       width: 1200
       height: 1600
-      caption: MRS Fall 2025.
+      caption: MRS Fall Meeting (December 2025).
     - image: /assets/img/us/2025-mrs-talk.jpg
       width: 1600
       height: 1200
-      caption: MRS Fall 2025. What happens during deformation? Ask us.
+      caption: Graduate Student Award session, MRS Fall Meeting (December 2025).
     - image: /assets/img/us/2025-cake.jpg
       width: 1200
       height: 1600
-      caption: Killian's defense cake. Handled with care.
+      caption: Killian's defense cake. Handled with care (November 2025).
     - image: /assets/img/us/2025-talk.jpg
       width: 1200
       height: 1600
-      caption: Killian Sheriff defense.
+      caption: Killian Sheriff defense (November 2025).
     - image: /assets/img/us/2025-night.jpg
       width: 1600
       height: 1200
-      caption: Night out in Cambridge.
+      caption: Group dinner (November 2025).
     - image: /assets/img/us/2025-dmse.jpg
       width: 1600
       height: 1200
-      caption: Killian and Rodrigo in front of their PNAS figure, now on display in DMSE.
+      caption: Killian and Rodrigo in front of their extremely famous and artistic figure, now on display in DMSE (November 2025).
     - image: /assets/img/us/2025-dinner.jpg
       width: 1600
       height: 1200
-      caption: Group dinner, September 2025.
+      caption: Group dinner (September 2025).
     - image: /assets/img/us/2025-henry-defense-2.jpg
       width: 1600
       height: 1200
-      caption: Henry Cao defense. Flowers earned, in front of the PNAS figure he helped make.
+      caption: Henry's defense. Flowers earned, in front of the extremely famous and artistic figure (September 2025).
     - image: /assets/img/us/2025-henry-defense-1.jpg
       width: 1600
       height: 1200
-      caption: Henry Cao defense.
+      caption: Henry's defense (September 2025).
     - image: /assets/img/us/2025-tms.jpg
       width: 1600
       height: 1200
-      caption: TMS 2025, Las Vegas. What happens in Vegas goes in the proceedings.
+      caption: TMS 2025, Las Vegas (March 2025).
     - image: /assets/img/us/2024-ice-cream.jpg
       width: 1600
       height: 1200
-      caption: Ice cream run, 2024.
+      caption: Ice cream (May 2024).
     - image: /assets/img/us/2023-mrs-talk.jpg
       width: 1600
       height: 1200
-      caption: MRS Fall 2023.
+      caption: MRS Fall Meeting (November 2023).
     - image: /assets/img/us/2022-holidays.jpg
       width: 1200
       height: 1600
-      caption: Popcorn and holiday decorations, 2022.
+      caption: Dunkin (November 2022).
     - image: /assets/img/us/2022-beaver.jpg
       width: 1200
       height: 1600
-      caption: With Tim the Beaver, 2022.
+      caption: With Tim the Beaver (November 2022).
     - image: /assets/img/us/2022-outing.jpg
       width: 1600
       height: 1200
-      caption: Group outing, fall 2022. Year one.
+      caption: Apple picking. Year one (October 2022).
