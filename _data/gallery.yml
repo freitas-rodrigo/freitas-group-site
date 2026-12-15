@@ -51,7 +51,7 @@ sections:
     - image: /assets/img/research/dislocation.jpg
       width: 816
       height: 1111
-      caption: Screw dislocation in a metal crystal, used to study quantum effects on dislocation motion.
+      caption: Screw dislocation in a crystal, used to study quantum effects on dislocation motion.
       paper: Quantum effects on dislocation motion from ring-polymer molecular dynamics
     - image: /assets/img/research/capillary-waves.jpg
       width: 1024
