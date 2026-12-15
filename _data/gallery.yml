@@ -26,7 +26,7 @@ sections:
       width: 3200
       height: 1594
       wide: true
-      caption: Eighteen fcc and bcc alloy cells with different chemical orderings, including random solutions and ordered phases such as B2 and L1₀.
+      caption: Intermetallics and solid solutions of fcc and bcc alloys.
       paper: Roadmap for the development of machine learning-based interatomic potentials
 - id: microstructure
   title: Microstructural evolution
