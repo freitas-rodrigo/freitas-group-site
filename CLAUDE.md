@@ -69,6 +69,7 @@ Steps:
 - Never invent author lists, years or DOIs: copy them from the paper or ask.
 - arXiv links always go to the abstract page (arxiv.org/abs/...), never the PDF.
 - Run `jekyll build` and check for errors before pushing.
-- Until freitas.mit.edu points here, push to `main` (it only updates the github.io preview).
-  After launch, work on a branch and open a PR unless Rodrigo says to publish directly.
+- The site is live at https://freitas.mit.edu (since Dec 23, 2026): whatever reaches `main` is public within minutes.
+  Work on a branch and open a PR unless Rodrigo says to publish directly.
+- Never delete the `CNAME` file: it is what connects freitas.mit.edu to this repo.
 - Site must stay accessible (alt text, headings in order) per MIT policy.
