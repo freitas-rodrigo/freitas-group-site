@@ -5,8 +5,8 @@ full: true
 permalink: /research/
 ---
 {% assign r = site.data.research %}
-<div class="page-head"><div class="wrap"><h1>Research</h1><p>{{ r.intro }}</p>
-  <nav class="chips research-topics" aria-label="Research topics">{% for t in r.themes %}<a class="chip" href="#{{ t.id }}">{{ t.title }}</a>{% endfor %}</nav></div></div>
+<div class="page-head research-head"><div class="wrap"><h1>Research</h1><p>{{ r.intro }}</p></div></div>
+<div class="topics-bar"><div class="wrap"><nav class="chips research-topics" aria-label="Research topics">{% for t in r.themes %}<a class="chip" href="#{{ t.id }}">{{ t.title }}</a>{% endfor %}</nav></div></div>
 {% if r.overview.size > 0 %}<section class="band">
   <div class="wrap"><div class="measure">{% for para in r.overview %}<p>{{ para }}</p>{% endfor %}</div></div>
 </section>{% endif %}
