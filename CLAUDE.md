@@ -70,6 +70,6 @@ Steps:
 - arXiv links always go to the abstract page (arxiv.org/abs/...), never the PDF.
 - Run `jekyll build` and check for errors before pushing.
 - The site is live at https://freitas.mit.edu (since Dec 23, 2026): whatever reaches `main` is public within minutes.
-  Work on a branch and open a PR unless Rodrigo says to publish directly.
+  Push directly to `main`, no PR needed (Rodrigo's choice, Dec 23, 2026).
 - Never delete the `CNAME` file: it is what connects freitas.mit.edu to this repo.
 - Site must stay accessible (alt text, headings in order) per MIT policy.
