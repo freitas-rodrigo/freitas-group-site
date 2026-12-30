@@ -128,3 +128,14 @@ html:has(.topics-bar) { scroll-padding-top:7.8rem; } .topics-bar ~ .theme-row .s
 .research-topics .chip { background:#fff; } .gallery-pages .chip[aria-current="page"] { background:var(--red); border-color:var(--red); color:#fff; }
 .lightbox img, .lightbox video { width:auto; height:auto; object-fit:contain; }
 .pub .me, .pub-key .me { color:var(--red); }
+/* page widths: `width:` in a page's front matter. full = images and cards, split = Research, text/person = reading column; default = --max */
+.header-inner { max-width:none; }
+.w-full { --max:none; } .w-split { --max:1640px; } .w-text { --max:47rem; } .w-person { --max:62rem; }
+.pub-list { max-width:54rem; margin:3.5rem auto 0; }
+.masonry .col .wide.medium { padding:0; margin-bottom:1.6rem; }
+.masonry.js-cols.pair > .wide { flex:0 0 calc(50% - .7rem); }
+@media (min-width:901px) { .w-split .split { grid-template-columns:minmax(0,1fr) minmax(0,41rem); } .w-split .split.wrap { gap:clamp(2rem,4vw,5rem); } .w-split .flip .split { grid-template-columns:minmax(0,41rem) minmax(0,1fr); } }
+@media (min-width:1100px) { .is-home .cards { grid-template-columns:repeat(3,1fr); } }
+@media (min-width:1900px) { .w-full .cards { grid-template-columns:repeat(5,1fr); } .is-home .cards { grid-template-columns:repeat(3,1fr); } }
+@media (min-width:2200px) { .is-home .cards { grid-template-columns:repeat(6,1fr); } }
+.w-text .pi-page { gap:2rem; } .w-text .pi-page h1 { font-size:clamp(1.9rem,3.4vw,2.25rem); }

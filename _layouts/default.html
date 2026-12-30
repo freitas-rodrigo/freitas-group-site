@@ -11,7 +11,7 @@
   <link rel="apple-touch-icon" href="{{ '/assets/img/brand/apple-touch-icon.png' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
-<body{% if page.url == "/" %} class="is-home"{% endif %}>
+<body class="{% if page.url == "/" %}is-home {% endif %}w-{{ page.width | default: "std" }}">
   <a class="skip" href="#main">Skip to content</a>
   {% if site.banner.text != "" %}<div class="banner"><a href="{{ site.banner.url }}">{{ site.banner.text }}</a></div>{% endif %}
   <header class="site-header">

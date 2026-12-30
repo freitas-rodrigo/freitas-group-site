@@ -1,11 +1,13 @@
 ---
 layout: default
+width: full
 title: Publications
 permalink: /publications/
 ---
 <h2>Selected papers</h2>
 {% include featured.html plain=true %}
 
+<div class="pub-list">
 <h2>All publications</h2>
 <p class="pub-key">See also <a href="https://scholar.google.com/citations?user=6m8YLdcAAAAJ&hl">Google Scholar</a>.<br>
 <strong class="me">Rodrigo Freitas</strong> in bold red, <span class="grp">group members</span> in red, * equal contribution.</p>
@@ -22,3 +24,4 @@ permalink: /publications/
   <ul class="pubs">{% for p in g.items %}{% include pub.html p=p %}{% endfor %}</ul>
 </section>
 {% endfor %}
+</div>

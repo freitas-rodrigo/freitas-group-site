@@ -42,14 +42,18 @@ var masonry = document.querySelector('.masonry');
 if (masonry) {
   var items = Array.prototype.slice.call(masonry.querySelectorAll(':scope > figure'));
   var layout = function () {
-    var w = masonry.clientWidth, n = w >= 900 ? 3 : (w >= 600 ? 2 : 1);
-    if (masonry.dataset.n == n) return; masonry.dataset.n = n;
+    var w = masonry.clientWidth, big = w >= 1600; // big monitors: more columns, wide items two per row
+    var isWide = function (f) { return f.classList.contains('wide') && !(big && f.classList.contains('medium')); };
+    var narrow = items.filter(function (f) { return !isWide(f); }).length;
+    var n = Math.min(w >= 2200 ? 5 : big ? 4 : w >= 900 ? 3 : w >= 600 ? 2 : 1, Math.max(narrow, 1));
+    masonry.classList.toggle('pair', big && items.length - narrow > 1);
+    var key = n + '-' + big; if (masonry.dataset.n === key) return; masonry.dataset.n = key;
     masonry.innerHTML = ''; masonry.classList.add('js-cols');
     var cols = [], hs = [];
-    items.forEach(function (f) { if (f.classList.contains('wide')) masonry.appendChild(f); });
+    items.forEach(function (f) { if (isWide(f)) masonry.appendChild(f); });
     for (var i = 0; i < n; i++) { var c = document.createElement('div'); c.className = 'col'; masonry.appendChild(c); cols.push(c); hs.push(0); }
     items.forEach(function (f) {
-      if (f.classList.contains('wide')) return;
+      if (isWide(f)) return;
       var m = f.querySelector('img, video'), r = m ? (m.getAttribute('height') / m.getAttribute('width')) || 1 : 1;
       var k = hs.indexOf(Math.min.apply(null, hs)); cols[k].appendChild(f); hs[k] += r + 0.25;
     });

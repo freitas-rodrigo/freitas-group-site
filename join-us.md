@@ -1,5 +1,6 @@
 ---
 layout: default
+width: text
 title: Join us
 permalink: /join-us/
 ---

@@ -21,7 +21,7 @@ collections:
     permalink: /group-members/:name/
 defaults:
   - scope: { type: people }
-    values: { layout: person }
+    values: { layout: person, width: person }
 pi:
   name: Prof. Rodrigo Freitas
   title: TDK Assistant Professor
