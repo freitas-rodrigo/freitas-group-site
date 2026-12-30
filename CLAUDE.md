@@ -17,6 +17,9 @@ content-driven.
 - `_data/gallery.yml`: Gallery, split into pages by section (`sections:` with `id`, `title`, `items`; first section is /gallery/, others /gallery/<id>/ from `gallery/<id>.html`). Newest group-led work first within a section; `paper:` links a publication by its exact title. If you change a paper title in publications.yml, update it here too (an unmatched title silently drops the link).
   Captions (style set with Rodrigo, Dec 2026): one or two short sentences saying what the viewer sees, not the full science; explain colors only when needed. The linked journal shows abbreviated via `_data/journals.yml` (add new journals there).
 - Single source: Selected papers (home + publications), Research key papers and the publications list all render from `_data/publications.yml` (card figure = its `image`). Never copy paper info into another file.
+- Page widths (Rodrigo's choice, Dec 30, 2026): `width:` in a page's front matter. `full` = images and cards fill the screen (Home, Publications,
+  Gallery), `split` = Research (large figures, text column fixed), `text` = narrow reading column (Prof. Freitas, Join us); none = 1240px (Group members,
+  Contact). Header is always full width. On big monitors card rows are sized for 6 papers on Home and 10 on Publications (end of `style.css`): adjust if the counts change.
 - `_config.yml`: nav, top banner (`banner.text: ""` hides it), PI info and honors.
 - Rodrigo's figure sources: Dropbox `miscellaneous/illustrations` and `manuscripts/important ones`
   (the latter = his most important papers = the featured set).
